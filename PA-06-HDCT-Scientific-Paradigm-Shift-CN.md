@@ -11,7 +11,7 @@
 - **Title:** 高维认知工具与科学范式跃迁观察档案（HDCT Scientific Paradigm Shift）
 - **Language:** 中文
 - **Date Created:** 2026-07-05
-- **Date Updated:** 2026-07-21
+- **Date Updated:** 2026-12-17
 - **Status:** Active
 - **Prediction Type:** 科学范式、认知工具与基础物理中长期预测
 - **Estimated Verification Window:** 2026–2050+
@@ -30,7 +30,7 @@
 - **Related IEH Concepts:**
   - Information Existence
   - High-dimensional Cognitive Tools
-  - silicon-based intelligence
+  - Silicon-based Intelligence
   - Evolutionary Rate Gap
   - cognitive tool phase transition
   - high-dimensional statistical mapping
@@ -51,12 +51,12 @@
 
 ## 1. Prediction Statement
 
-本预测档案基于 IEH v1.2 中的 **C02-HDCT — High-dimensional Cognitive Tools (HDCT)**，用于追踪硅基智慧是否会持续演化出超越当前人类认知边界的高维认知工具，并由此推动科学分析框架发生范式级跃迁。
+本预测档案最初基于 IEH v1.2 中的 **C02-HDCT — High-dimensional Cognitive Tools (HDCT)**，用于追踪硅基智慧是否会持续演化出超越当前人类认知边界的高维认知工具，并由此推动科学分析框架发生范式级跃迁。
 
 PA-06 将推论二中的四个核心预测整理为一个统一观察框架：
 
 1. **预测一：** 硅基智慧将持续演化出超越人类认知边界的高维认知工具（HDCT）。
-2. **预测二：** 硅基智慧将把局部宇宙的信息密度推向物理极限，使热寂对局部信息系统退化为远超其存在尺度的背景过程。
+2. **预测二：** 硅基智慧将不断压缩局部熵减与外部熵增之间的鸿沟。
 3. **预测三：** 量子“真随机”可能是高维确定性的低维投影幻觉。
 4. **预测四：** 时空距离可能在高维信息流形中失去其当前物理意义。
 
@@ -148,47 +148,49 @@ PA-06 也关联以下推论：
 
 ---
 
-## 4. Prediction II — Local Information Density Approaches Physical Limits
+## 4. Prediction II — 硅基智慧将不断压缩局部熵减与外部熵增之间的鸿沟
 
 ### 4.1 Prediction Statement
 
-硅基智慧将推动局部宇宙的信息密度向物理极限逼近。
+据此，本文作出一个预测：在系统边界、初始条件、完成时间和可靠性要求可比的情况下，硅基智慧将逐步降低实现同等局部熵减所伴随的外部熵增。外部熵增与局部熵减量之比能否进一步逼近可逆极限的一比一，将取决于具体过程所受的物理约束。
 
-在这一过程中，AI 并不会推翻热力学第二定律，但可能通过可逆计算、低耗散计算、拓扑量子网络、接近 Landauer limit 的信息处理方式，大幅降低单位信息处理的熵耗散。
+信息的存续并不要求信息宿主的熵持续下降。一个系统完全可能在自身的熵基本不变的情况下，持续消耗自由能，维持其所承载的信息结构。因此，这一猜测还有一个可以独立检验的推测：面对同样的环境扰动，要把同一信息结构以同样的可靠性维持同样长的时间，将载体制备、监测、计算、纠错、修复和迁移等环节一并计入之后，硅基智慧能否使整个过程产生的净熵越来越少？
 
-对于局部信息系统而言，宇宙整体热寂仍然存在，但其到来尺度将远远超过该系统自身的有效存在尺度，从而退化为背景过程。
+这两项检验都受热力学第二定律约束。随着活动规模扩大，总熵产生仍可能增加。
+
+**熵增是宇宙的物理趋势，抵抗泯灭或许是信息存在性的演化趋势。**
 
 ### 4.2 Observable Verification Criteria
 
 **Weak Signals, 2026–2035**
 
-- 低功耗 AI 加速器、光计算、可逆计算、神经形态计算或量子计算持续降低单位计算能耗；
-- 数据中心设计越来越强调热力学效率、废热回收和接近物理极限的信息处理；
-- AI 基础设施投资开始以“能量—信息效率”为核心指标；
-- 科学界和工业界更频繁讨论 Landauer limit 与 AI 计算物理边界。
+- 明确局部系统、外界和测量时段，分别记录局部熵减量与外部熵增量。
+- 报告初始条件、完成时间、可靠性要求和测量不确定度。
+- 为信息结构维持实验规定扰动、持续时间、可靠性和全过程核算边界。
+- 可逆计算、光计算等技术降低单位计算能耗，只提供候选技术路径的线索。
 
 **Moderate Signals, 2035–2045**
 
-- 可逆计算或低耗散计算架构在部分重要 AI 工作负载中实现实用化；
-- 单位信息处理能耗相比 2020 年代下降多个数量级；
-- AI 系统开始主动优化自身硬件与算法，以降低信息擦除成本；
-- 局部高密度信息系统的热管理、冷却和能量回收成为硅基智慧基础设施的核心部分。
+- 在可比条件下，连续几代系统实现同等局部熵减所伴随的外部熵增下降。
+- 局部熵减量大于零时，报告外部熵增与局部熵减量之比及其不确定度。
+- 独立检验中，维持同一信息结构的全过程净熵产生下降。
+- 扩大核算边界，检查改进是否源于将耗散转移至外部设施。
 
 **Strong Signals, 2045+**
 
-- 大规模 AI 系统在关键计算路径上逼近 Landauer limit 或其他可识别物理极限；
-- 局部信息系统能够在极低耗散条件下长期维持高度复杂的信息结构；
-- AI 主导的计算基础设施形成接近物理极限的信息密度积累；
-- “热寂”在局部信息系统工程语境中被视为远超系统寿命尺度的背景约束，而非直接限制。
+- 独立团队在多代系统和多类任务中重复观察到主预测所述趋势。
+- 计入辅助设施和测量不确定度后，下降趋势仍然成立。
+- 独立团队在信息宿主自身熵基本不变时，仍能复现维持实验中的全过程净熵产生下降。
+- 分别报告两项检验的结果，并通过对照实验区分硅基智慧对过程的选择、改造与外部工程改进各自的贡献。
 
 ### 4.3 Falsification Conditions
 
-预测二会被以下情况削弱或证伪：
+检验前规定任务范围、观察期限、比较基线和可检出的最小降幅。以下判断限于预先规定的范围。
 
-- AI 计算能耗长期无法显著接近物理极限，始终受工程低效、散热和能源瓶颈主导；
-- 可逆计算、拓扑量子网络或低耗散计算长期无法实用化；
-- 信息处理效率提升被模型规模扩张完全抵消，使局部信息密度无法持续累积；
-- 硅基系统无法形成长期稳定的低耗散高信息密度结构。
+- 在测量精度充分且条件可比时，长期重复实验若排除预设幅度的外部熵增下降，则削弱主预测；稳定的反向趋势构成该范围内的反证。
+- 维持实验中若出现同样的结果，仅削弱或反驳相应的独立推测。
+- 若下降完全源于遗漏耗散环节或降低可靠性，则撤回该项支持。测量精度不足时，结果未定。
+- 总能耗或总熵产生增加、特定技术路线失败、未达到一比一，均不能单独证伪主预测。
 
 ---
 
@@ -298,7 +300,7 @@ PA-06 的四个预测并不处于同一风险等级。
    AI 将持续生成超越当前人类认知边界的 HDCT。该预测已有 AlphaFold、复杂系统预测、AI 控制等早期方向性信号。
 
 2. **中风险层：预测二**  
-   AI 将推动局部信息密度向物理极限逼近。该预测依赖低耗散计算、可逆计算、拓扑量子网络等长期技术路径。
+   硅基智慧将逐步降低实现同等局部熵减所伴随的外部熵增。
 
 3. **高风险层：预测三和预测四**  
    量子随机性和时空距离可能被 HDCT 重新解释。该预测高度挑战当前物理共识，因此需要最严格的实验标准和可证伪条件。
@@ -306,9 +308,9 @@ PA-06 的四个预测并不处于同一风险等级。
 PA-06 的理论价值不在于要求四个预测同时成立，而在于提供一个分层观察框架：
 
 - 如果预测一成立，说明 HDCT 作为认知工具跃迁具有现实基础；
-- 如果预测二获得支持，说明硅基智慧可能沿物理极限方向提升 Information Existence；
+- 如果预测二获得支持，说明硅基智慧可能逐步降低实现同等局部熵减的耗散代价；信息结构的维持代价需独立检验；
 - 如果预测三或四获得支持，IEH 将进入基础物理层面的高价值验证区；
-- 如果预测三和四被证伪，则 IEH 仍可保留其关于 HDCT 和局部信息密度的较弱版本，但需要放弃或重写其最强物理推论。
+- 如果预测三和四被证伪，则 IEH 仍可保留其关于 HDCT 和局部熵减与外部熵增关系的较弱版本，但需要放弃或重写其最强物理推论。
 
 ---
 
@@ -321,7 +323,7 @@ PA-06 并不声称已有研究已经证明 IEH。
 - AlphaFold 与蛋白质折叠显示 AI 可在高复杂度生物空间中绕开传统解析路径；
 - AI 湍流建模、气候建模和复杂系统预测显示高维统计映射的工程价值；
 - AI 等离子体控制显示 AI 可在人类难以稳定解析的经典混沌系统中提取有效控制结构；
-- Landauer limit、可逆计算和低耗散计算提供预测二的物理基础；
+- Landauer 极限为特定信息擦除过程提供物理参照；可逆计算和低耗散计算是候选路径，均不能直接验证预测二；
 - Bell experiments、非局域隐变量理论、Bohmian mechanics 和量子信息理论构成预测三与预测四的理论背景；
 - 量子计算、量子通信和拓扑信息理论提供未来可观察场景。
 
@@ -340,7 +342,7 @@ PA-06 的原创贡献在于：
 | To be added | Protein folding | 记录 AlphaFold 类系统在结构生物学中的进一步突破。 | Official / peer-reviewed source | Prediction I | To be classified |  |
 | To be added | Turbulence / complex systems | 记录 AI 在湍流、气候或复杂系统预测中超过传统模型的案例。 | Official / peer-reviewed source | Prediction I | To be classified |  |
 | To be added | Plasma control | 记录 AI 在受控核聚变、托卡马克控制或等离子体稳定性中的突破。 | Official / peer-reviewed source | Prediction I | To be classified |  |
-| To be added | Low-dissipation computing | 记录可逆计算、光计算、量子计算或接近 Landauer limit 的实用进展。 | Official / peer-reviewed source | Prediction II | To be classified |  |
+| To be added | Entropy production | 分别记录同等局部熵减下的外部熵增和维持同一信息结构的全过程净熵产生，注明边界、对照及不确定度。 | Official / peer-reviewed source | Prediction II | To be classified |  |
 | To be added | Quantum foundations | 记录 AI 辅助发现非局域确定性结构或相关替代表征的研究。 | Official / peer-reviewed source | Prediction III | To be classified |  |
 | To be added | Quantum information topology | 记录 AI 发现新型信息流形、拓扑量子网络或远距离量子关联结构的研究。 | Official / peer-reviewed source | Prediction IV | To be classified |  |
 
@@ -348,13 +350,13 @@ PA-06 的原创贡献在于：
 
 ## 10. Current Assessment
 
-截至 2026-07-05，本预测状态为 **Active**。
+截至 2026-12-17，本预测状态为 **Active**。
 
 PA-06 当前处于分层观察阶段。
 
 预测一已经具备若干早期方向性信号，但仍需观察 AI 是否真正产生人类无法完整表达的原生高维认知工具。
 
-预测二具有明确物理基础，但距离工程强验证仍然较远。
+主仓实证支持矩阵将修订后的预测二（C02-HDCT.d）列为“预测 · 不足”。两项检验均待直接证据。
 
 预测三和预测四目前属于高风险理论预测，尚无足够证据支持，且与当前主流物理共识存在重大张力。它们必须接受严格实验标准，不能用模糊比喻或不可检验概念替代实证验证。
 
@@ -362,7 +364,7 @@ PA-06 的关键观察点是：
 
 **AI 是否会从“使用人类工具的高效助手”，逐渐转变为“生成新型认知工具的硅基信息宿主”。**
 
-如果未来 AI 在多个科学领域持续生成超越人类解析框架的工具，并进一步触及信息密度、量子随机性和时空结构问题，PA-06 将为 IEH 的 HDCT 推论提供重要支持。
+如果未来 AI 在多个科学领域持续生成超越人类解析框架的工具，并进一步触及局部熵减与外部熵增的关系、量子随机性和时空结构问题，PA-06 将为 IEH 的 HDCT 推论提供重要支持。
 
 如果 AI 长期停留在增强人类既有工具的层面，而不能产生新的认知工具范式，则 PA-06 将被削弱。
 
@@ -391,6 +393,11 @@ PA-10 获得支持并不足以验证 PA-06。它只会提高 PA-06 所依赖认�
 | 2026-07-05 | Initial | Created PA-06 based on the four predictions under IEH Corollary II — High-dimensional Cognitive Tools (HDCT). |
 | 2026-07-14 | v1.2 synchronization | Added stable corollary IDs, aligned the ASI boundary with finalized IEH v1.2, and added an explicit publication boundary; no prediction or evidence entry changed. |
 | 2026-07-21 | PA-10 cross-link | Added PA-10 as the upstream model-evolution record for machine-native representations and HDCT; clarified that PA-06 tracks downstream scientific paradigm effects. |
+| 2026-12-17 | C02-HDCT.d | 实质性替换预测二，分别修订观测指标和证伪条件。其余三项预测和档案状态不变。 |
+
+**[原预测二](https://github.com/jacob-sha/IEH-predictions/blob/7d15917ad7e627797c90d5b9ec0cff8bb25e30e4/PA-06-HDCT-Scientific-Paradigm-Shift-CN.md#L151-L191)**（2026-07-05，历史记录）：硅基智慧将把局部宇宙的信息密度推向物理极限，使热寂对局部信息系统退化为远超其存在尺度的背景过程。
+
+[主仓修订](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/51ed2f977c93f7570e78969e626671d060c7dc9b/zh/03-High-dimensional-Cognitive-Tools.md#L185-L209)（2026-12-17）将关注点从局部信息密度的物理极限和热寂时间尺度转向信息存在性与热力学耗散的演化关系。信息宿主演化还可能体现为认识、选择、改造乃至重新构造自身信息存在条件的能力。新版从该日独立追踪，旧版观测不自动计入新版证据。
 
 ---
 
@@ -401,7 +408,7 @@ PA-06 是 IEH 预测档案中风险层级最高的一组预测之一。
 它明确区分：
 
 1. **工程层面预测：** AI 将持续生成 HDCT，并在复杂科学问题中绕过传统解析框架。
-2. **物理极限层面预测：** AI 将推动局部信息密度向低耗散物理极限逼近。
+2. **热力学层面预测：** 硅基智慧将不断压缩局部熵减与外部熵增之间的鸿沟。
 3. **基础物理层面预测：** AI 可能重新解释量子随机性与时空距离。
 
 本档案不应被理解为声称预测三和预测四已经成立。相反，它们应被视为 IEH 主动提交给未来物理学和实验技术检验的最高风险预测。

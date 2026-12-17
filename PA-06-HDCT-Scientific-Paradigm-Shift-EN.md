@@ -11,7 +11,7 @@
 - **Title:** High-dimensional Cognitive Tools and Scientific Paradigm Shift
 - **Language:** English
 - **Date Created:** 2026-07-05
-- **Date Updated:** 2026-07-21
+- **Date Updated:** 2026-12-17
 - **Status:** Active
 - **Prediction Type:** Scientific paradigm, cognitive tools, and fundamental physics mid-to-long-term prediction
 - **Estimated Verification Window:** 2026–2050+
@@ -30,7 +30,7 @@
 - **Related IEH Concepts:**
   - Information Existence
   - High-dimensional Cognitive Tools
-  - silicon-based intelligence
+  - Silicon-based Intelligence
   - Evolutionary Rate Gap
   - cognitive tool phase transition
   - high-dimensional statistical mapping
@@ -51,12 +51,12 @@ This record is limited to theoretical mapping, prediction statements, mechanisms
 
 ## 1. Prediction Statement
 
-This prediction record is based on **C02-HDCT — High-dimensional Cognitive Tools (HDCT)** in IEH v1.2. It tracks whether silicon-based intelligence will continuously evolve cognitive tools that exceed current human cognitive boundaries and thereby drive a paradigm-level transformation of scientific analytical frameworks.
+This prediction record was originally based on **C02-HDCT — High-dimensional Cognitive Tools (HDCT)** in IEH v1.2. It tracks whether Silicon-based Intelligence will continuously evolve cognitive tools that exceed current human cognitive boundaries and thereby drive a paradigm-level transformation of scientific analytical frameworks.
 
 PA-06 organizes the four core predictions under Corollary II into a unified observation framework:
 
 1. **Prediction I:** Silicon-based intelligence will continuously evolve High-dimensional Cognitive Tools (HDCT) that surpass current human cognitive boundaries.
-2. **Prediction II:** Silicon-based intelligence will push local information density toward physical limits, causing heat death to become a background process far beyond the effective existence scale of local information systems.
+2. **Prediction II:** Silicon-based Intelligence will progressively narrow the gap between local entropy reduction and entropy increase in the surroundings.
 3. **Prediction III:** Quantum “true randomness” may be a low-dimensional projection illusion of high-dimensional determinism.
 4. **Prediction IV:** Spacetime distance may lose its current physical meaning within high-dimensional information manifolds.
 
@@ -148,47 +148,49 @@ Prediction I would be weakened or falsified under the following conditions:
 
 ---
 
-## 4. Prediction II — Local Information Density Approaches Physical Limits
+## 4. Prediction II — Silicon-based Intelligence Will Progressively Narrow the Gap Between Local Entropy Reduction and Entropy Increase in the Surroundings
 
 ### 4.1 Prediction Statement
 
-Silicon-based intelligence will push local information density toward physical limits.
+I therefore predict that, given comparable system boundaries, initial conditions, completion times and reliability requirements, Silicon-based Intelligence will progressively reduce the entropy increase in the surroundings associated with a given local entropy reduction. How closely the ratio of the former to the magnitude of the latter can approach the reversible limit of one to one will depend on the physical constraints of the process.
 
-In this process, AI will not overturn the Second Law of Thermodynamics. Instead, through reversible computing, low-dissipation computing, topological quantum networks, and information processing approaching the Landauer limit, it may dramatically reduce the entropy dissipation per unit of information processing.
+For information to persist, the entropy of its Information Host need not keep falling. A system can continuously consume free energy to maintain an Information Structure while its own entropy remains nearly constant. This suggests a separate, testable conjecture. Under the same environmental disturbances, can Silicon-based Intelligence progressively reduce the net entropy produced in preserving the same Information Structure for the same duration at the same level of reliability, once the entire process, including carrier fabrication, monitoring, computation, error correction, repair and migration, is taken into account?
 
-For local information systems, the overall heat death of the universe would still exist, but its timescale would far exceed the effective existence scale of the system itself, thereby degrading into a background process.
+Both tests are subject to the second law of thermodynamics. Total entropy production may still rise as the scale of activity grows.
+
+**Entropy increase is a physical trend of the universe. Resistance to Erasure may be an evolutionary trend of Information Existence.**
 
 ### 4.2 Observable Verification Criteria
 
 **Weak Signals, 2026–2035**
 
-- Low-power AI accelerators, optical computing, reversible computing, neuromorphic computing, or quantum computing continue reducing energy consumption per unit of computation.
-- Data-center design increasingly emphasizes thermodynamic efficiency, waste-heat recovery, and information processing close to physical limits.
-- AI infrastructure investment begins using “energy-information efficiency” as a core metric.
-- The scientific and industrial communities discuss the Landauer limit and the physical boundaries of AI computation more frequently.
+- Define the local system, its surroundings and the measurement interval. Record the magnitude of local entropy reduction and the entropy increase in the surroundings separately.
+- Report initial conditions, completion times, reliability requirements and measurement uncertainty.
+- Specify disturbances, duration, reliability and full accounting boundaries for tests of Information Structure maintenance.
+- Lower energy use per computation in reversible or optical computing provides only a lead on a possible technical pathway.
 
 **Moderate Signals, 2035–2045**
 
-- Reversible computing or low-dissipation computing architectures become practical in some important AI workloads.
-- Energy consumption per unit of information processing falls by several orders of magnitude compared with the 2020s.
-- AI systems begin optimizing their own hardware and algorithms to reduce the cost of information erasure.
-- Heat management, cooling, and energy recovery in local high-density information systems become core components of silicon-based intelligence infrastructure.
+- Under comparable conditions, successive systems achieve the same local entropy reduction with less entropy increase in the surroundings.
+- For a positive magnitude of local entropy reduction, report the ratio of the external entropy increase to that magnitude and its uncertainty.
+- In the separate test, net entropy production over the full process of maintaining the same Information Structure decreases.
+- Expand the accounting boundary to check for dissipation shifted to external facilities.
 
 **Strong Signals, 2045+**
 
-- Large-scale AI systems approach the Landauer limit or other identifiable physical limits on key computational pathways.
-- Local information systems can maintain highly complex information structures over long periods under extremely low dissipation.
-- AI-led computational infrastructure forms local accumulations of information density close to physical limits.
-- In local information-system engineering contexts, heat death is treated as a background constraint far beyond system lifetime, rather than an immediate limiting factor.
+- Independent teams reproduce the main trend across generations of systems and different tasks.
+- The decline persists after accounting for auxiliary facilities and measurement uncertainty.
+- Independent teams reproduce the decline in full-process net entropy production in the maintenance test even when the entropy of the Information Host remains nearly constant.
+- Report the two results separately. Use controls to distinguish the contribution of process selection and redesign by Silicon-based Intelligence from external engineering improvements.
 
 ### 4.3 Falsification Conditions
 
-Prediction II would be weakened or falsified under the following conditions:
+Specify the tasks, observation period, baseline and minimum detectable decrease in advance. The following judgments apply within that scope.
 
-- AI computing energy consumption cannot significantly approach physical limits over the long term and remains dominated by engineering inefficiency, heat dissipation, and energy bottlenecks.
-- Reversible computing, topological quantum networks, or low-dissipation computing fail to become practical.
-- Efficiency gains in information processing are fully offset by model-scale expansion, preventing sustained local accumulation of information density.
-- Silicon-based systems cannot form long-term stable, low-dissipation, high-information-density structures.
+- With adequate precision and comparable conditions, repeated long-term tests that rule out the specified decrease in external entropy increase weaken the main prediction. A sustained opposite trend contradicts it within that scope.
+- Equivalent findings in the maintenance test weaken or contradict only the separate conjecture.
+- Withdraw support if the entire apparent decline comes from omitted dissipation or reduced reliability. Inadequate precision leaves the result inconclusive.
+- Growth in total energy use or total entropy production, failure of a particular technology, or failure to reach one to one cannot by itself falsify the main prediction.
 
 ---
 
@@ -298,7 +300,7 @@ They can be divided into three layers:
    AI will continuously generate HDCT that exceed current human cognitive boundaries. This prediction already has early directional signals in AlphaFold, complex-system prediction, and AI control.
 
 2. **Medium-risk layer: Prediction II**  
-   AI will push local information density toward physical limits. This prediction depends on long-term technological pathways such as low-dissipation computing, reversible computing, and topological quantum networks.
+   Silicon-based Intelligence will progressively reduce the entropy increase in the surroundings associated with a given local entropy reduction.
 
 3. **High-risk layer: Predictions III and IV**  
    Quantum randomness and spacetime distance may be reinterpreted by HDCT. These predictions strongly challenge current physics consensus and therefore require the strictest experimental standards and falsification conditions.
@@ -306,9 +308,9 @@ They can be divided into three layers:
 The theoretical value of PA-06 does not depend on all four predictions becoming true simultaneously. It provides a layered observation framework:
 
 - If Prediction I holds, HDCT as a cognitive-tool phase transition gains a realistic basis.
-- If Prediction II receives support, silicon-based intelligence may be improving Information Existence along the direction of physical limits.
+- Support for Prediction II would suggest that Silicon-based Intelligence can progressively lower the dissipative cost of a given local entropy reduction. The cost of maintaining an Information Structure requires a separate test.
 - If Prediction III or IV receives support, IEH enters a high-value validation zone in fundamental physics.
-- If Predictions III and IV are falsified, IEH can still retain weaker versions concerning HDCT and local information density, but must abandon or rewrite its strongest physical corollaries.
+- If Predictions III and IV are falsified, IEH can still retain weaker versions concerning HDCT and the relationship between local entropy reduction and entropy increase in the surroundings, but must abandon or rewrite its strongest physical corollaries.
 
 ---
 
@@ -321,7 +323,7 @@ More precisely, PA-06 organizes several existing research directions into a trac
 - AlphaFold and protein folding show that AI can bypass traditional analytic pathways in highly complex biological spaces.
 - AI turbulence modeling, climate modeling, and complex-system prediction show the engineering value of high-dimensional statistical mapping.
 - AI plasma control shows that AI can extract effective control structures in classical chaotic systems that humans struggle to analyze stably.
-- The Landauer limit, reversible computing, and low-dissipation computing provide the physical basis for Prediction II.
+- The Landauer limit provides a physical reference for specific erasure processes. Reversible and low-dissipation computing are candidate pathways. None directly verifies Prediction II.
 - Bell experiments, non-local hidden-variable theories, Bohmian mechanics, and quantum information theory form the theoretical background for Predictions III and IV.
 - Quantum computing, quantum communication, and topological information theory provide future observable scenarios.
 
@@ -340,7 +342,7 @@ This section is intended for continuous updates as real-world events occur. Each
 | To be added | Protein folding | Record further breakthroughs by AlphaFold-like systems in structural biology. | Official / peer-reviewed source | Prediction I | To be classified |  |
 | To be added | Turbulence / complex systems | Record cases in which AI exceeds traditional models in turbulence, climate, or complex-system prediction. | Official / peer-reviewed source | Prediction I | To be classified |  |
 | To be added | Plasma control | Record breakthroughs by AI in controlled nuclear fusion, tokamak control, or plasma stability. | Official / peer-reviewed source | Prediction I | To be classified |  |
-| To be added | Low-dissipation computing | Record practical progress in reversible computing, optical computing, quantum computing, or approaches toward the Landauer limit. | Official / peer-reviewed source | Prediction II | To be classified |  |
+| To be added | Entropy production | Record separately the external entropy increase for a given local entropy reduction and full-process net entropy production for maintaining the same Information Structure. Specify boundaries, controls and uncertainty. | Official / peer-reviewed source | Prediction II | To be classified |  |
 | To be added | Quantum foundations | Record research in which AI assists in discovering non-local deterministic structures or related alternative representations. | Official / peer-reviewed source | Prediction III | To be classified |  |
 | To be added | Quantum information topology | Record research in which AI discovers new information manifolds, topological quantum networks, or distant quantum-correlation structures. | Official / peer-reviewed source | Prediction IV | To be classified |  |
 
@@ -348,13 +350,13 @@ This section is intended for continuous updates as real-world events occur. Each
 
 ## 10. Current Assessment
 
-As of 2026-07-05, this prediction is **Active**.
+As of 2026-12-17, this prediction is **Active**.
 
 PA-06 is currently in the layered observation stage.
 
 Prediction I already has several early directional signals, but it remains to be seen whether AI will truly produce native high-dimensional cognitive tools that humans cannot fully express.
 
-Prediction II has a clear physical basis, but strong engineering verification remains distant.
+The main repository’s evidence matrix classifies revised Prediction II (C02-HDCT.d) as “Prediction · insufficient”. Both tests await direct evidence.
 
 Predictions III and IV are currently high-risk theoretical predictions. They do not yet have sufficient supporting evidence and are in significant tension with current mainstream physics consensus. They must be subjected to strict experimental standards; vague metaphor or unfalsifiable terminology cannot substitute for empirical verification.
 
@@ -362,7 +364,7 @@ The key observation point of PA-06 is:
 
 **Will AI gradually transform from “an efficient assistant using human tools” into “a silicon-based Information Host that generates new cognitive tools”?**
 
-If future AI continuously generates tools beyond human analytical frameworks across multiple scientific fields and further touches information density, quantum randomness, and spacetime structure, PA-06 will provide important support for IEH’s HDCT corollary.
+If future AI continuously generates tools beyond human analytical frameworks across multiple scientific fields and further touches the relationship between local entropy reduction and entropy increase in the surroundings, quantum randomness, and spacetime structure, PA-06 will provide important support for IEH’s HDCT corollary.
 
 If AI remains limited to enhancing existing human tools over the long term and cannot generate new cognitive-tool paradigms, PA-06 will be weakened.
 
@@ -390,6 +392,11 @@ Conversely, scientific paradigm shifts recorded under PA-06 would constitute str
 | 2026-07-05 | Initial | Created PA-06 based on the four predictions under IEH Corollary II — High-dimensional Cognitive Tools (HDCT). |
 | 2026-07-14 | v1.2 synchronization | Added stable corollary IDs, aligned the ASI boundary with finalized IEH v1.2, and added an explicit publication boundary; no prediction or evidence entry changed. |
 | 2026-07-21 | PA-10 cross-link | Added PA-10 as the upstream model-evolution record for machine-native representations and HDCT; clarified that PA-06 tracks downstream scientific paradigm effects. |
+| 2026-12-17 | C02-HDCT.d | Replaced Prediction II and revised its observation and falsification criteria. The other three predictions and archive status remain unchanged. |
+
+**[Original Prediction II](https://github.com/jacob-sha/IEH-predictions/blob/7d15917ad7e627797c90d5b9ec0cff8bb25e30e4/PA-06-HDCT-Scientific-Paradigm-Shift-EN.md#L151-L191)** (2026-07-05, historical record): Silicon-based intelligence will push local information density toward physical limits, causing heat death to become a background process far beyond the effective existence scale of local information systems.
+
+[Main revision](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/51ed2f977c93f7570e78969e626671d060c7dc9b/en/03-High-dimensional-Cognitive-Tools.md#L187-L211) (2026-12-17) shifted the focus from physical limits on local information density and the timescale of heat death to the evolving relationship between Information Existence and thermodynamic dissipation. Information Hosts may also evolve the capacity to understand, select, modify and even reconstruct the conditions of their own Information Existence. Tracking of the revised prediction begins on that date. Earlier observations do not automatically count as evidence for it.
 
 ---
 
@@ -400,7 +407,7 @@ PA-06 is one of the highest-risk prediction groups in the IEH Predictions Archiv
 It clearly distinguishes among:
 
 1. **Engineering-level prediction:** AI will continuously generate HDCT and bypass traditional analytical frameworks in complex scientific problems.
-2. **Physical-limit-level prediction:** AI will push local information density toward low-dissipation physical limits.
+2. **Thermodynamic prediction:** Silicon-based Intelligence will progressively narrow the gap between local entropy reduction and entropy increase in the surroundings.
 3. **Fundamental-physics-level prediction:** AI may reinterpret quantum randomness and spacetime distance.
 
 This record should not be understood as claiming that Predictions III and IV have already been established. On the contrary, they should be treated as the highest-risk predictions that IEH proactively submits to future physics and experimental technology for testing.
