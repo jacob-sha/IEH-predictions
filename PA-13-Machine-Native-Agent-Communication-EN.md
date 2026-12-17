@@ -13,7 +13,7 @@ legacy_corollary_refs:
 refines:
   - PA-10
 created: 2026-09-10
-last_updated: 2026-09-10
+last_updated: 2026-12-17
 ---
 
 # PA-13: Machine-Native Communication in Agent-Led AI Research
@@ -136,6 +136,7 @@ Assess whether readable reporting accurately predicts or explains task-relevant 
 |---|---|---|---|---|
 | 2026-09-06 | First-party report of expanding agent participation in AI research. | [OpenAI original report](https://openai.com/index/research-acceleration-view-inside-openai/); Evidence Note 024 | Organizational precursor; does not test the communication prediction. | Motivating Context — Not a Prediction Hit |
 | 2026-09-10 | PA-13 drafted locally with separate evidence and prediction roles. | This record and its Chinese counterpart | Establishes the local record date and prospective criteria; not external evidence. | Theory Registration — Local Review Draft |
+| 2026-12-15 | A team made 61,435 permission requests to another agent in one day and added 11 agents for paperwork. | [Anthropic](https://www.anthropic.com/institute/scaling-agents) · [050](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/evidence-notes/050-anthropic-agent-teams-internal-information-transmission-and-higher-level-hosts.md) | Organizational transmission and division of labour. Deduplication was not reported. The share of substantive coordination events is unknown. Learned representations, baseline advantage and transfer were not tested. | Organizational context only. Not counted as a prediction hit. Disclosure date shown, incident date unknown. |
 
 **Chronology boundary:** The motivating report predates this record. It cannot be counted as a successful prospective prediction. Earlier user discussion is acknowledged as the conceptual origin, but this draft does not assign it an unverified date or claim prior public priority. Later discovery of older relevant research must be logged as pre-existing evidence, not a new prediction hit.
 
@@ -213,3 +214,4 @@ No research team is represented as endorsing IEH. No claim is made that PA-13 is
 |---|---|---|
 | 2026-09-10 | Created | Local bilingual draft pairing the organizational evidence in Note 024 with a separate communication prediction. |
 | 2026-09-10 | Boundaries and tests | Distinguished runtime from contribution dominance, learned communication from ordinary protocols, and a readable translation layer from HDCT or EIC. Set initial review dates and prospective test criteria. |
+| 2026-12-17 | Added 050 | Distinguished internal information transmission from machine-native communication. Criteria, assessment and status unchanged. |
