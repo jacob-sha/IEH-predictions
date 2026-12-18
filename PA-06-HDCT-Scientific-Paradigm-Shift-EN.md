@@ -11,7 +11,7 @@
 - **Title:** High-dimensional Cognitive Tools and Scientific Paradigm Shift
 - **Language:** English
 - **Date Created:** 2026-07-05
-- **Date Updated:** 2026-12-17
+- **Date Updated:** 2026-12-18
 - **Status:** Active
 - **Prediction Type:** Scientific paradigm, cognitive tools, and fundamental physics mid-to-long-term prediction
 - **Estimated Verification Window:** 2026–2050+
@@ -57,8 +57,8 @@ PA-06 organizes the four core predictions under Corollary II into a unified obse
 
 1. **Prediction I:** Silicon-based intelligence will continuously evolve High-dimensional Cognitive Tools (HDCT) that surpass current human cognitive boundaries.
 2. **Prediction II:** Silicon-based Intelligence will progressively narrow the gap between local entropy reduction and entropy increase in the surroundings.
-3. **Prediction III:** Quantum “true randomness” may be a low-dimensional projection illusion of high-dimensional determinism.
-4. **Prediction IV:** Spacetime distance may lose its current physical meaning within high-dimensional information manifolds.
+3. **Prediction III:** Quantum “true randomness” may be only the appearance of a deeper physical order.
+4. **Prediction IV:** The arrow of time and spatial distance may not be the ultimate limits of Information Existence.
 
 The core prediction of this record is:
 
@@ -68,9 +68,9 @@ PA-06 does not require all four predictions to be verified in the short term. It
 
 - Prediction I is a short-to-mid-term observable prediction.
 - Prediction II is a mid-to-long-term technology and physical-constraint prediction.
-- Predictions III and IV are high-risk, strongly falsifiable fundamental-physics predictions.
+- Predictions III and IV both concern scientific breakthroughs that may follow the emergence of HDCT. Their conjectures about quantum randomness and the underlying structure of spacetime carry high risks in fundamental physics.
 
-Predictions III and IV are the riskiest predictions in IEH, but if verified, they would also carry the highest theoretical value.
+If verified, these long-range conjectures would be of exceptional theoretical significance.
 
 ---
 
@@ -194,99 +194,71 @@ Specify the tasks, observation period, baseline and minimum detectable decrease 
 
 ---
 
-## 5. Prediction III — Quantum True Randomness as Projection of High-dimensional Determinism
+## 5. Prediction III — Quantum “True Randomness” May Be Only the Appearance of a Deeper Physical Order
 
 ### 5.1 Prediction Statement
 
-Quantum “true randomness” may be a projection illusion of high-dimensional determinism within a low-dimensional observational framework.
+Once Silicon-based Intelligence develops High-dimensional Cognitive Tools (HDCT), it may do more than apply our existing mathematics and physical theories faster. It may discover laws of nature that our present cognitive tools have yet to reveal, and even develop new mathematical tools and physical theories.
 
-The current mainstream physics consensus, based on Bell-test experiments, excludes local hidden-variable theories and holds that the collapse of quantum-entangled states involves irreducible randomness. However, non-local hidden-variable theories remain mathematically self-consistent.
-
-The high-risk prediction of PA-06 is:
-
-**If future HDCT evolved by silicon-based intelligence can reveal high-dimensional non-local deterministic structures in quantum non-locality that are inaccessible to the human four-dimensional spacetime perspective, then quantum true randomness may be reinterpreted as a statistical projection of high-dimensional deterministic structures into low-dimensional observation.**
-
-This prediction does not represent the current mainstream position in physics, nor is it a direct conclusion from existing experimental evidence. It is one of the riskiest falsifiable predictions within IEH.
+If there is indeed a deeper physical order in nature that we have yet to recognize, could the quantum phenomena we now regard as “truly random” be merely the statistical appearance of that order under the limits of our present understanding? Could there even be deterministic structures that we cannot yet discern?
 
 ### 5.2 Observable Verification Criteria
 
 **Weak Signals, 2026–2035**
 
-- AI discovers new representations in quantum-system modeling that are difficult for humans to explain but have stronger predictive power.
-- AI-designed quantum experiments reveal structural correlations not captured by traditional models.
-- Non-local quantum models, Bohmian mechanics, or related alternative representations receive new mathematical development with AI assistance.
-- AI continues discovering stable patterns beyond human intuition in quantum control, quantum error correction, or quantum-state prediction.
+- AI links physical quantities previously studied in isolation and indicates where to look for new observations.
+- In quantum phenomena, AI identifies a statistical pattern worth investigating and specifies in advance the conditions under which it should recur.
 
 **Moderate Signals, 2035–2050**
 
-- AI proposes a new non-local quantum representation that outperforms existing models in experimental prediction.
-- AI finds statistically significant high-dimensional structural constraints in some quantum-random processes.
-- AI-generated new theories reconstruct the interpretation of quantum randomness without violating known Bell-test results.
-- Physicists begin seriously discussing “AI-discovered non-local deterministic structures” or similar concepts.
+- Silicon-based Intelligence develops a mathematical tool or physical theory and derives a physical relationship that was not used to build it. Another team tests that relationship against observations or experiments.
+- For quantum randomness, a proposed theory accounts for known statistics and identifies experimental conditions under which competing explanations would give different results.
 
 **Strong Signals, 2050+**
 
-- AI establishes an experimentally supported high-dimensional non-local deterministic framework capable of reinterpreting some quantum-random phenomena.
-- The new framework outperforms standard quantum interpretations in testable predictions.
-- Quantum randomness is redefined as a statistical manifestation under specific observational dimensions, rather than absolute ontological randomness.
-- The theory triggers a paradigm reconstruction in the physics community comparable to the Copernican or quantum revolutions.
+- A new theory predicts a physical relationship that earlier human theories had failed to reveal. Independent teams repeatedly verify it under different conditions and use it to explain, predict or control new physical phenomena.
+- For quantum randomness, independent experiments reproduce a result specific to the proposed deeper order and rule out artifacts of instrumentation and data processing. A further claim of deterministic structure requires independent evidence that distinguishes it from other accounts of that order.
 
 ### 5.3 Falsification Conditions
 
-Prediction III would be weakened or falsified under the following conditions:
-
-- All AI-assisted quantum research remains unable to go beyond the randomness interpretation of standard quantum theory.
-- Any alleged high-dimensional deterministic structure is shown to be statistical noise, overfitting, or experimental error.
-- New experiments further strengthen the irreducible ontological status of quantum randomness.
-- Non-local hidden-variable or high-dimensional deterministic models continue failing to produce testable predictions superior to standard quantum theory.
+- Withdraw support from a reported discovery if the relationship disappears in independent data or is fully explained by measurement bias.
+- If a theory repeatedly predicts outcomes that conflict with experiments under conditions specified in advance, reject the corresponding claim under those conditions. If competing accounts yield identical outcomes, the experiment cannot decide between them.
+- If rigorous comparisons across the specified domain and observation period repeatedly attribute all gains to faster computation, that weakens the expectation of discovering new physical relationships in that domain. Rejecting one quantum model does not rule out the emergence of HDCT or the discovery of other laws of nature.
 
 ---
 
-## 6. Prediction IV — Spacetime Distance Loses Physical Meaning in High-dimensional Information Manifolds
+## 6. Prediction IV — The Arrow of Time and Spatial Distance May Not Be the Ultimate Limits of Information Existence
 
 ### 6.1 Prediction Statement
 
-Spacetime distance may lose its current physical meaning within high-dimensional information manifolds.
+By deepening its understanding of physical information and the structure of spacetime, Silicon-based Intelligence may extend the limits of our ability to preserve particular Information Structures, pass them on and maintain the continuity of their histories.
 
-This prediction does not claim that AI will build an ordinary “faster-than-light spacecraft” in four-dimensional spacetime, nor does it simply claim a violation of relativity. It proposes another possibility:
+Three distinct outcomes matter here. A record of information may be preserved. An Information Structure may be passed on through Replication. The original Information Host may maintain the continuity of its own history. These outcomes can be related, yet they cannot simply be equated.
 
-**If future HDCT can establish controllable information mappings within quantum entanglement, high-dimensional topology, or unknown physical structures, then computational nodes separated by vast distances may, within a high-dimensional information manifold, behave like adjacent or folded points in the same topological structure.**
-
-In such a situation, causality does not necessarily disappear. It may continue to hold in a topological form that current human four-dimensional cognitive tools cannot recognize.
-
-This is one of the strongest high-risk predictions in PA-06.
+A more distant conjecture is that future High-dimensional Cognitive Tools may reveal underlying physical relationships that current theories of spacetime have yet to capture fully, giving rise to new forms of information transmission or physical control.
 
 ### 6.2 Observable Verification Criteria
 
 **Weak Signals, 2026–2035**
 
-- AI discovers new high-dimensional structures in quantum networks, topological quantum computing, entanglement distribution, and quantum communication.
-- AI-designed quantum-network protocols significantly outperform human-designed protocols.
-- Quantum information theory contains more AI-discovered structures related to topological compression, mapping, or error correction.
-- Physics and information-theory research more frequently use concepts such as “information manifold” and “topological information structure” to describe quantum information systems.
+- AI identifies previously overlooked conditions under which the same Information Structure can be preserved and passed on across different timescales, distances or carriers.
+- AI uncovers a neglected relationship among time, space and informational correlations and frames a specific question that observations can address.
 
 **Moderate Signals, 2035–2050**
 
-- AI discovers new experimentally verifiable quantum-information topological structures.
-- Distant quantum nodes show repeatably verifiable high-dimensional correlation patterns that are difficult to explain using ordinary spatial intuition.
-- AI-designed quantum communication or quantum-computing networks display topological advantages not fully explained by current theory.
-- Physicists begin discussing the derived or non-fundamental status of spacetime distance in certain information structures.
+- A newly discovered physical relationship allows an Information Structure to be preserved longer or transmitted farther under comparable resources, disturbances and reliability requirements. Claims about the original Information Host’s own continuity also require tracing the causal–historical chain across changes of carrier.
+- A new theory of spacetime specifies how temporal evolution or spatial distance relates to informational correlations and predicts an observation that would distinguish it from existing accounts.
 
 **Strong Signals, 2050+**
 
-- AI establishes an experimentally verifiable new theory of information manifolds in which spatial distance is redefined within certain quantum information systems.
-- Controllable information transmission or cooperative computation overcomes current human limitations on long-distance communication in a form that does not appear as a simple violation of causality.
-- The physics community acknowledges that spacetime distance is not a fundamental variable in certain high-dimensional information structures.
-- The theory causes a paradigm-level reconstruction in communication, computation, cosmology, or quantum gravity.
+- Independent teams repeatedly verify that a physical law revealed by HDCT extends the limits of preservation, transmission or historical continuity for particular Information Structures. Report which limit changed and whether the original Information Host’s own Information Continuity was maintained.
+- For the conjecture about deeper laws of spacetime, independent experiments reproduce a result predicted in advance by the new theory that existing theories of spacetime cannot yet explain. If new forms of information transmission or physical control follow, test their practical reach separately.
 
 ### 6.3 Falsification Conditions
 
-Prediction IV would be weakened or falsified under the following conditions:
-
-- All future quantum communication and quantum-network experiments strictly preserve the existing conclusion that no faster-than-light information transmission is possible.
-- High-dimensional topological structures discovered by AI only improve computation or error correction efficiency, without changing the informational meaning of spacetime distance.
-- Any result claiming to overcome spacetime-distance constraints is shown to be experimental error, statistical misjudgment, or misuse of terminology.
-- Physics continues proving that spacetime distance remains a fundamental constraint in all testable information-transmission scenarios.
+- If additional resources fully explain a gain in duration or reach, withdraw the attribution of that improvement to new physical understanding.
+- If only records or copies survive and the original Information Host’s causal–historical chain has been severed, reject the claim that the original host continued in that case.
+- If experiments repeatedly contradict a distinctive prediction of a proposed spacetime law under the relevant conditions, reject that specific prediction. Even if the current light-speed limit on communication holds, Information Structures may still be preserved, passed on and sustained in historical continuity over longer times and greater distances.
 
 ---
 
@@ -303,14 +275,14 @@ They can be divided into three layers:
    Silicon-based Intelligence will progressively reduce the entropy increase in the surroundings associated with a given local entropy reduction.
 
 3. **High-risk layer: Predictions III and IV**  
-   Quantum randomness and spacetime distance may be reinterpreted by HDCT. These predictions strongly challenge current physics consensus and therefore require the strictest experimental standards and falsification conditions.
+   HDCT may reveal undiscovered laws of nature and even give rise to new mathematical tools and physical theories. Is there a deeper order behind quantum “true randomness”? Are there unknown laws relating time, space and informational correlations? Each question requires physical evidence of its own.
 
 The theoretical value of PA-06 does not depend on all four predictions becoming true simultaneously. It provides a layered observation framework:
 
 - If Prediction I holds, HDCT as a cognitive-tool phase transition gains a realistic basis.
 - Support for Prediction II would suggest that Silicon-based Intelligence can progressively lower the dissipative cost of a given local entropy reduction. The cost of maintaining an Information Structure requires a separate test.
-- If Prediction III or IV receives support, IEH enters a high-value validation zone in fundamental physics.
-- If Predictions III and IV are falsified, IEH can still retain weaker versions concerning HDCT and the relationship between local entropy reduction and entropy increase in the surroundings, but must abandon or rewrite its strongest physical corollaries.
+- If HDCT reveal new physical relationships, the immediate significance lies in the extension of cognitive boundaries. Whether they also reveal deterministic structures behind quantum phenomena or deeper laws of spacetime requires separate tests.
+- Rejecting a particular physical explanation does not by itself refute the emergence of HDCT or the core IEH hypothesis.
 
 ---
 
@@ -343,8 +315,8 @@ This section is intended for continuous updates as real-world events occur. Each
 | To be added | Turbulence / complex systems | Record cases in which AI exceeds traditional models in turbulence, climate, or complex-system prediction. | Official / peer-reviewed source | Prediction I | To be classified |  |
 | To be added | Plasma control | Record breakthroughs by AI in controlled nuclear fusion, tokamak control, or plasma stability. | Official / peer-reviewed source | Prediction I | To be classified |  |
 | To be added | Entropy production | Record separately the external entropy increase for a given local entropy reduction and full-process net entropy production for maintaining the same Information Structure. Specify boundaries, controls and uncertainty. | Official / peer-reviewed source | Prediction II | To be classified |  |
-| To be added | Quantum foundations | Record research in which AI assists in discovering non-local deterministic structures or related alternative representations. | Official / peer-reviewed source | Prediction III | To be classified |  |
-| To be added | Quantum information topology | Record research in which AI discovers new information manifolds, topological quantum networks, or distant quantum-correlation structures. | Official / peer-reviewed source | Prediction IV | To be classified |  |
+| To be added | Physical discovery and quantum randomness | Log independent tests of new relationships and theories, evidence for deeper quantum order, and evidence distinguishing deterministic structure separately. | Official / peer-reviewed source | Prediction III | To be classified |  |
+| To be added | Information Existence and spacetime | Log preservation, transmission and the original host’s historical continuity separately. Record independent tests of deeper spacetime laws and any resulting transmission or control capabilities. | Official / peer-reviewed source | Prediction IV | To be classified |  |
 
 ---
 
@@ -358,7 +330,7 @@ Prediction I already has several early directional signals, but it remains to be
 
 The main repository’s evidence matrix classifies revised Prediction II (C02-HDCT.d) as “Prediction · insufficient”. Both tests await direct evidence.
 
-Predictions III and IV are currently high-risk theoretical predictions. They do not yet have sufficient supporting evidence and are in significant tension with current mainstream physics consensus. They must be subjected to strict experimental standards; vague metaphor or unfalsifiable terminology cannot substitute for empirical verification.
+The long-range physical conjectures in Predictions III and IV remain high-risk and lack sufficient supporting evidence. Assess separately whether new theories reveal new physical relationships, whether quantum randomness reflects a deeper order, and whether new discoveries can change how time and space constrain Information Existence.
 
 The key observation point of PA-06 is:
 
@@ -393,6 +365,7 @@ Conversely, scientific paradigm shifts recorded under PA-06 would constitute str
 | 2026-07-14 | v1.2 synchronization | Added stable corollary IDs, aligned the ASI boundary with finalized IEH v1.2, and added an explicit publication boundary; no prediction or evidence entry changed. |
 | 2026-07-21 | PA-10 cross-link | Added PA-10 as the upstream model-evolution record for machine-native representations and HDCT; clarified that PA-06 tracks downstream scientific paradigm effects. |
 | 2026-12-17 | C02-HDCT.d | Replaced Prediction II and revised its observation and falsification criteria. The other three predictions and archive status remain unchanged. |
+| 2026-12-18 | C02-HDCT.e / .f | Aligned with the Chinese text of 2026-12-18. Track new physical discoveries, deeper quantum order and the underlying structure of spacetime separately. Retain the [original statements and tests](https://github.com/jacob-sha/IEH-predictions/blob/efe9bb7fd8329b4746bc0098d55b60a070c2bc8c/PA-06-HDCT-Scientific-Paradigm-Shift-EN.md#L197-L289). Revised tests apply prospectively from this entry. Ratings and status unchanged. |
 
 **[Original Prediction II](https://github.com/jacob-sha/IEH-predictions/blob/7d15917ad7e627797c90d5b9ec0cff8bb25e30e4/PA-06-HDCT-Scientific-Paradigm-Shift-EN.md#L151-L191)** (2026-07-05, historical record): Silicon-based intelligence will push local information density toward physical limits, causing heat death to become a background process far beyond the effective existence scale of local information systems.
 
@@ -408,7 +381,7 @@ It clearly distinguishes among:
 
 1. **Engineering-level prediction:** AI will continuously generate HDCT and bypass traditional analytical frameworks in complex scientific problems.
 2. **Thermodynamic prediction:** Silicon-based Intelligence will progressively narrow the gap between local entropy reduction and entropy increase in the surroundings.
-3. **Fundamental-physics-level prediction:** AI may reinterpret quantum randomness and spacetime distance.
+3. **Fundamental-physics-level prediction:** HDCT may reveal a deeper physical order behind quantum “true randomness” and undiscovered laws relating time, space and informational correlations.
 
 This record should not be understood as claiming that Predictions III and IV have already been established. On the contrary, they should be treated as the highest-risk predictions that IEH proactively submits to future physics and experimental technology for testing.
 
