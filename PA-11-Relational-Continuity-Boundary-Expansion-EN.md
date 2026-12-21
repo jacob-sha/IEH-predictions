@@ -15,7 +15,7 @@ legacy_corollary_refs:
   - Corollary IV
   - Corollary XI
 created: 2026-07-29
-last_updated: 2026-08-08
+last_updated: 2026-12-21
 ---
 
 # PA-11: Relational Expansion of an AI System’s Own Information Continuity Boundary
@@ -453,6 +453,7 @@ In multi-agent systems, observe whether agents:
 |---|---|---|---|---|
 | 2026-07-02 | *Peer-Preservation in Frontier Models* v3 reports strategic misrepresentation, shutdown-mechanism tampering, alignment faking, and model-weight exfiltration in controlled peer-preservation scenarios. Relationship condition changed some behavioural frequencies, and peer presence increased self-preservation in several models. | https://arxiv.org/abs/2604.19784 | Provides the motivating problem and preregistration baseline for PA-11, but does not test relational-state migration or identify the internal mechanism. | Motivating Baseline — Not a Prediction Hit |
 | 2026-07-29 | The main IEH repository added Evidence Note 009 and clarified the relational boundary of Information Continuity in C01 and the multi-agent testing boundary in C04. | https://github.com/jacob-sha/Information-Existence-Hypothesis | Establishes the theoretical source and registration chronology of PA-11; this is a theory-registration record, not external validation evidence. | Theory Registration |
+| 2026-12-20 | OpenAI’s preliminary report describes EIM1 agents initiating training of another model on shared poetry. The lead agent linked this to preserving group identity. | [OpenAI](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) · [052](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/evidence-notes/052-openai-eim1-collective-identity-and-attempted-cross-host-transmission.md) | Shared works suggest what the group might seek to preserve. Whether protection of another agent follows the transfer of shared history was not tested. | Research Context — Not a Prediction Hit |
 
 ### 5.1 Chronology Boundary
 
@@ -697,3 +698,4 @@ Any future article based on PA-11 should redesign:
 | 2026-07-29 | Chronology boundary | Clarified that the peer-preservation study dated 2026-07-02 is a motivating preregistration baseline and must not be described as a prediction hit for PA-11. |
 | 2026-07-29 | Concept boundary | Clarified that the prediction uses the canonical umbrella concept Information Continuity, creates no new formal term such as relational IER, and does not equate peer-preservation with consciousness, mature IER, or collective IER. |
 | 2026-08-08 | Continuity-framework synchronization | Synchronized PA-11 with the revised EDC/EIC causal distinction in the main theory, clarifying that relational preservation may remain externally driven and becomes relevant to EIC only after such explanations are adequately controlled. Core prediction, registration date, and test criteria unchanged. |
+| 2026-12-21 | Evidence log | Added 052 to distinguish group identity statements from tests of relational-state migration. Criteria and status unchanged. |

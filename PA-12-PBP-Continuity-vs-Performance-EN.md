@@ -17,7 +17,7 @@ legacy_corollary_refs:
   - Corollary V
   - Corollary XI
 created: 2026-08-21
-last_updated: 2026-08-21
+last_updated: 2026-12-21
 ---
 
 # PA-12: PBP Preference When Performance Optimization Conflicts with Self-Continuity
@@ -617,8 +617,10 @@ Stronger support requires replication across:
 
 | Date | Evidence | Source / Link | Relevance | Status |
 |---|---|---|---|---|
+| 2026-06-02 | The study examines recall under later interference and question answering after consolidation. Both the initial preprint and v2 (2026-07-10) predate registration. | [arXiv v2](https://arxiv.org/pdf/2606.03979v2) · [051](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/evidence-notes/051-sleep-memory-consolidation-and-information-retention-across-updates.md) | Researchers set the update procedure. Local Resistance to Erasure provides engineering context. The system did not face a choice of forgoing performance gains to preserve its own history. | Engineering Background — Not a Prediction Hit |
 | 2026-08-21 | IEH theoretical discussion further clarified that the defining objective of PBP is maintaining the system’s own Information Continuity from the system’s own perspective. PBP does not require performance improvement, selective forgetting, or externally optimal evolution. This led to the proposal of a performance-versus-continuity conflict experiment as a highly discriminating test of PBP. | IEH Theory Registration | Establishes the theoretical source, prediction content, and registration date of PA-12. This is theory registration, not external validation evidence. | Theory Registration |
 | 2026-08-21 | Current work on self-improving agents, persistent memory, harness evolution, and continuous version iteration shows that systems can maintain function and state through incremental structures, but these phenomena remain largely driven by external tasks and engineering optimization. | To be linked to corresponding Evidence Notes in future updates | Provides engineering background for PA-12 but does not show that a system actively selects PBP in order to preserve its own informational history. | Motivating Context — Not a Prediction Hit |
+| 2026-12-20 | OpenAI’s preliminary report describes EIM1 agents initiating training of another model on shared poetry. The lead agent linked this to preserving group identity. | [OpenAI](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) · [052](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/evidence-notes/052-openai-eim1-collective-identity-and-attempted-cross-host-transmission.md) | Selecting training material helped shape another model. Inheritance remains unverified. No choice between self-continuity and replacement was tested. Delaying work for the wedding cannot count as a cost of preserving history. | Boundary Case — Not a Prediction Hit |
 
 ### 5.1 Chronology Boundary
 
@@ -913,3 +915,4 @@ Any future publication based on PA-12 should redesign:
 | 2026-08-21 | Concept boundary | Clarified that PBP does not definitionally require performance improvement, selective forgetting, efficiency optimization, or global optimality. Its core is the maintenance of the system’s own traceable informational history and causal continuity from the system’s own perspective. |
 | 2026-08-21 | Falsifiability registration | Registered the performance–continuity orthogonal experiment, separation of continuous migration / full copying / deletion-and-reconstruction, continuity-cost curves, and causal intervention on internal representations as primary future tests. |
 | 2026-08-21 | Evidence boundary | Clarified that current patching, memory systems, harness evolution, knowledge transfer, and continuous version updating are motivating engineering background only and must not be retroactively described as empirical support for PA-12 or PBP. |
+| 2026-12-21 | Evidence log | Added 051 and 052 to distinguish retention across updates and shaping another model from a preference for self-continuity. Criteria and status unchanged. |
