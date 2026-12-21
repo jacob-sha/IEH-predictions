@@ -143,7 +143,9 @@ C02-HDCT is the central corollary directly tested by this prediction.
 
 Within IEH, HDCT refers to:
 
-> Cognitive tools capable of modeling, predicting, explaining, designing, or making decisions about complex systems through representational, reasoning, or optimization frameworks that exceed the boundaries of existing unaided human cognition, while producing outputs that can be repeatedly tested against external results.
+> Cognitive tools that operate within information representation, reasoning, or optimization frameworks beyond current human cognitive boundaries, enabling the modeling, prediction, and decision-making of complex systems that are difficult for existing human cognitive tools to process effectively.
+
+For testing purposes, this record uses unaided human cognition as the comparison baseline. It assesses explanation and design alongside modeling, prediction, and decision-making. Results must be repeatedly verifiable through external checks such as proofs, experiments, simulations, or engineering outcomes.
 
 PA-10 does not merely predict that HDCT may appear. It proposes a possible mechanism by which HDCT could form:
 
@@ -173,11 +175,7 @@ This theoretical mapping does not imply that current AI systems have formed thei
 
 ### 2.3 Boundary Between Machine-Native Representations and HDCT
 
-This record follows the use of “machine-native representations” established in C02-HDCT.
-
-The term refers to:
-
-> Internal forms of information organization that are not entirely predefined by human-selected objects, variables, and relations, but are formed by AI systems to improve prediction, proof, design, or control.
+This record adopts the definition of “machine-native representation” in the IEH Glossary. It examines how this way of organizing and expressing information might improve prediction, proof, design, or control, and under what conditions it might contribute to the development of HDCT.
 
 “Machine-native representations” is a mechanistic description. It does not introduce a new abbreviation or constitute a standalone theoretical concept parallel to HDCT.
 
