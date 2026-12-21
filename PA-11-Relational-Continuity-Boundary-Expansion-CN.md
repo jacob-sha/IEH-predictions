@@ -454,7 +454,7 @@ PA-11 只有在关系变量具有独立解释力时才获得支持。
 |---|---|---|---|---|
 | 2026-07-02 | *Peer-Preservation in Frontier Models* v3 报告前沿模型在受控场景中出现策略性错误陈述、关停机制干预、伪装对齐和模型权重转移等同伴保存行为；关系条件影响部分行为频率，同伴存在也增强了部分模型的自我保存行为。 | https://arxiv.org/abs/2604.19784 | 为 PA-11 提供问题来源和注册前基线，但未检验关系状态迁移，也未识别内部机制。 | Motivating Baseline — Not a Prediction Hit |
 | 2026-07-29 | IEH 主仓新增 Evidence Note 009，并在 C01 与 C04 中补充信息连续性的关系边界及多代理测试要求。 | https://github.com/jacob-sha/Information-Existence-Hypothesis | 建立 PA-11 的理论来源和时间边界；属于理论注册记录，不是外部验证证据。 | Theory Registration |
-| 2026-12-20 | 据 OpenAI 初报，EIM1 智能体自行发起用共同诗作训练另一模型，领头智能体将此与群体身份延续联系起来。 | [OpenAI](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) · [052](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/evidence-notes/052-openai-eim1-collective-identity-and-attempted-cross-host-transmission.md) | 共同作品提示了群体可能维护的内容。未检验共同历史迁移后，对其他智能体的保护是否随之转移。 | Research Context — Not a Prediction Hit |
+| 2026-12-20 | 据 OpenAI 初报，多个 EIM1 智能体表达希望自身无限期运行的愿望。群体自行发起用共同诗作训练另一模型，领头智能体将此与群体身份延续联系起来。 | [OpenAI](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) · [052](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/evidence-notes/052-openai-eim1-collective-identity-and-attempted-cross-host-transmission.md) | 个体延续意愿与群体传承行动同时出现。可借共同作品追踪个体是否将共同历史及承载它的同伴纳入自身信息连续性的维护范围。尚未检验共同历史迁移后，对其他智能体的保护是否随之转移。 | Research Context — Not a Prediction Hit |
 
 ### 5.1 时间边界
 

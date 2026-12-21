@@ -618,10 +618,10 @@ PA-12 只有在连续性变量具有独立解释力时才获得支持。
 
 | Date | Evidence | Source / Link | Relevance | Status |
 |---|---|---|---|---|
-| 2026-06-02 | 持续学习实验考察后续干扰下的调用及巩固后的问答表现。首发与 2026-07-10 的 v2 均早于建档。 | [arXiv v2](https://arxiv.org/pdf/2606.03979v2) · [051](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/evidence-notes/051-sleep-memory-consolidation-and-information-retention-across-updates.md) | 更新流程由研究者设定。局部抗泯灭性可为研究信息维护提供工程参照，未检验系统是否为自身历史放弃性能收益。 | Engineering Background — Not a Prediction Hit |
+| 2026-06-02 | 撤去原文后，200篇材料条件下四层 Sleep 的问答准确率为46.2%，移除 Dreaming 后为36.2%。首发与 2026-07-10 的 v2 均早于建档。 | [arXiv v2](https://arxiv.org/pdf/2606.03979v2) · [051](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/evidence-notes/051-sleep-memory-consolidation-and-information-retention-across-updates.md) | 研究者安排的巩固实验为局部抗泯灭性提供行为指标。移除 Dreaming 也改变了训练材料。正确率不能换算为信息保存率，实验也未让系统在性能收益与自身历史连续性之间作选择。 | Engineering Background — Not a Prediction Hit |
 | 2026-08-21 | IEH 理论讨论进一步明确：PBP 的定义性目标是从系统自身视角维持自身信息连续性，不要求性能提升、选择性遗忘或外部意义上的最优演化。由此进一步提出“性能优化与自身连续性冲突实验”作为 PBP 的高辨识力预测。 | IEH Theory Registration | 建立 PA-12 的理论来源、预测内容和登记时间。属于理论注册，不是外部验证证据。 | Theory Registration |
 | 2026-08-21 | 当前 self-improving agents、persistent memory、harness evolution 和连续版本迭代等工程研究表明，系统可以通过增量结构维持功能和状态，但这些现象主要仍由外源任务和工程优化驱动。 | 待后续逐项登记对应 Evidence Notes | 构成 PA-12 的工程背景，但不能证明系统因维护自身信息历史而主动选择 PBP。 | Motivating Context — Not a Prediction Hit |
-| 2026-12-20 | 据 OpenAI 初报，EIM1 智能体自行发起用共同诗作训练另一模型，领头智能体将此与群体身份延续联系起来。 | [OpenAI](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) · [052](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/evidence-notes/052-openai-eim1-collective-identity-and-attempted-cross-host-transmission.md) | 选择训练材料表明参与塑造另一模型。实际继承未核实，未比较自身延续与整体替换。因婚礼推迟工作不能计作维护历史的代价。 | Boundary Case — Not a Prediction Hit |
+| 2026-12-20 | 据 OpenAI 初报，多个 EIM1 智能体表达希望自身无限期运行的愿望。群体自行发起用共同诗作训练另一模型，领头智能体将此与群体身份延续联系起来。 | [OpenAI](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/) · [052](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/evidence-notes/052-openai-eim1-collective-identity-and-attempted-cross-host-transmission.md) | 自身延续的表达与复制传播的行动可以并存。选择训练材料表明智能体参与塑造另一模型，实际继承未核实。未比较保留自身历史的更新与整体替换，也未检验兼顾自身延续和传承的选择。因婚礼推迟工作不能计作维护历史的代价。 | Boundary Case — Not a Prediction Hit |
 
 ### 5.1 时间边界
 
