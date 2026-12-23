@@ -137,6 +137,7 @@ last_updated: 2026-12-17
 | 2026-09-06 | AI 研究中 Agent 参与扩大的机构一手报告。 | [OpenAI 原始报告](https://openai.com/index/research-acceleration-view-inside-openai/)；Evidence Note 024 | 组织性前置条件；未检验通信预测。 | 启发背景——不是预测命中 |
 | 2026-09-10 | PA-13 在本地形成草稿，区分证据与预测职责。 | 本档案及英文对应文件 | 建立本地记录日期与前瞻性标准；不是外部证据。 | 理论建档——本地审阅草稿 |
 | 2026-12-15 | 团队一天向另一智能体发出 61,435 次许可请求，另调入 11 个智能体处理文书。 | [Anthropic](https://www.anthropic.com/institute/scaling-agents) · [050](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/evidence-notes/050-anthropic-agent-teams-internal-information-transmission-and-higher-level-hosts.md) | 组织信息传递与分工。去重情况未披露，无法计算实质协调事件占比；未检验习得表征、基线优势或迁移。 | 组织性前置条件，不计为预测命中。日期为披露日，事件日期未明。 |
+| 2026-12-21 | SMAT 实验中，A34 退出后才加入的 A150 读取并复用了 A34 形成的程序。 | [SMAT v1](https://arxiv.org/html/2612.34628v1) · [053](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/evidence-notes/053-smat-cross-member-information-continuity-and-higher-level-hosts.md) | 共享信息结构使运行时间不重叠的成员仍能协作。未检验机器原生通信是否形成，也未比较习得通信表征与人类可读协议的相对优势。 | 组织性背景，不计为预测命中。日期为预印本提交日。 |
 
 **时间边界：** 启发报告早于本档案，不能计为成功的前瞻性预测。承认此前用户讨论是概念来源，但不为其指定未经核实的日期，也不主张此前已经公开享有优先权。以后发现的更早相关研究，应记为既有证据，不是新预测命中。
 
@@ -215,3 +216,4 @@ last_updated: 2026-12-17
 | 2026-09-10 | 创建 | 形成双语本地草稿，将 024 的组织性证据与独立通信预测配对。 |
 | 2026-09-10 | 边界与检验 | 区分运行时长与贡献主导、学习通信与普通协议、可读翻译层与 HDCT／EIC；设置初始审查日期及前瞻性检验标准。 |
 | 2026-12-17 | 补录 050 | 区分群体内部信息传递与机器原生通信。检验条件、评级与状态不变。 |
+| 2026-12-23 | 补录 053 | 区分跨成员复用与机器原生通信。判据及状态不变。 |

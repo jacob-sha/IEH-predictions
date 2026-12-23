@@ -101,6 +101,7 @@ Sentry 是本预测的具体启发对象，不是“只隔离芯片、不控制�
 | 2026-10-21 | [S1：NVIDIA 工程团队 Sentry 技术说明](https://developer.nvidia.com/blog/inside-nvidia-sentry-secure-ai-agents-at-runtime/)。 | 描述独立硬件信任域；Sentry 当时计划于2027年初可用。隔离时延为厂商宣称，非独立基准。 | Neutral／设计记录，非失效证据 |
 | 2026-10-21 | [S3：NVIDIA 参考设计技术文档](https://docs.nvidia.com/enterprise-reference-architectures/secure-agent-workspace-reference-design/latest/abstract.html)，页面更新日期。 | 区分控制目标、实现与证明责任；不能从采用硬件推定端到端效果。 | Neutral／架构背景 |
 | 2026-10-22 | 本地创建 PA-14 双语档案。 | 建立初始版本及窗口；同日 v0.2 修订判定结构，撤除统一数值门槛；不构成外部实证。 | 理论建档／本地草稿 |
+| 2026-12-22 | [METR](https://metr.org/blog/2026-12-22-anthropic-control-assessment/) · [054](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/evidence-notes/054-metr-ai-judges-training-data-selection-and-informational-agency.md) AI 审查、智能体编辑与人工批准后，两个内部模型使用了排除 91 个原要求纳入样本的数据集。 | 监督输入与多角色交接需要独立核验。未检验硬件隔离失效或跨控制域越界风险的变化。 | 中性控制边界材料，不计为预测命中。日期为披露日，事件确切日期未核实。 |
 
 S1–S3 于2026-10-22核验；采用技术正文及原始报告，不采用自动摘要或媒体转述。S1 定位：独立安全层、交互控制、可信记录、分层保护；S3 定位：架构说明及成熟度模型。网页为动态记录，后续应保存所测版本与日期。主仓 Evidence Note 034 是背景汇总，不计为独立来源。上述材料均早于建档，不得追认为预测成功。
 
@@ -132,3 +133,4 @@ PA-11 研究关系性连续性边界，PA-13 研究通信形式；本篇研究�
 |---|---|---|
 | 2026-10-22 | 创建 v0.1 | 据用户提出的跨硬件／协作与隔离局限判断，建立双语本地预测；设置 P1/P2、前瞻窗口、来源边界及证伪条件；尚未提交或公开发布。 |
 | 2026-10-22 | 修订 v0.2 | 经用户审阅，收紧为交接处风险集中趋势及连续控制价值；撤除无实证依据的统一数值门槛，要求实验前独立论证判定参数；保留 v0.1 修订历史、反例责任及原窗口，不宣称已验证。 |
+| 2026-12-23 | 补录 054 | 区分审批流程中的信息选择与跨域风险检验。判据及状态不变。 |
