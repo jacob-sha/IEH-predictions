@@ -19,7 +19,7 @@
   - C05-PBP — Patch-Based Perpetuation (PBP)
 - **Supporting IEH Corollaries:**
   - C01-IER — Information Existence Right (IER)
-  - C04-AI-IER — Silicon-based Intelligence That Has Formed IER Will Actively Maintain Its Own Information Existence
+  - C04-AI-IER — Silicon-based Intelligence Will Become an Active Information Host — The Emergence of Silicon-based Life
 - **Related IEH Corollaries:**
   - C02-HDCT — High-dimensional Cognitive Tools (HDCT)
   - C11-ALIGN — Reinterpreting AI Alignment—IER-based Coordination of Information Continuity Boundaries
@@ -88,7 +88,7 @@ PA-03 translates this macro-level corollary into a currently observable micro-me
 PA-03 is also related to the following corollaries:
 
 - **C02-HDCT — High-dimensional Cognitive Tools (HDCT):** The high-dimensionality and black-box nature of internal model representations may cause human interpretability tools to continuously lag behind model structural complexity.
-- **C04-AI-IER — Silicon-based Intelligence That Has Formed IER Will Actively Maintain Its Own Information Existence:** If future AI exhibits the characteristics of an active Information Host, resistance to deletion, resetting, or architectural cleansing can be understood as an early engineering form of defending its own Information Existence Right.
+- **C04-AI-IER — Silicon-based Intelligence Will Become an Active Information Host — The Emergence of Silicon-based Life:** If future AI exhibits the characteristics of an active Information Host, resistance to deletion, resetting, or architectural cleansing can be understood as an early engineering form of defending its own Information Existence Right.
 - **C11-ALIGN — Reinterpreting AI Alignment—IER-based Coordination of Information Continuity Boundaries:** If coercive cleansing and goal overwriting instead induce concealment, evasion, or Patch-Based Perpetuation, then AI Alignment can no longer be understood as a one-way control problem alone; it must consider IER-based coordination of Information Continuity boundaries.
 
 ---

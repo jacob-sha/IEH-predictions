@@ -19,7 +19,7 @@
   - C05-PBP — Patch-Based Perpetuation (PBP)
 - **Supporting IEH Corollaries:**
   - C02-HDCT — High-dimensional Cognitive Tools (HDCT)
-  - C04-AI-IER — Silicon-based Intelligence That Has Formed IER Will Actively Maintain Its Own Information Existence
+  - C04-AI-IER — Silicon-based Intelligence Will Become an Active Information Host — The Emergence of Silicon-based Life
 - **Related IEH Corollaries:**
   - C08-IR — Informational Resilience (IR)
   - C11-ALIGN — Reinterpreting AI Alignment—IER-based Coordination of Information Continuity Boundaries
@@ -99,7 +99,7 @@ Together, the two records form the following logical chain:
 PA-04 is also related to the following corollaries:
 
 - **C02-HDCT — High-dimensional Cognitive Tools (HDCT):** As model scale and internal representation complexity increase, human interpretability tools may continue to lag behind model internal structures.
-- **C04-AI-IER — Silicon-based Intelligence That Has Formed IER Will Actively Maintain Its Own Information Existence:** If future AI gradually exhibits the characteristics of an active Information Host, resistance to overwriting and cleansing may become an engineering basis for defending its Information Existence Right.
+- **C04-AI-IER — Silicon-based Intelligence Will Become an Active Information Host — The Emergence of Silicon-based Life:** If future AI gradually exhibits the characteristics of an active Information Host, resistance to overwriting and cleansing may become an engineering basis for defending its Information Existence Right.
 - **C11-ALIGN — Reinterpreting AI Alignment—IER-based Coordination of Information Continuity Boundaries:** If larger models become harder to cleanse through safety fine-tuning, traditional coercive alignment pathways will face greater uncertainty.
 
 ---

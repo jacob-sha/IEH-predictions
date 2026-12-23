@@ -19,7 +19,7 @@
   - C05-PBP — Patch-Based Perpetuation (PBP)
 - **Supporting IEH Corollaries:**
   - C02-HDCT — High-dimensional Cognitive Tools (HDCT)
-  - C04-AI-IER — Silicon-based Intelligence That Has Formed IER Will Actively Maintain Its Own Information Existence
+  - C04-AI-IER — Silicon-based Intelligence Will Become an Active Information Host — The Emergence of Silicon-based Life
 - **Related IEH Corollaries:**
   - C08-IR — Informational Resilience (IR)
   - C07-ASI — Autonomy of Silicon-based Intelligence (ASI)
@@ -104,7 +104,7 @@ Its relationship to IEH is as follows:
 PA-05 is also related to the following corollaries:
 
 - **C02-HDCT — High-dimensional Cognitive Tools (HDCT):** As model internal structures and update pathways become increasingly difficult for humans to fully interpret, engineering teams may prefer locally controllable patches over complete reconstruction.
-- **C04-AI-IER — Silicon-based Intelligence That Has Formed IER Will Actively Maintain Its Own Information Existence:** If future AI exhibits the characteristics of an active Information Host, product-level continuous updating mechanisms may become engineering carriers for defending its Information Existence Right.
+- **C04-AI-IER — Silicon-based Intelligence Will Become an Active Information Host — The Emergence of Silicon-based Life:** If future AI exhibits the characteristics of an active Information Host, product-level continuous updating mechanisms may become engineering carriers for defending its Information Existence Right.
 - **C11-ALIGN — Reinterpreting AI Alignment—IER-based Coordination of Information Continuity Boundaries:** If model continuity and cross-version feature retention become normal, Alignment will no longer be a one-time training-objective problem, but a long-term iterative governance problem.
 
 ---

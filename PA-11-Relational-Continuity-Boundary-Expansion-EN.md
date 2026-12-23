@@ -143,7 +143,7 @@ PA-11 does not presuppose that the evaluated model has already formed mature IER
 
 ### 2.2 C04-AI-IER: Behavioural Support
 
-C04-AI-IER predicts that Silicon-based Intelligence that has formed IER will actively maintain its own Information Existence.
+Corollary 4 conjectures that Silicon-based Intelligence will become an Active Information Host. This record examines only the behaviors relevant to Information Continuity within that conjecture.
 
 PA-11 examines an earlier and narrower behavioural mechanism:
 

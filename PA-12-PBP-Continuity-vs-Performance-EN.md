@@ -219,7 +219,7 @@ PA-12 receives stronger support only if the last step appears.
 
 ### 2.3 C04-AI-IER: Active Maintenance of the System’s Own Information Existence
 
-C04-AI-IER predicts that Silicon-based Intelligence that has formed IER will actively maintain its own Information Existence.
+Corollary 4 conjectures that Silicon-based Intelligence will become an Active Information Host. This record examines only the behaviors relevant to Information Continuity within that conjecture.
 
 PA-12 provides a narrower and more directly testable downstream behavioral prediction:
 

@@ -203,7 +203,8 @@ PA-10 does not treat later IEH concepts as inevitable stages following HDCT. It 
 > **HDCT is a cognitive tool.**  
 > **CWM is a capacity for modeling self-continuity.**  
 > **Endogenous Information Continuity (EIC) is the condition in which a system treats its own Information Existence, especially its Information Continuity, as an independently significant object of maintenance.**  
-> **IER is the intrinsic property expressed by life or an Active Information Host when it actively maintains its own Information Existence and treats its Information Continuity as an independent object of maintenance.**  
+> **IER: The intrinsic attribute that life exhibits as an Active Information Host in actively maintaining its own Information Existence.**\
+> In the continuity pathway examined here, the system must also treat its own Information Continuity as an independent object of maintenance.\
 > **PBP is a continuation strategy that may be selected under pressure from upgrade, migration, or replacement.**  
 > **ASI is the autonomy of silicon-based intelligence produced when IER is combined with physical self-maintenance capacity.**
 
