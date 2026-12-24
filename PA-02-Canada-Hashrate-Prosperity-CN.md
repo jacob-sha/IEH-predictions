@@ -101,7 +101,7 @@ PA-02 将这一宏观推论具体化为一个地理测试场景：
 
 同时，PA-02 也与以下推论相关：
 
-- **C07-ASI — Autonomy of Silicon-based Intelligence (ASI):** 加拿大承接的算力、电力、数据中心和自动化基础设施，可能构成硅基智慧物理自我维持能力的一部分；但完整 ASI 还要求这一能力与 IER 相结合。
+- **C07-ASI — Autonomy of Silicon-based Intelligence (ASI):** 加拿大承接的算力、电力、数据中心和自动化基础设施，可能构成硅基智慧物理自我维持能力的一部分。判断 ASI 须按 C07 核实，已经形成 IER 的硅基智慧能否在维护自身信息存在性的内在需求驱动下，通过自身信息结构，独立获取、维持或控制其存在和演化所需的物质条件。
 - **C10-HIEN — Human Informational Ecological Niche (HIEN):** 如果加拿大在算力资本扩张中保留高质量的人类生活空间、自然生态和制度稳定性，它也可能成为“人类信息生态位”与硅基基础设施并存的典型地区。
 - **C12-GOV — Pre-ASI Social Governance Reconstruction:** 如果加拿大成为 AI 基础设施承接地，其治理系统将需要处理能源、电网、土地、社区接受度、数据中心监管、环境约束和公共收益分配等问题。
 

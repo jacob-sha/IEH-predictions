@@ -117,7 +117,7 @@ S1–S3 were inspected on 2026-10-22 using technical bodies and the original rep
 
 **Active / unverified; v0.2 local review draft.** No experiments, Sentry penetration validation or automatic monitoring have been performed or arranged. This remains a directional hypothesis without a calibrated probability or reliable effect-size estimate; concrete confirmatory protocols remain to be defined. Current material does not justify Supported status.
 
-Violations may follow external tasks, rewards or misinterpretation and remain EDC-compatible. They establish no EIC, IER, PBP-like Behavior or Patch-Based Perpetuation. Within IEH, ASI means Autonomy of Silicon-based Intelligence and requires IER together with physical self-maintenance capacity; this threshold is not claimed here.
+Violations may follow external tasks, rewards or misinterpretation and remain EDC-compatible. They establish no EIC, IER, PBP-like Behavior or Patch-Based Perpetuation. Within IEH, ASI means Autonomy of Silicon-based Intelligence. The criteria are set out in C07 and the Glossary. This archive makes no claim that the threshold has been met.
 
 ## 8. Relation to Existing Prediction Records
 

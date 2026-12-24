@@ -117,7 +117,7 @@ S1–S3 于2026-10-22核验；采用技术正文及原始报告，不采用自�
 
 **Active／尚未验证；v0.2 本地审阅草稿。** 未运行实验，未发现或验证 Sentry 渗透，未设置自动监控。当前仅为方向性假说，尚不足以给出校准概率或可靠效应量；具体确认性协议仍待制定。不得据当前材料标记 Supported。
 
-越界可以由外部任务、奖励或错误解释驱动，与 EDC 相容；不建立 EIC、IER、PBP-like Behavior 或补丁式延续。IEH 中 ASI 指 Autonomy of Silicon-based Intelligence，须结合 IER 与物理自我维持能力；本档案不宣称达到该门槛。
+越界可以由外部任务、奖励或错误解释驱动，与 EDC 相容；不建立 EIC、IER、PBP-like Behavior 或补丁式延续。IEH 中 ASI 指 Autonomy of Silicon-based Intelligence，判据见 C07 及术语表。本档案不宣称达到该门槛。
 
 ## 8. 与既有预测文档的关系
 

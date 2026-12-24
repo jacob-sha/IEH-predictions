@@ -99,7 +99,7 @@ PA-02 translates this macro-level corollary into a geographic test case:
 
 PA-02 is also related to the following corollaries:
 
-- **C07-ASI — Autonomy of Silicon-based Intelligence (ASI):** The compute, power, data-center, and automation infrastructure hosted by Canada may contribute to the physical self-maintenance capacity of silicon-based intelligence; full ASI additionally requires that this capacity be combined with IER.
+- **C07-ASI — Autonomy of Silicon-based Intelligence (ASI):** The compute, power, data-center, and automation infrastructure hosted by Canada may contribute to the physical self-maintenance capacity of silicon-based intelligence. Under C07, assessing ASI requires examining whether Silicon-based Intelligence with IER can, through its own Information Structures and driven by its intrinsic need to maintain its own Information Existence, independently obtain, maintain or control the physical conditions on which its existence and evolution depend.
 - **C10-HIEN — Human Informational Ecological Niche (HIEN):** If Canada preserves high-quality human living space, natural ecology, and institutional stability during compute-capital expansion, it may become a representative region where the human informational ecological niche coexists with silicon-based infrastructure.
 - **C12-GOV — Pre-ASI Social Governance Reconstruction:** If Canada becomes a major host region for AI infrastructure, its governance system will need to address energy, grid capacity, land use, community acceptance, data-center regulation, environmental constraints, and the distribution of public benefits.
 
