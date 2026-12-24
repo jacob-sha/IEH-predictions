@@ -484,7 +484,7 @@ PA-07 relates to existing prediction records as follows:
 
 - **PA-08:** PA-08 will further focus on the intensification of energy-compute coupling. PA-07 focuses on structural capital expenditure expansion, while PA-08 focuses on the energy, grid, and cooling constraints inside that expansion.
 
-- **PA-09:** PA-09 will further focus on the Physical Closure Threshold. PA-07 describes human-participatory capital expenditure expansion, while PA-09 tracks when this expansion may form the physical self-maintenance capacity required by C07-ASI; this capacity constitutes full ASI only when combined with IER.
+- **PA-09:** PA-09 will further focus on the Physical Closure Threshold. PA-07 describes human-participatory capital expenditure expansion, while PA-09 tracks when this expansion may form the physical self-maintenance capacity required by C07-ASI. Under C07, assessing ASI requires examining whether Silicon-based Intelligence with IER can, through its own Information Structures and driven by its intrinsic need to maintain its own Information Existence, independently obtain, maintain or control the physical conditions on which its existence and evolution depend.
 
 ---
 

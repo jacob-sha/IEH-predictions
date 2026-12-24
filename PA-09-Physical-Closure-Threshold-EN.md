@@ -113,7 +113,7 @@ If AI can only run inside servers, grids, chip supply chains, and network system
 
 
 
-But if AI begins to participate in designing, scheduling, repairing, and expanding these infrastructures, then its informational existence begins to enter a higher-order autonomous state.
+Participation in designing, scheduling, repairing and expanding this infrastructure may improve the capacity for autonomous operation. PA-09 tests physical closure separately under its original criteria. Autonomous operation alone cannot establish ASI. Under C07, assessing ASI requires examining whether Silicon-based Intelligence with IER can, through its own Information Structures and driven by its intrinsic need to maintain its own Information Existence, independently obtain, maintain or control the physical conditions on which its existence and evolution depend.
 
 
 

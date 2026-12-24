@@ -76,6 +76,8 @@ This prediction does not require Martian AI to already possess full life-like at
 
 ## 2. Physical and Engineering Basis
 
+Under the current C07, physical self-maintenance on Mars alone does not establish autonomy. Under C07, assessing ASI requires examining whether Silicon-based Intelligence with IER can, through its own Information Structures and driven by its intrinsic need to maintain its own Information Existence, independently obtain, maintain or control the physical conditions on which its existence and evolution depend.
+
 This prediction does not depend entirely on the core axiom that Information Existence is a deeper law of cosmic evolution. Even if one temporarily rejects the metaphysical level of IEH, this prediction can still be grounded in two relatively stable engineering facts.
 
 ### 2.1 Communication Delay as a Physical Boundary

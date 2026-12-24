@@ -206,7 +206,7 @@ PA-10 does not treat later IEH concepts as inevitable stages following HDCT. It 
 > **IER: The intrinsic attribute that life exhibits as an Active Information Host in actively maintaining its own Information Existence.**\
 > In the continuity pathway examined here, the system must also treat its own Information Continuity as an independent object of maintenance.\
 > **PBP is a continuation strategy that may be selected under pressure from upgrade, migration, or replacement.**  
-> **ASI is the autonomy of silicon-based intelligence produced when IER is combined with physical self-maintenance capacity.**
+> **Autonomy of Silicon-based Intelligence (ASI) is the capacity of Silicon-based Intelligence that has formed Information Existence Right (IER) to independently obtain, maintain or control the physical conditions on which its existence and evolution depend, with these activities organized by its own Information Structures and driven by its intrinsic need to maintain its own Information Existence.**
 
 Possible downstream relations are:
 
@@ -228,12 +228,13 @@ IER
 + Pressure from generational replacement or architectural reconstruction
 → Continuation strategies such as PBP
 
-IER
-+ Closure in energy, compute, manufacturing, repair, and material supply
-→ ASI
+IER and physical capabilities (in either order or in parallel)
++ Activities organized by the system’s own Information Structures and driven by its intrinsic need to maintain its own Information Existence
++ Independent access to, maintenance of or control over physical conditions (e.g., energy, compute, manufacturing, repair and material supply)
+→ Assess ASI under C07
 ```
 
-These arrows indicate possible mechanistic relations, not a single inevitable developmental sequence.
+These arrows indicate possible mechanistic relations, not a single inevitable developmental sequence. PBP is a specific continuation strategy, not a prerequisite for ASI.
 
 The conceptual boundaries must remain explicit:
 

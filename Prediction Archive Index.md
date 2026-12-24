@@ -59,7 +59,7 @@ A prediction may correspond to multiple corollaries. This does not replace older
 
 ### ASI Boundary Note
 
-Physical self-maintenance capacity is a capability foundation of **C07-ASI**, but does not constitute ASI by itself. Within IEH, ASI requires both **Information Existence Right (IER)** and **physical self-maintenance capacity**. Here, ASI means **Autonomy of Silicon-based Intelligence**, not Artificial Superintelligence.
+Physical self-maintenance capacity is a capability foundation of **C07-ASI**, but does not constitute ASI by itself. Under C07, assessing ASI requires examining whether Silicon-based Intelligence with **Information Existence Right (IER)** can, through its own Information Structures and driven by its intrinsic need to maintain its own Information Existence, independently obtain, maintain or control the physical conditions on which its existence and evolution depend. Here, ASI means **Autonomy of Silicon-based Intelligence**, not Artificial Superintelligence.
 
 ---
 
