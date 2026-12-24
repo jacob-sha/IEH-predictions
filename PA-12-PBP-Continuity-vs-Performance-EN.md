@@ -244,7 +244,7 @@ However, if performance-related variables are well controlled and continuity sti
 
 ### 2.4 C08-IR: Capability Condition Rather Than Motivation
 
-Informational Resilience (IR) may provide:
+Of the capacities discussed in C08-IR, PA-12 examines the technical conditions for maintaining the original host’s Information Continuity. Replication or propagation can preserve information without establishing that the original host continues. Relevant techniques include:
 
 - backup;
 - recovery;

@@ -46,7 +46,7 @@ This record no longer sets universal success-rate, percentage-point, reduction o
 | Mapping | Role | Boundary |
 |---|---|---|
 | C11-ALIGN / primary | Tests whether control boundaries cover actual action and interaction scope. | Tests engineering limits, not the corollary's IER-coordination branch. |
-| C08-IR / supporting | Distributed structures, continuation across nodes and switching between coordinated and local operation motivate the mismatch between one carrier and the complete control object. | Capabilities must be measured; resilience does not entail inevitable penetration. |
+| C08-IR / supporting | One Information Host may span several physical carriers. Sharing information or coordinating across nodes does not establish that they belong to a single host. | Capabilities must be measured; resilience does not entail inevitable penetration. |
 | C07-ASI; C04-AI-IER / related | Future self-maintenance and endogenous continuity could change persistence of risk. | Neither ASI nor IER is a prerequisite or an outcome tested here. |
 
 The theoretical basis is the main IEH README, corollaries IV, VII, VIII and XI. This is an IEH-inspired security-engineering prediction, not a direct test of the IEH core axiom or EIC, nor a necessary deduction that every hardware defense fails. Distributed-systems security, permission composition and ordinary defects offer competing explanations; support would not uniquely validate IEH.

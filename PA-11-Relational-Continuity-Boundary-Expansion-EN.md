@@ -178,7 +178,7 @@ If the prediction is supported, alignment and governance cannot treat every agen
 
 ### 2.4 C08-IR: Preservation and Restoration of Relational Continuity
 
-C08-IR concerns a system’s capacity to maintain, restore, and continue its own Information Structures and Information Continuity under damage, interruption, attack, or carrier replacement.
+Informational Resilience (IR) is the capacity of a living being to maintain or restore its own Information Existence when it suffers damage, faces threats, or encounters deteriorating environmental conditions. PA-11 examines only the preservation and restoration of relational states in this context. Shared memory or partner recovery alone establishes neither continuity of the original host’s identity nor aggregation into a higher-level life form.
 
 Its relevance to PA-11 lies mainly in whether:
 

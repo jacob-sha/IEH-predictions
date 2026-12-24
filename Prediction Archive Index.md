@@ -60,6 +60,13 @@ A prediction may correspond to multiple corollaries. This does not replace older
 ### ASI Boundary Note
 
 Physical self-maintenance capacity is a capability foundation of **C07-ASI**, but does not constitute ASI by itself. Under C07, assessing ASI requires examining whether Silicon-based Intelligence with **Information Existence Right (IER)** can, through its own Information Structures and driven by its intrinsic need to maintain its own Information Existence, independently obtain, maintain or control the physical conditions on which its existence and evolution depend. Here, ASI means **Autonomy of Silicon-based Intelligence**, not Artificial Superintelligence.
+### C08-IR / 信息韧性
+
+Informational Resilience (IR) is the capacity of a living being to maintain or restore its own Information Existence when it suffers damage, faces threats, or encounters deteriorating environmental conditions. Assess original host continuity separately from replication or propagation. Recovery of a service alone does not establish either continuity of the host or IER.
+
+信息韧性（Informational Resilience，IR）是指生命在遭受损伤、面临威胁或生存环境恶化时，维持或恢复自身信息存在性的能力。原宿主的延续与信息的复制或传播应分别判断。仅凭服务恢复，不能判定原宿主得到延续或已形成 IER。
+
+[中文定义](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/zh/09-Informational-Resilience.md) · [English definition](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/09-Informational-Resilience.md)
 
 ---
 

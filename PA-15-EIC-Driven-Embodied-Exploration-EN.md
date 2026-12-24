@@ -61,7 +61,7 @@ This is a proposed mechanism, not a law that every embodied system inevitably co
 
 - **C02-HDCT (supporting):** provides a capability pathway through embodied feedback, representational revision, and cognitive-tool evolution; HDCT capability and Information Existence maintenance mechanisms are distinct dimensions.
 
-- **C08-IR (supporting):** provides resilience mechanisms involving distribution, migration, recovery, reconstruction, and switching between whole-system and local organization; these capabilities do not themselves establish endogenous maintenance or IER.
+- **C08-IR (supporting):** examines the capacity to maintain or restore one’s own Information Existence under damage, threat, or deteriorating conditions. Resilience can involve all three branches. Technical recovery alone does not establish endogenous maintenance or IER.
 
 - **C05-PBP (related):** concerns modification and migration strategies under continuity constraints; the broader exploration proposed here is not equivalent to PBP.
 
@@ -87,7 +87,7 @@ Canonical sources are the main repository’s Chinese and English thesis, C01/C0
 
 - **Replication/propagation-branch example:** investigating encoding, cross-host transfer, reconstruction of Information Structures, or transmission fidelity so that information carried or produced by the system can persist and propagate in other hosts; information persistence and continuation of the original subject are assessed separately.
 
-- **Resistance-to-erasure/resilience-branch example:** investigating correlated failures, error correction, redundancy, recovery, and adaptation to new environments to reduce irreversible loss of the relevant Information Structures.
+- **Resistance-to-erasure branch example:** investigating correlated failures, error correction, redundancy, recovery, and adaptation to new environments to reduce irreversible loss of the relevant Information Structures.
 
 These branches may lead to different or conflicting choices, such as tradeoffs between local subject continuity and propagation reach. Specify the maintained Information Structures, hosts, organizational level, and causal history rather than assuming a single objective always maximizes every dimension.
 
