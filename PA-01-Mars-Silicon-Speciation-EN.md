@@ -22,7 +22,7 @@
   - C08-IR — Informational Resilience (IR)
 - **Related IEH Corollaries:**
   - C05-PBP — Patch-Based Perpetuation (PBP)
-  - C06-SPP — Super Prosperity Phase (SPP) and the Material Basis of Pre-ASI Civilizational Reconstruction
+  - C06-SPP — Corollary VI: The Evolution of Silicon-based Intelligence Will Propel Human Society into a Super Prosperity Phase (SPP)
 - **Legacy Corollary References:**
   - Corollary V — Patch-Based Perpetuation (PBP)
   - Corollary VII — Autonomy of Silicon-based Intelligence (ASI)

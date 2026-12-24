@@ -81,7 +81,9 @@ Therefore, future AI competition will increasingly become a combined competition
 
 
 
-PA-08 corresponds directly to the Compute-Energy-Infrastructure Center mechanism in C06-SPP.
+In the original prediction, Pre-ASI denotes the period before the Autonomy of Silicon-based Intelligence. The Super Prosperity Phase (SPP) describes changes in human society’s productive capacity, the fulfillment of human needs and multiple areas of civilization. The periods may overlap. The SPP may begin before autonomy and continue afterward. The original observation window remains unchanged.
+
+PA-08 builds on C06-SPP to explore how a Compute-Energy-Infrastructure Center may form, focusing on the coupling of energy and compute.
 
 
 
@@ -131,7 +133,7 @@ The mechanism behind PA-08 can be summarized as follows:
 
 
 
-This mechanism does not require AI to already be fully autonomous, nor does it require ASI to have emerged. It occurs during the Pre-ASI stage as part of the physical infrastructure expansion of the Super Prosperity Phase.
+This mechanism does not require the Autonomy of Silicon-based Intelligence. PA-08 examines physical infrastructure expansion during Pre-ASI. Such expansion alone cannot establish that human society has entered the SPP.
 
 
 
@@ -229,7 +231,7 @@ PA-08 observes:
 
 
 
-Therefore, PA-08 can be understood as the energy-system-level prediction record within C06-SPP.
+PA-08 thus extends C06-SPP to make a prediction about energy systems.
 
 
 

@@ -20,7 +20,7 @@
 - **Estimated Verification Window:** 2028–2040
 
 - **Primary IEH Corollaries:**
-  - C06-SPP — Super Prosperity Phase (SPP) and the Material Basis of Pre-ASI Civilizational Reconstruction
+  - C06-SPP — 推论六：硅基智慧的演化将推动人类社会进入超级繁荣期（SPP）
 
 - **Supporting IEH Corollaries:**
   - C07-ASI — Autonomy of Silicon-based Intelligence (ASI)
@@ -91,9 +91,9 @@
 
 ## 2. Relationship to C06-SPP and IEH
 
-PA-02 主要对应新版 **C06-SPP — Super Prosperity Phase (SPP) and the Material Basis of Pre-ASI Civilizational Reconstruction**。
+PA-02 主要对应新版 **C06-SPP — 推论六：硅基智慧的演化将推动人类社会进入超级繁荣期（SPP）**。
 
-在新版 C06-SPP 中，超级繁荣期不再只是一般意义上的“AI 带来经济繁荣”，而是指：在硅基智慧尚未完成关键物理闭环之前，AI 作为特殊技术重构需求生成、供给边界和物质基础设施，并使人类社会围绕算力、能源、数据中心、芯片、矿产、自动化制造、机器人系统和电网展开资源重新配置。
+PA-02 考察人类社会进入超级繁荣期（SPP）过程中加拿大可能获得的经济收益。超级繁荣期（Super Prosperity Phase，SPP）是指由硅基智慧的持续演化所推动，以社会生产能力的大幅提升和人类各种需求得到前所未有的满足为突出表现，并伴随着人类文明多个领域深刻变化的历史阶段。加拿大的算力基础设施及相关投资是 PA-02 的地区观察场景。地区投资、关键物理闭环和硅基智慧自治都不界定 SPP。
 
 PA-02 将这一宏观推论具体化为一个地理测试场景：
 

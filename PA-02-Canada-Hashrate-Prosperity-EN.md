@@ -18,7 +18,7 @@
 - **Estimated Verification Window:** 2028–2040
 
 - **Primary IEH Corollaries:**
-  - C06-SPP — Super Prosperity Phase (SPP) and the Material Basis of Pre-ASI Civilizational Reconstruction
+  - C06-SPP — Corollary VI: The Evolution of Silicon-based Intelligence Will Propel Human Society into a Super Prosperity Phase (SPP)
 
 - **Supporting IEH Corollaries:**
   - C07-ASI — Autonomy of Silicon-based Intelligence (ASI)
@@ -89,9 +89,9 @@ More precisely, this prediction proposes that Canada may become one of the most 
 
 ## 2. Relationship to C06-SPP and IEH
 
-PA-02 primarily corresponds to the revised **C06-SPP — Super Prosperity Phase (SPP) and the Material Basis of Pre-ASI Civilizational Reconstruction**.
+PA-02 primarily corresponds to the revised **C06-SPP — Corollary VI: The Evolution of Silicon-based Intelligence Will Propel Human Society into a Super Prosperity Phase (SPP)**.
 
-In the revised C06-SPP framework, the Super Prosperity Phase is not merely a general claim that AI may bring economic prosperity. It refers to a transitional stage before silicon-based intelligence completes key physical closures, during which AI, as a special technology, restructures demand generation, supply boundaries, and material infrastructure, causing human society to reallocate resources around compute, energy, data centers, chips, minerals, automated manufacturing, robotic systems, and power grids.
+In the original prediction, it is human society that enters the Super Prosperity Phase (SPP). The Super Prosperity Phase (SPP) is a period in history driven by the continuing evolution of Silicon-based Intelligence, marked by a substantial increase in society’s productive capacity and an unprecedented degree of fulfillment of diverse human needs, and accompanied by profound changes across many areas of human civilization. PA-02 examines compute infrastructure and related investment in Canada as a regional case. Neither regional investment, physical closure nor the Autonomy of Silicon-based Intelligence defines the SPP.
 
 PA-02 translates this macro-level corollary into a geographic test case:
 

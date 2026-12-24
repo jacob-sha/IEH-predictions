@@ -17,7 +17,7 @@
 - **Prediction Type:** Medium-to-long-term prediction on macroeconomics, technological infrastructure, capital allocation, and industrial structure
 - **Estimated Verification Window:** 2026–2035
 - **Primary IEH Corollaries:**
-  - C06-SPP — Super Prosperity Phase (SPP) and the Material Basis of Pre-ASI Civilizational Reconstruction
+  - C06-SPP — Corollary VI: The Evolution of Silicon-based Intelligence Will Propel Human Society into a Super Prosperity Phase (SPP)
 - **Supporting IEH Corollaries:**
   - C07-ASI — Autonomy of Silicon-based Intelligence (ASI)
   - C12-GOV — Pre-ASI Social Governance Reconstruction
@@ -98,9 +98,9 @@ Therefore, PA-07 predicts that AI will gradually shift from being a software-sec
 
 ## 2. Relationship to C06-SPP and IEH
 
-PA-07 is a general mechanism prediction derived from C06-SPP.
+In the original prediction, Pre-ASI denotes the period before the Autonomy of Silicon-based Intelligence. The Super Prosperity Phase (SPP) describes changes in human society’s productive capacity, the fulfillment of human needs and multiple areas of civilization. The periods may overlap. The SPP may begin before autonomy and continue afterward. The original observation window remains unchanged.
 
-C06-SPP argues that before silicon-based intelligence becomes fully autonomous, AI will operate as a special technology that reconstructs demand generation, supply boundaries, and material infrastructure. Human society will reorganize resources around compute, energy, data centers, chips, minerals, automated manufacturing, robotics systems, and grids.
+PA-07 builds on C06-SPP to predict that before silicon-based intelligence becomes fully autonomous, AI will operate as a special technology that reconstructs demand generation, supply boundaries, and material infrastructure. Human society will reorganize resources around compute, energy, data centers, chips, minerals, automated manufacturing, robotics systems, and grids.
 
 PA-07 concretizes this corollary into an observable prediction:
 
@@ -111,7 +111,7 @@ PA-07 concretizes this corollary into an observable prediction:
 5. AI capability improves further;
 6. A new round of capital expenditure expansion begins.
 
-Therefore, PA-07 corresponds to the core positive feedback loop in C06-SPP:
+PA-07 proposes the following investment pathway for the positive feedback loop discussed in C06-SPP:
 
 1. AI capability improves;
 2. Social resource investment increases;
@@ -119,7 +119,7 @@ Therefore, PA-07 corresponds to the core positive feedback loop in C06-SPP:
 4. More capital flows into AI infrastructure;
 5. AI capability continues to improve.
 
-This also corresponds to the **High-Speed Input-Output Positive Feedback Loop** in C06-SPP.
+This inference relates to the **High-Speed Input-Output Positive Feedback Loop** in the Glossary.
 
 The value of PA-07 does not lie in pointing out the already visible fact that “AI infrastructure investment is increasing.” Its value lies in judging whether such investment will acquire the following structural features:
 

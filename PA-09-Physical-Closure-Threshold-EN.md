@@ -91,7 +91,9 @@ The Physical Closure Threshold constitutes a capability foundation of ASI, but d
 
 
 
-PA-09 is a late-stage mechanism prediction of C06-SPP. It directly tracks the physical self-maintenance capacity required by C07-ASI and is related to C08-IR, C09-SC, and C12-GOV.
+In the original prediction, Pre-ASI denotes the period before the Autonomy of Silicon-based Intelligence. The Super Prosperity Phase (SPP) describes changes in human society’s productive capacity, the fulfillment of human needs and multiple areas of civilization. The periods may overlap. The SPP may begin before autonomy and continue afterward. The original observation window remains unchanged.
+
+PA-09 builds on C06-SPP to examine a possible path from infrastructure expansion to physical closure. It directly tracks the physical self-maintenance capacity required by C07-ASI and is related to C08-IR, C09-SC, and C12-GOV.
 
 
 

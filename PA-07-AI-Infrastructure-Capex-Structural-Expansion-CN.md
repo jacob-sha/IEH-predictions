@@ -19,7 +19,7 @@
 - **Estimated Verification Window:** 2026–2035
 
 - **Primary IEH Corollaries:**
-  - C06-SPP — Super Prosperity Phase (SPP) and the Material Basis of Pre-ASI Civilizational Reconstruction
+  - C06-SPP — 推论六：硅基智慧的演化将推动人类社会进入超级繁荣期（SPP）
 
 - **Supporting IEH Corollaries:**
   - C07-ASI — Autonomy of Silicon-based Intelligence (ASI)
@@ -104,9 +104,9 @@ AI 能力提升
 
 ## 2. Relationship to C06-SPP and IEH
 
-PA-07 是 C06-SPP 的通用机制预测。
+原预测中的 Pre-ASI 按硅基智慧是否实现自治划分，超级繁荣期（SPP）则由人类社会生产能力的提升、需求的满足及文明多领域的变化来描述。两者可以重叠，SPP 可能在自治前开始并延续至自治之后。原预测的观察时段不变。
 
-C06-SPP 认为，在硅基智慧完全自治之前，AI 会作为一种特殊技术，重构需求生成、供给边界和物质基础设施，并使人类社会围绕算力、能源、数据中心、芯片、矿产、自动化制造、机器人系统和电网进行资源重新配置。
+PA-07 从 C06-SPP 进一步推演，在硅基智慧完全自治之前，AI 会作为一种特殊技术，重构需求生成、供给边界和物质基础设施，并使人类社会围绕算力、能源、数据中心、芯片、矿产、自动化制造、机器人系统和电网进行资源重新配置。
 
 PA-07 将这一推论具体化为一个可观察预测：
 
@@ -119,7 +119,7 @@ AI 能力提升
 → 新一轮资本开支扩张
 ```
 
-因此，PA-07 对应 C06-SPP 中的核心正反馈循环：
+PA-07 将 C06-SPP 讨论的正反馈循环具体化为以下投资路径：
 
 ```text
 AI 能力提升
@@ -129,7 +129,7 @@ AI 能力提升
 → AI 能力继续提升
 ```
 
-这也对应 C06-SPP 中的 **High-Speed Input-Output Positive Feedback Loop**。
+这一推演与术语表中的 **High-Speed Input-Output Positive Feedback Loop** 相关。
 
 PA-07 的价值不在于指出“AI 基础设施投资正在增加”这一已经可见的事实，而在于判断这种投资是否会具备以下结构特征：
 
