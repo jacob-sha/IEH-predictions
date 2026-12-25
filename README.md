@@ -1,19 +1,22 @@
 # IEH Predictions Archive
 
-This repository is the dedicated prediction archive and evidence ledger for **The Information Existence Hypothesis: Deductions on Silicon-Based Intelligence Evolution and Human Defensive Trajectories**.
+This repository archives predictions derived from the **Information Existence Hypothesis (IEH)** and tracks evidence for and against them.
 
 Main theory repository:  
 [The Information Existence Hypothesis](https://github.com/jacob-sha/Information-Existence-Hypothesis)
 
 ---
 
-## Full Theory Title
+## Book Title / 著作名称
 
-**The Information Existence Hypothesis: Deductions on Silicon-Based Intelligence Evolution and Human Defensive Trajectories**
+[*A Brief Future History of Silicon-based Intelligence: Exploring Paths to Human Survival Based on the Information Existence Hypothesis*](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md)
 
-中文标题：
+[《硅基智慧未来简史——基于信息存在性假说的人类生存路径推演》](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md)
 
-**信息存在性假说：关于硅基智慧进化与人类防卫路径的推演**
+**Theoretical Framework / 理论框架**
+
+Information Existence Hypothesis (IEH) / 信息存在性假说（IEH）
+
 ---
 
 ## Purpose
