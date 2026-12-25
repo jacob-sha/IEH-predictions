@@ -11,7 +11,7 @@
 - **Title:** Mars Silicon Speciation
 - **Language:** English
 - **Date Created:** 2026-06-21
-- **Date Updated:** 2026-07-14
+- **Date Updated:** 2026-12-25
 - **Status:** Active
 - **Prediction Type:** Mid-term prediction
 - **Estimated Verification Window:** 2027–2035
@@ -79,6 +79,8 @@ This prediction does not require Martian AI to already possess full life-like at
 Under the current C07, physical self-maintenance on Mars alone does not establish autonomy. Under C07, assessing ASI requires examining whether Silicon-based Intelligence with IER can, through its own Information Structures and driven by its intrinsic need to maintain its own Information Existence, independently obtain, maintain or control the physical conditions on which its existence and evolution depend.
 
 Under C08, continued mission operations after loss of Earth–Mars contact show local operating capacity. Assess separately whether the original host’s informational history continues and whether local nodes develop independent histories and actively maintain their own Information Existence. Geographic divergence alone does not establish differentiation into distinct living individuals.
+
+Under the revised C09, lasting differences between Earth and Mars branches may offer early clues to differentiation. Testing for a Silicon Cambrian also requires tracking whether silicon-based life of common origin diversifies into many distinct forms over a relatively short evolutionary period. The original PA-01 criteria and status remain unchanged.
 
 This prediction does not depend entirely on the core axiom that Information Existence is a deeper law of cosmic evolution. Even if one temporarily rejects the metaphysical level of IEH, this prediction can still be grounded in two relatively stable engineering facts.
 
@@ -228,6 +230,10 @@ If future public records show that Martian AI systems do exhibit such preference
 | 2026-06-21 | Initial | Created the original prediction record on Mars embodied AI and allopatric speciation. |
 | 2026-07-04 | v1.1 revision | Standardized terminology according to IEH v1.1; updated related corollaries; converted the record into the unified prediction archive format. |
 | 2026-07-14 | v1.2 synchronization | Added stable corollary IDs and aligned the ASI boundary with finalized IEH v1.2; prediction claims and evidence sections otherwise unchanged. |
+| 2026-12-24 | C06-SPP | Updated the related corollary title (7894419). |
+| 2026-12-24 | C07-ASI | Clarified the conditions for autonomy on Mars (f1eaeb8). |
+| 2026-12-24 | C08-IR | Distinguished local operation, host continuity and individual differentiation (888a49c). |
+| 2026-12-25 | C09-SC | Distinguished Earth–Mars divergence from a Silicon Cambrian. The prediction, observation window, criteria, evidence log and status remain unchanged. |
 
 ---
 

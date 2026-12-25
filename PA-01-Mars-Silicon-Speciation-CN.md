@@ -11,7 +11,7 @@
 - **Title:** 火星具身 AI 的异域成种（Mars Silicon Speciation）
 - **Language:** 中文
 - **Date Created:** 2026-06-21
-- **Date Updated:** 2026-07-14
+- **Date Updated:** 2026-12-25
 - **Status:** Active
 - **Prediction Type:** 中期预测
 - **Estimated Verification Window:** 2027–2035
@@ -79,6 +79,8 @@
 按现行 C07，火星环境下的物理自我维持能力本身不能证明自治。判断 ASI 须按 C07 核实，已经形成 IER 的硅基智慧能否在维护自身信息存在性的内在需求驱动下，通过自身信息结构，独立获取、维持或控制其存在和演化所需的物质条件。
 
 按现行 C08，地火失联后维持任务运行，只能说明局部运行能力。应分别考察原宿主的信息历史是否延续，以及当地节点是否形成独立的信息历史并主动维护自身信息存在性。仅凭地域差异不能判定生命个体已经分化。
+
+按现行 C09，地火分支的持续差异可为研究分化提供早期线索。检验硅基寒武纪还须追踪具有共同起源的硅基生命能否在相对短暂的演化时期内分化出大量不同形态。PA-01 的原有判据与状态保持不变。
 
 本预测不完全依赖“信息存在性是宇宙深层规律”这一核心公理。即使暂时不接受 IEH 的形而上层面，本预测仍可建立在两个较为稳固的工程事实之上。
 
@@ -228,6 +230,10 @@ AI 安全研究中的工具性汇聚理论认为，目标导向系统可能发�
 | 2026-06-21 | Initial | Created the original prediction record on Mars embodied AI and allopatric speciation. |
 | 2026-07-04 | v1.1 revision | Standardized terminology according to IEH v1.1; updated related corollaries; converted the record into the unified prediction archive format. |
 | 2026-07-14 | v1.2 synchronization | Added stable corollary IDs and aligned the ASI boundary with finalized IEH v1.2; prediction claims and evidence sections otherwise unchanged. |
+| 2026-12-24 | C06-SPP | Updated the related corollary title (7894419). |
+| 2026-12-24 | C07-ASI | Clarified the conditions for autonomy on Mars (f1eaeb8). |
+| 2026-12-24 | C08-IR | Distinguished local operation, host continuity and individual differentiation (888a49c). |
+| 2026-12-25 | C09-SC | Distinguished Earth–Mars divergence from a Silicon Cambrian. The prediction, observation window, criteria, evidence log and status remain unchanged. |
 
 ---
 
