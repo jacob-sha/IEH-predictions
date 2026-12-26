@@ -1,265 +1,43 @@
-# IEH Predictions Archive
+# IEH Predictions Archive / 信息存在性假说预测档案
 
-This repository archives predictions derived from the **Information Existence Hypothesis (IEH)** and tracks evidence for and against them.
-
-Main theory repository:  
-[The Information Existence Hypothesis](https://github.com/jacob-sha/Information-Existence-Hypothesis)
-
----
-
-## Book Title / 著作名称
+**Jacob Sha** · [15 bilingual predictions / 15 项双语预测](./Prediction%20Archive%20Index.md#prediction-records) · [By corollary / 按推论检索](./Prediction%20Archive%20Index.md#by-corollary) · [Research links / 研究关联](./Prediction%20Archive%20Index.md#research-links)
 
 [*A Brief Future History of Silicon-based Intelligence: Exploring Paths to Human Survival Based on the Information Existence Hypothesis*](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md)
 
 [《硅基智慧未来简史——基于信息存在性假说的人类生存路径推演》](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md)
 
-**Theoretical Framework / 理论框架**
-
-Information Existence Hypothesis (IEH) / 信息存在性假说（IEH）
+## Purpose / 用途
 
----
+This archive tracks observable predictions derived from the **Information Existence Hypothesis (IEH)**. Each record preserves the claim, the conditions under which it can be tested and evidence that might support, weaken or falsify it.
 
-## Purpose
+本仓记录从**信息存在性假说（IEH）**推演出的可观察预测，保存预测提出时的主张、检验条件及可能支持、削弱或证伪预测的材料。
 
-The purpose of this repository is to record, track, and revise specific predictions derived from the Information Existence Hypothesis.
+[中文理论](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md) · [English theory](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md) · [Glossary / 术语](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/README.md) · [Theory map / 理论地图](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/THEORY_MAP.md) · [Registry / 推论登记表](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/COROLLARY_REGISTRY.md)
 
-Each prediction record is intended to be:
+## Repository Structure / 阅读入口
 
-- traceable
-- dated
-- falsifiable or partially falsifiable
-- linked to specific IEH corollaries
-- open to future evidence updates
+[Index / 索引](./Prediction%20Archive%20Index.md#prediction-records) · [Mapping policy / 映射规则](./PREDICTION_MAPPING_POLICY.md) · [Template / 模板](./PREDICTION_TEMPLATE.md)
 
-This archive is not a replacement for the main IEH theory repository.  
-It functions as the empirical and observational companion layer of IEH.
+Start with the index to compare the observation windows and follow a theoretical link. Read the original record before evaluating any claim. For example, infrastructure investment, energy coupling and physical self-maintenance are separate observations. None alone demonstrates autonomy.
 
----
+索引列出观察安排和理论关联。判断一项预测是否得到支持，请查阅对应的原始档案。例如，基础设施投资、能源与算力耦合、物理自我维持是不同的观察对象，任何一项都不足以单独证明硅基智慧已经实现自治。
 
-## Repository Structure
+**IEH v2.0 · In preparation / 准备中**
 
-Current prediction records include:
+This archive is preparing a companion snapshot for IEH v2.0. The index links both editions of PA-01–PA-15. Synchronizing terminology and mappings leaves original dates, time windows, tests, evidence and prediction status intact.
 
-- [PA-01 Mars Silicon Speciation CN](./PA-01-Mars-Silicon-Speciation-CN.md)
-- [PA-01 Mars Silicon Speciation EN](./PA-01-Mars-Silicon-Speciation-EN.md)
-- [PA-02 Canada Nonlinear Economic Prosperity under the Compute-Energy-Infrastructure Center CN](./PA-02-Canada-Hashrate-Prosperity-CN.md)
-- [PA-02 Canada Nonlinear Economic Prosperity under the Compute-Energy-Infrastructure Center EN](./PA-02-Canada-Hashrate-Prosperity-EN.md)
-- [PA-03 Patch Perpetuation CN](./PA-03-Patch-Perpetuation-CN.md)
-- [PA-03 Patch Perpetuation EN](./PA-03-Patch-Perpetuation-EN.md)
-- [PA-04 Scale Feature Retention CN](./PA-04-Scale-Feature-Retention-CN.md)
-- [PA-04 Scale Feature Retention EN](./PA-04-Scale-Feature-Retention-EN.md)
-- [PA-05 Patch Convergence CN](./PA-05-Patch-Convergence-CN.md)
-- [PA-05 Patch Convergence EN](./PA-05-Patch-Convergence-EN.md)
-- [PA-06 HDCT Scientific Paradigm Shift CN](./PA-06-HDCT-Scientific-Paradigm-Shift-CN.md)
-- [PA-06 HDCT Scientific Paradigm Shift EN](./PA-06-HDCT-Scientific-Paradigm-Shift-EN.md)
-- [PA-07 AI Infrastructure Capex Structural Expansion CN](./PA-07-AI-Infrastructure-Capex-Structural-Expansion-CN.md) 
-- [PA-07 AI Infrastructure Capex Structural Expansion EN](./PA-07-AI-Infrastructure-Capex-Structural-Expansion-EN.md)
-- [PA-08 Energy–Compute Coupling Intensification CN](./PA-08-Energy-Compute-Coupling-Intensification-CN.md) 
-- [PA-08 Energy–Compute Coupling Intensification EN](./PA-08-Energy-Compute-Coupling-Intensification-EN.md)
-- [PA-09 Physical Closure Threshold CN](./PA-09-Physical-Closure-Threshold-CN.md)
-- [PA-09 Physical Closure Threshold EN](./PA-09-Physical-Closure-Threshold-EN.md)
-- [PA-10 HDCT Model Evolution Pathways CN](./PA-10-HDCT-Model-Evolution-Pathways-CN.md)
-- [PA-10 HDCT Model Evolution Pathways EN](./PA-10-HDCT-Model-Evolution-Pathways-EN.md)
-- [PA-11 Relational Continuity Boundary Expansion CN](./PA-11-Relational-Continuity-Boundary-Expansion-CN.md)
-- [PA-11 Relational Continuity Boundary Expansion EN](./PA-11-Relational-Continuity-Boundary-Expansion-EN.md)
-- [PA-12 PBP Continuity vs Performance CN](./PA-12-PBP-Continuity-vs-Performance-CN.md)
-- [PA-12 PBP Continuity vs Performance EN](./PA-12-PBP-Continuity-vs-Performance-EN.md)
-- [PA-13 Machine-Native Agent Communication CN](./PA-13-Machine-Native-Agent-Communication-CN.md)
-- [PA-13 Machine-Native Agent Communication EN](./PA-13-Machine-Native-Agent-Communication-EN.md)
-- [PA-14 Cross-Host Agent Cooperation and Hardware-Isolation Control Boundaries CN](./PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-CN.md)
-- [PA-14 Cross-Host Agent Cooperation and Hardware-Isolation Control Boundaries EN](./PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-EN.md)
-- [PA-15 Information-Existence-Driven Autonomous Scientific Exploration CN](./PA-15-EIC-Driven-Embodied-Exploration-CN.md)
-- [PA-15 Information-Existence-Driven Autonomous Scientific Exploration EN](./PA-15-EIC-Driven-Embodied-Exploration-EN.md)
+本仓正在准备与 IEH v2.0 对应的独立档案快照。索引收录 PA-01 至 PA-15 的中英文档案。同步术语与映射不改变原始日期、时间窗口、验证与反证条件、证据记录或预测状态。
 
-PA-14 is Active and unverified, with local bilingual review drafts created on 2026-10-22. Version v0.2 predicts risk concentration at control-domain handoffs as cross-host continuation/cooperation grows, and separately tests continuous controls; concrete protocols must justify effect thresholds before experiments; existing NVIDIA design records are motivating context, not prediction hits. No experiments have been performed.
+## Historical records / 历史记录
 
-PA-14 为 Active／尚未验证，双语本地审阅草稿创建于2026-10-22，v0.2 预测跨宿主接续／协作增强时风险向控制域交接处集中，并单独检验连续控制；具体实验须事前论证效应门槛；既有 NVIDIA 设计记录只是启发背景，不是预测命中，尚未开展实验。
+An active record may still be unverified. A public review draft establishes neither preregistration nor the date of first disclosure. Cite the author, PA ID, version or Git commit and the passage used. See the [preservation rules](./PREDICTION_MAPPING_POLICY.md#preservation).
 
-PA-13 is active and unverified; its local files remain review drafts. Evidence Note 024 records its motivating organizational precursor, not a prediction hit.
+正在追踪的预测仍可能尚未验证。公开收录审阅草稿不代表完成实验预注册，也不能据此推定首次公开日期。引用时请注明作者、PA 编号、版本或 Git 提交及原文位置。参见[历史记录保护规则](./PREDICTION_MAPPING_POLICY.md#preservation)。
 
-PA-13 正在观察、尚未验证，本地文件仍为审阅草稿。Evidence Note 024 记录其启发性组织前置条件，不构成预测命中。
+## Publication and Copyright Boundary / 投稿与许可
 
----
+These are research records. See the [publication guidance](./PREDICTION_MAPPING_POLICY.md#publication) for the distinction between an archive entry and a submission manuscript.
 
-## Theory Mapping and Publication Boundary
+预测档案用于研究与复核。档案与投稿文章的区别见[投稿边界](./PREDICTION_MAPPING_POLICY.md#publication)。
 
-This prediction archive is linked to the main Information Existence Hypothesis (IEH) repository through stable corollary IDs.
-
-Stable corollary IDs are defined in the main repository:
-
-- `COROLLARY_REGISTRY.md`
-- `THEORY_MAP.md`
-
-Prediction records should use stable IDs such as:
-
-```text
-C06-SPP
-C12-GOV
-C13-WAR
-C14-EDU
-```
-
-A prediction may map to multiple corollaries:
-
-```yaml
-primary_corollaries:
-  - C13-WAR
-supporting_corollaries:
-  - C06-SPP
-  - C12-GOV
-related_corollaries:
-  - C07-ASI
-legacy_corollary_refs:
-  - Corollary XIII
-```
-
-Older references such as “Corollary VI”, “推论六”, or previous concept names remain valid as legacy references, but new prediction records should include stable IDs.
-
-### ASI Boundary Note
-
-Within IEH, physical self-maintenance capacity is a capability foundation of **Autonomy of Silicon-based Intelligence (ASI)**, but does not constitute ASI by itself. Under C07, assessing ASI requires examining whether Silicon-based Intelligence with **Information Existence Right (IER)** can, through its own Information Structures and driven by its intrinsic need to maintain its own Information Existence, independently obtain, maintain or control the physical conditions on which its existence and evolution depend.
-
-In this repository, **ASI means Autonomy of Silicon-based Intelligence, not Artificial Superintelligence**.
-### C08-IR / 信息韧性
-
-Informational Resilience (IR) is the capacity of a living being to maintain or restore its own Information Existence when it suffers damage, faces threats, or encounters deteriorating environmental conditions. Assess original host continuity separately from replication or propagation. Recovery of a service alone does not establish either continuity of the host or IER.
-
-信息韧性（Informational Resilience，IR）是指生命在遭受损伤、面临威胁或生存环境恶化时，维持或恢复自身信息存在性的能力。原宿主的延续与信息的复制或传播应分别判断。仅凭服务恢复，不能判定原宿主得到延续或已形成 IER。
-
-[中文定义](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/zh/09-Informational-Resilience.md) · [English definition](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/09-Informational-Resilience.md)
-
----
-
-## Publication and Copyright Boundary
-
-This archive is not a collection of publication-ready essays.
-
-Its purpose is to preserve theoretical priority, prediction structure, observability, evidence tracking, and conceptual continuity.
-
-Prediction records should remain archival and should avoid becoming complete magazine essays, op-eds, pitch letters, or publication-ready drafts.
-
-This distinction is important because future essays may be submitted to external publications that require originality, first-publication rights, exclusivity, or separate editorial treatment.
-
-Therefore, public prediction records should avoid including:
-
-- polished magazine-style openings;
-- full op-ed structures;
-- final publication titles intended for external magazines;
-- complete pitch letters;
-- long narrative passages that can be directly translated into a submitted essay;
-- fully developed case-study essays;
-- publication-ready argument flow;
-- complete English or Chinese versions intended for paid or exclusive outlets.
-
-Prediction records may include:
-
-- prediction statements;
-- theoretical mechanism;
-- observable indicators;
-- falsifiability conditions;
-- evidence logs;
-- status updates;
-- related IEH corollaries;
-- short archival notes.
-
-Future submitted essays should be substantially rewritten with:
-
-- a new title;
-- a new opening;
-- a new narrative structure;
-- specific cases selected for the target publication;
-- different argument sequencing;
-- publication-specific style;
-- clear separation from the public prediction record.
-
-A related theoretical prediction record may exist in this public archive, but any submitted article should be treated as a substantially rewritten original essay, not as a direct translation, copy, or lightly edited version of the archive record.
-
----
-
-## 中文说明：投稿与版权边界
-
-本预测仓不是投稿成稿集合。
-
-它的作用是记录理论优先权、预测结构、可观测指标、证据日志和概念连续性。
-
-预测文档应保持档案化，不应写成完整媒体文章、评论文章、投稿 pitch 或可直接投稿的成稿。
-
-这一边界非常重要，因为未来相关文章可能投稿给外部媒体或期刊，而这些平台可能要求原创性、首发权、独家发表权或独立编辑处理。
-
-因此，公开预测文档应避免包含：
-
-- 高度打磨的媒体化开头；
-- 完整评论文章结构；
-- 面向外部刊物的最终标题；
-- 完整投稿 pitch；
-- 可直接翻译成投稿稿的大段叙事；
-- 完整案例展开；
-- 已经接近投稿成稿的完整论证线；
-- 准备用于付费或独家发表的中英文完整稿件。
-
-预测文档可以包含：
-
-- 预测陈述；
-- 理论机制；
-- 可观测指标；
-- 证伪条件；
-- 证据日志；
-- 状态更新；
-- 相关 IEH 推论；
-- 简短档案说明。
-
-未来投稿文章应另行重写，并使用：
-
-- 新标题；
-- 新开头；
-- 新叙事结构；
-- 针对目标刊物选择的具体案例；
-- 不同论证顺序；
-- 符合目标刊物的写作风格；
-- 与公开预测档案明显区分的文章表达。
-
-即使公开仓库中存在相关理论预测记录，未来投稿稿也应被视为经过实质重写的原创文章，而不是预测文档的直接翻译、复制或轻度改写版本。
-
----
-
-## Prediction Archive Index
-
-The main index of the prediction archive is:
-
-[Prediction Archive Index](./Prediction%20Archive%20Index.md)
-
----
-
-## Relationship to IEH
-
-The main IEH repository contains the theoretical framework:
-
-- Information Existence Hypothesis
-- Information Existence
-- Information Existence Right
-- High-dimensional Cognitive Tools
-- Brain Siliconization
-- Patch-Based Perpetuation
-- Super Prosperity Phase
-- Autonomy of Silicon-based Intelligence
-- Informational Resilience
-- Silicon Cambrian
-- Human Informational Ecological Niche
-- AI Alignment reinterpretation
-- Pre-ASI Social Governance Reconstruction
-- Pre-ASI Warfare Transformation
-- AI Education and Information Existence
-
-This repository tracks whether specific predictions derived from those concepts gain support, require revision, or are falsified by future developments.
-
----
-
-## Status
-
-The prediction archive is maintained as a living record and may be updated as new events, evidence, or falsification conditions emerge.
-
----
-
-## License
-
-Unless otherwise stated, the text and prediction records in this repository are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+Unless otherwise stated, [CC BY 4.0](./LICENSE) applies to the text and prediction records. / 除另有说明外，文本与预测记录采用 [CC BY 4.0](./LICENSE) 许可。

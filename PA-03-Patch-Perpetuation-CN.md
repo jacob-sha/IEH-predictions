@@ -51,6 +51,8 @@
 
 ---
 
+> [现行理论说明](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c05-pbp) · 保留下文 v1.2 定义。现行补丁式延续强调宿主出于维持自身信息连续性的内在需求，优先选择保持自身同一性的持续演化。微观机制本身不足以证明这种偏好。
+
 ## 1. Prediction Statement
 
 本预测档案认为：补丁式延续（Patch-Based Perpetuation, PBP）并不只是未来高自主性 AI 才可能表现出的宏观行为，它可能已经在当前前沿大语言模型的微观机制研究中留下了可识别的早期结构性前兆。

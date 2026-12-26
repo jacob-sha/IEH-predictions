@@ -11,7 +11,7 @@
 
 - **Prediction ID:** PA-08
 
-- *Chinese Title:** 能源—算力耦合强化预测
+- **Chinese Title:** 能源—算力耦合强化预测
 
 - **English Title:** Energy–Compute Coupling Intensification Prediction
 
@@ -19,7 +19,7 @@
 
 - **Type:** Structural Prediction / Infrastructure Prediction / Energy–Compute Coupling
 
-- **Related Corollaries:** C06-SPP; C07-ASI; C12-GOV
+- **Related Corollaries:** C06-SPP; C07-ASI; C12-GOV (Placeholder)
 
 - **Related Concepts:** Super Prosperity Phase; Compute-Energy-Infrastructure Center; AI Infrastructure; Energy Demand; Grid Planning; Physical Infrastructure Expansion
 

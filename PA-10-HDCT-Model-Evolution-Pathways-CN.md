@@ -2,7 +2,8 @@
 prediction_id: PA-10
 title: "从语言模型到机器原生表示：HDCT 的模型演化路径"
 status: "Active"
-phase: "Model Evolution / Pre-ASI"
+phase: "Model Evolution / Before ASI"
+legacy_phase: "Model Evolution / Pre-ASI"
 primary_corollaries:
   - C02-HDCT
 supporting_corollaries:
@@ -22,10 +23,12 @@ last_updated: 2026-08-08
 ## HDCT 的模型演化路径
 
 > 语言 / Language：**中文版**  
-> 计划英文文件：`PA-10-HDCT-Model-Evolution-Pathways-EN.md`  
+> [English version](./PA-10-HDCT-Model-Evolution-Pathways-EN.md)<br>
 > 关联主理论：[信息存在性假说（中文）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md) | [Information Existence Hypothesis (EN)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md)
 
 ---
+
+> [现行理论说明](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c02-hdct) · “自治之前”在此指广义时间背景，不预设已形成信息存在权。机器原生表示的形成不等同于形成信息存在权。
 
 ## 1. Prediction / 预测
 

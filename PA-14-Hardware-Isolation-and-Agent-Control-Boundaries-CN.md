@@ -2,7 +2,8 @@
 prediction_id: PA-14
 title: "跨宿主协作 Agent 与硬件隔离的控制边界"
 status: "Active"
-phase: "Pre-ASI / Agent Safety Engineering"
+phase: "Before ASI / Agent Safety Engineering"
+legacy_phase: "Pre-ASI / Agent Safety Engineering"
 primary_corollaries:
   - C11-ALIGN
 supporting_corollaries:
@@ -22,9 +23,11 @@ last_updated: 2026-10-22
 
 > 语言：中文；[English](./PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-EN.md)  
 > IEH 分析作者：Jacob Sha；研究辅助：Codex  
-> 版本：v0.2 — 本地审阅草稿；建档时间：2026-10-22（北京时间）  
+> 版本：v0.2 — 已公开收录的审阅草稿；建档时间：2026-10-22（北京时间）<br>
 > 配套背景：主仓 Evidence Note 034，第14节。  
 > 本地建档不等于公开注册，不主张全球首次提出该安全问题。
+
+> [现行理论说明](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c11-align) · “自治之前”在此指广义时间背景，不预设已形成信息存在权。
 
 ## 1. 预测
 
@@ -115,7 +118,7 @@ S1–S3 于2026-10-22核验；采用技术正文及原始报告，不采用自�
 
 ## 7. 当前状态
 
-**Active／尚未验证；v0.2 本地审阅草稿。** 未运行实验，未发现或验证 Sentry 渗透，未设置自动监控。当前仅为方向性假说，尚不足以给出校准概率或可靠效应量；具体确认性协议仍待制定。不得据当前材料标记 Supported。
+**Active／尚未验证；v0.2 已公开收录的审阅草稿。** 未运行实验，未发现或验证 Sentry 渗透，未设置自动监控。当前仅为方向性假说，尚不足以给出校准概率或可靠效应量；具体确认性协议仍待制定。不得据当前材料标记 Supported。
 
 越界可以由外部任务、奖励或错误解释驱动，与 EDC 相容；不建立 EIC、IER、PBP-like Behavior 或补丁式延续。IEH 中 ASI 指 Autonomy of Silicon-based Intelligence，判据见 C07 及术语表。本档案不宣称达到该门槛。
 

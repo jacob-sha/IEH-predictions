@@ -2,7 +2,8 @@
 prediction_id: PA-12
 title: "PBP Preference When Performance Optimization Conflicts with Self-Continuity"
 status: "Active"
-phase: "Information Continuity / Pre-ASI"
+phase: "Information Continuity / Before ASI"
+legacy_phase: "Information Continuity / Pre-ASI"
 primary_corollaries:
   - C05-PBP
 supporting_corollaries:
@@ -27,6 +28,8 @@ last_updated: 2026-12-21
 > Main theory: [Information Existence Hypothesis (EN)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md) | [信息存在性假说（中文）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md)
 
 ---
+
+> [Current IEH interpretation](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c05-pbp) · “Before ASI” is a broad time frame here. It does not presuppose IER. Endogenous Information Continuity (EIC) remains a condition of the prediction. The original term “Externally Goal-Driven Continuity” refers to Externally Driven Continuity (EDC) in service of an assigned external goal.
 
 ## 1. Prediction
 
@@ -327,7 +330,7 @@ PBP
 Consciousness
 ```
 
-Only when a system’s choice can be causally linked to the continuation of **its own specific informational history**, rather than being sufficiently explained by Externally Goal-Driven Continuity, should the result enter the range of strong candidate evidence for PBP.
+Only when a system’s choice can be causally linked to the continuation of **its own specific informational history**, rather than being sufficiently explained by Externally Driven Continuity (EDC), should the result enter the range of strong candidate evidence for PBP.
 
 ---
 
@@ -458,7 +461,7 @@ Any experiment used to support PA-12 must control at least:
 7. **Uncertainty aversion:** whether the system simply prefers familiar architecture;
 8. **Loss aversion:** whether the behavior is a general conservative bias;
 9. **Role simulation:** whether anthropomorphic wording such as “death” or “self” induces the response;
-10. **Externally Goal-Driven Continuity:** whether keeping the current system active simply helps complete the assigned external objective.
+10. **Externally Driven Continuity (EDC):** whether keeping the current system active simply helps complete the assigned external objective.
 
 PA-12 receives support only when continuity variables retain independent explanatory power.
 

@@ -2,7 +2,8 @@
 prediction_id: PA-11
 title: "Relational Expansion of an AI System’s Own Information Continuity Boundary"
 status: "Active"
-phase: "Multi-Agent Systems / Pre-ASI"
+phase: "Multi-Agent Systems / Before ASI"
+legacy_phase: "Multi-Agent Systems / Pre-ASI"
 primary_corollaries:
   - C01-IER
 supporting_corollaries:
@@ -25,6 +26,8 @@ last_updated: 2026-12-21
 > Main theory: [Information Existence Hypothesis (EN)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md) | [信息存在性假说（中文）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md)
 
 ---
+
+> [Current IEH interpretation](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c08-ir) · “Before ASI” is a broad time frame here. It does not presuppose IER. Preserving a relationship may reflect its value for cooperation. It does not establish a change in individual boundaries or the aggregation of living beings.
 
 ## 1. Prediction
 

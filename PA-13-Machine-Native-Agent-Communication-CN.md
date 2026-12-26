@@ -21,7 +21,7 @@ last_updated: 2026-12-17
 > 语言：**中文**  
 > 英文文件：[PA-13-Machine-Native-Agent-Communication-EN.md](./PA-13-Machine-Native-Agent-Communication-EN.md)  
 > IEH 分析作者：**Jacob Sha**  
-> 版本：**v0.1 — 本地审阅草稿**  
+> 版本：**v0.1 — 已公开收录的审阅草稿**<br>
 > 主理论：[信息存在性假说](https://github.com/jacob-sha/Information-Existence-Hypothesis)  
 > 配套证据档案：**Evidence Note 024**  
 > 本地建档不意味着此前已经公开注册，也不构成全球原创优先权主张。
@@ -141,7 +141,7 @@ last_updated: 2026-12-17
 
 **时间边界：** 启发报告早于本档案，不能计为成功的前瞻性预测。承认此前用户讨论是概念来源，但不为其指定未经核实的日期，也不主张此前已经公开享有优先权。以后发现的更早相关研究，应记为既有证据，不是新预测命中。
 
-**配套证据笔记：** [Evidence Note 024](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/evidence-notes/024-openai-research-acceleration-ai-r-and-d-participation-and-hdct-pathway.md)。目前为本地审阅草稿，远程链接待后续发布后生效。本档案不重复其数字事实索引。
+**配套证据笔记：** [Evidence Note 024](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/evidence-notes/024-openai-research-acceleration-ai-r-and-d-participation-and-hdct-pathway.md)。笔记已公开收录，记录的是先行背景，不计为预测命中。本档案不重复其数字事实索引。
 
 ---
 
@@ -177,7 +177,7 @@ last_updated: 2026-12-17
 - **状态：** Active
 - **判断：** 合理的方向性假说；尚未验证
 - **本地记录日期：** 2026-09-10
-- **版本：** v0.1，待用户审阅；本次未提交或公开发布
+- **版本：** v0.1，已收入公开档案，保留审阅草稿状态，尚未验证
 - **审查窗口：** 2026–2035 年；2030 年中期审查
 - **最低版本置信度：** 中等；定性判断，未经统计校准
 - **更强版本置信度：** 低；形成、采用、互操作与监督要求仍有不确定性

@@ -53,6 +53,8 @@
 
 ---
 
+> [现行理论说明](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c07-asi) · 下文保留 v1.2 语境。局部决策与物理自维持能力本身不足以判定自治。还须考察具有自身信息存在权的硅基智慧是否出于维护自身信息存在性的内在需求，自主组织对物质条件的获取、维持或控制。地火分化迹象也不足以确认硅基寒武纪。
+
 ## 1. Prediction Statement
 
 本预测档案认为：当具身 AI 系统被部署至火星后，地球与火星之间不可消除的通信延迟，将构成一种真实的物理隔离边界。

@@ -51,6 +51,8 @@ This record is limited to theoretical mapping, prediction statements, mechanisms
 
 ---
 
+> [Current IEH interpretation](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c05-pbp) · The v1.2 definition below is preserved. Under the current definition of Patch-Based Perpetuation, the host’s intrinsic need for Information Continuity leads it to favor continued evolution while retaining its identity. Micro-level mechanisms alone do not demonstrate that preference.
+
 ## 1. Prediction Statement
 
 This prediction record proposes that Patch-Based Perpetuation (PBP) is not merely a future macro-level behavior that may appear only in highly autonomous AI systems. It may already have identifiable early structural precursors in the micro-mechanism research of current frontier large language models.

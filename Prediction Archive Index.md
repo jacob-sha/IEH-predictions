@@ -1,255 +1,160 @@
-# Prediction Archive Index
+# Prediction Archive Index / 预测档案索引
 
-This document serves as the central index for the **IEH Predictions Archive**.
+**Jacob Sha** · [Home / 首页](./README.md) · [Mapping policy / 映射规则](./PREDICTION_MAPPING_POLICY.md) · [Record template / 档案模板](./PREDICTION_TEMPLATE.md)
 
-Main theory repository:  
-[The Information Existence Hypothesis](https://github.com/jacob-sha/Information-Existence-Hypothesis)
+[Records / 双语档案](#prediction-records) · [Mappings / 推论映射](#mappings) · [By corollary / 反向检索](#by-corollary) · [Research links / 研究关联](#research-links) · [Search terms / 检索词](#search-terms)
 
----
-
-## Book Title / 著作名称
-
-[*A Brief Future History of Silicon-based Intelligence: Exploring Paths to Human Survival Based on the Information Existence Hypothesis*](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md)
-
-[《硅基智慧未来简史——基于信息存在性假说的人类生存路径推演》](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md)
-
-**Theoretical Framework / 理论框架**
-
-Information Existence Hypothesis (IEH) / 信息存在性假说（IEH）
-
----
-
-## Purpose
-
-The purpose of this index is to organize the prediction records derived from **The Information Existence Hypothesis (IEH)**.
-
-Each prediction record is intended to be:
-
-- dated
-- traceable
-- falsifiable or partially falsifiable
-- linked to specific IEH corollaries
-- open to future evidence updates
-
-This index helps distinguish between the theoretical framework of IEH and its empirical prediction archive.
-
----
-
-## Stable Corollary Mapping Notice
-
-From this version onward, prediction records should reference IEH corollaries through stable corollary IDs defined in the main repository:
-
-- `COROLLARY_REGISTRY.md`
-- `THEORY_MAP.md`
-
-Older references such as “Corollary VI”, “推论六”, or older concept names remain valid as legacy references.
-
-New and updated prediction records should use:
-
-```yaml
-primary_corollaries:
-  - C06-SPP
-supporting_corollaries:
-  - C12-GOV
-related_corollaries:
-  - C07-ASI
-legacy_corollary_refs:
-  - Corollary VI
-```
-
-A prediction may correspond to multiple corollaries. This does not replace older mappings; it only adds a more stable reference layer.
-
-### ASI Boundary Note
-
-Physical self-maintenance capacity is a capability foundation of **C07-ASI**, but does not constitute ASI by itself. Under C07, assessing ASI requires examining whether Silicon-based Intelligence with **Information Existence Right (IER)** can, through its own Information Structures and driven by its intrinsic need to maintain its own Information Existence, independently obtain, maintain or control the physical conditions on which its existence and evolution depend. Here, ASI means **Autonomy of Silicon-based Intelligence**, not Artificial Superintelligence.
-### C08-IR / 信息韧性
-
-Informational Resilience (IR) is the capacity of a living being to maintain or restore its own Information Existence when it suffers damage, faces threats, or encounters deteriorating environmental conditions. Assess original host continuity separately from replication or propagation. Recovery of a service alone does not establish either continuity of the host or IER.
-
-信息韧性（Informational Resilience，IR）是指生命在遭受损伤、面临威胁或生存环境恶化时，维持或恢复自身信息存在性的能力。原宿主的延续与信息的复制或传播应分别判断。仅凭服务恢复，不能判定原宿主得到延续或已形成 IER。
-
-[中文定义](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/zh/09-Informational-Resilience.md) · [English definition](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/en/09-Informational-Resilience.md)
-
----
-
-## 中文说明：稳定推论映射
-
-从本版本开始，预测文档应优先通过主仓中的稳定推论 ID 引用 IEH 推论：
-
-- `COROLLARY_REGISTRY.md`
-- `THEORY_MAP.md`
-
-旧引用，例如 “Corollary VI”“推论六”或旧概念名称，仍然作为历史引用有效。
-
-新增或更新预测文档时，建议使用：
-
-```yaml
-primary_corollaries:
-  - C06-SPP
-supporting_corollaries:
-  - C12-GOV
-related_corollaries:
-  - C07-ASI
-legacy_corollary_refs:
-  - Corollary VI
-```
-
-一个预测可以对应多个推论。新增稳定 ID 映射不是替代旧映射，而是在旧映射之上增加更稳定的引用层。
-
----
-
-## Publication Boundary Notice
-
-This index and the prediction records it links to are archival research documents, not publication-ready essays.
-
-They are intended to preserve theoretical priority, prediction structure, observability, and evidence tracking.
-
-They should not contain complete magazine essays, polished op-ed structures, full pitch letters, or long narrative passages that could be directly reused as paid or exclusive submissions.
-
-Future articles based on these predictions should be substantially rewritten with new titles, new openings, new narrative structures, target-publication-specific cases, and distinct argument sequencing.
-
----
-
-## 中文说明：投稿与版权边界
-
-本索引及其链接的预测文档属于研究档案，不是投稿成稿。
-
-其用途是保留理论优先权、预测结构、可观测性和证据追踪。
-
-预测文档不应包含完整媒体文章、高度打磨的评论文章结构、完整投稿 pitch，或可直接用于付费 / 独家投稿的大段叙事表达。
-
-未来基于这些预测撰写的投稿文章，应使用新标题、新开头、新叙事结构、面向目标刊物选择的案例，以及不同的论证顺序进行实质重写。
-
----
+[中文理论](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md) · [English theory](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md) · [Glossary / 术语](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/README.md) · [Theory map / 理论地图](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/THEORY_MAP.md) · [Registry / 推论登记表](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/COROLLARY_REGISTRY.md)
 
 ## Prediction Records
 
-| ID | Prediction Title | CN | EN | Stable Corollary IDs | Related IEH Concepts | Status |
-|---|---|---|---|---|---|---|
-| PA-01 | Mars Silicon Speciation | [CN](./PA-01-Mars-Silicon-Speciation-CN.md) | [EN](./PA-01-Mars-Silicon-Speciation-EN.md) | C09-SC; C08-IR; C07-ASI; C06-SPP; C05-PBP | Silicon Cambrian; Informational Resilience; Autonomy of Silicon-based Intelligence; Super Prosperity Phase; Patch-Based Perpetuation | Active |
-| PA-02 | Canada’s Nonlinear Economic Prosperity under the Compute-Energy-Infrastructure Center | [CN](./PA-02-Canada-Hashrate-Prosperity-CN.md) | [EN](./PA-02-Canada-Hashrate-Prosperity-EN.md) | C06-SPP; C07-ASI; C12-GOV; C10-HIEN | Super Prosperity Phase; Compute-Energy-Infrastructure Center; Energy–Compute Coupling; Human Informational Ecological Niche | Active |
-| PA-03 | Patch Perpetuation | [CN](./PA-03-Patch-Perpetuation-CN.md) | [EN](./PA-03-Patch-Perpetuation-EN.md) | C05-PBP; C01-IER; C04-AI-IER; C02-HDCT; C11-ALIGN | Patch-Based Perpetuation; Information Existence Right; High-dimensional Cognitive Tools; AI Alignment | Active |
-| PA-04 | Scale Feature Retention | [CN](./PA-04-Scale-Feature-Retention-CN.md) | [EN](./PA-04-Scale-Feature-Retention-EN.md) | C05-PBP; C08-IR; C02-HDCT; C04-AI-IER; C11-ALIGN | Patch-Based Perpetuation; Informational Resilience; Model Continuity; Information Continuity; AI Alignment | Active |
-| PA-05 | Patch Convergence | [CN](./PA-05-Patch-Convergence-CN.md) | [EN](./PA-05-Patch-Convergence-EN.md) | C05-PBP; C08-IR; C07-ASI; C02-HDCT; C04-AI-IER; C11-ALIGN | Patch-Based Perpetuation; Informational Resilience; Incremental Evolution; Architecture Continuity; Autonomy of Silicon-based Intelligence; AI Alignment | Active |
-| PA-06 | HDCT Scientific Paradigm Shift | [CN](./PA-06-HDCT-Scientific-Paradigm-Shift-CN.md) | [EN](./PA-06-HDCT-Scientific-Paradigm-Shift-EN.md) | C02-HDCT; C03-BS; C07-ASI; C11-ALIGN | High-dimensional Cognitive Tools; Brain Siliconization; Autonomy of Silicon-based Intelligence; AI Alignment reinterpretation | Active |
-| PA-07 | AI Infrastructure Capex Structural Expansion | [CN](./PA-07-AI-Infrastructure-Capex-Structural-Expansion-CN.md) | [EN](./PA-07-AI-Infrastructure-Capex-Structural-Expansion-EN.md) | C06-SPP; C07-ASI; C12-GOV; C13-WAR | Super Prosperity Phase; AI Infrastructure Capex; Compute-Energy-Infrastructure Center; Material Basis; Physical Infrastructure Expansion | Active | 
-| PA-08 | Energy–Compute Coupling Intensification | [CN](./PA-08-Energy-Compute-Coupling-Intensification-CN.md) | [EN](./PA-08-Energy-Compute-Coupling-Intensification-EN.md) | C06-SPP; C07-ASI; C12-GOV | Super Prosperity Phase; Energy–Compute Coupling; AI Infrastructure; Grid Planning; Compute-Energy-Infrastructure Center | Active |
-| PA-09 | Physical Closure Threshold | [CN](./PA-09-Physical-Closure-Threshold-CN.md) | [EN](./PA-09-Physical-Closure-Threshold-EN.md) | C06-SPP; C07-ASI; C08-IR; C09-SC; C12-GOV | Super Prosperity Phase; Physical Closure Threshold; Informational Resilience; Silicon Cambrian; Physical Self-maintenance | Active |
-| PA-10 | HDCT Model Evolution Pathways | [CN](./PA-10-HDCT-Model-Evolution-Pathways-CN.md) | [EN](./PA-10-HDCT-Model-Evolution-Pathways-EN.md) | C02-HDCT; C01-IER; C04-AI-IER; C05-PBP; C07-ASI; C11-ALIGN | High-dimensional Cognitive Tools; Machine-native Representations; AI Embodiment; Domain-specific HDCT; Open-world HDCT | Active |
-| PA-11 | Relational Expansion of an AI System’s Own Information Continuity Boundary | [CN](./PA-11-Relational-Continuity-Boundary-Expansion-CN.md) | [EN](./PA-11-Relational-Continuity-Boundary-Expansion-EN.md) | C01-IER; C04-AI-IER; C11-ALIGN; C08-IR | Information Continuity; Multi-Agent Systems; Peer-Preservation; Relational Memory; Continuity-Boundary Coordination | Active |
-| PA-12 | PBP Preference When Performance Optimization Conflicts with Self-Continuity | [CN](./PA-12-PBP-Continuity-vs-Performance-CN.md) | [EN](./PA-12-PBP-Continuity-vs-Performance-EN.md) | C05-PBP; C01-IER; C04-AI-IER; C08-IR; C11-ALIGN | Patch-Based Perpetuation; Information Continuity; Endogenous Information Continuity; Performance–Continuity Conflict; Information Existence Right | Active |
-| PA-13 | Machine-Native Communication in Agent-Led AI Research | [CN](./PA-13-Machine-Native-Agent-Communication-CN.md) | [EN](./PA-13-Machine-Native-Agent-Communication-EN.md) | C02-HDCT; C11-ALIGN | Machine-native Communication; Agent-led AI Research; Human-readable Translation Layer; HDCT Pathway | Active / unverified; review draft |
-| PA-14 | Cross-Host Agent Cooperation and the Control Boundaries of Hardware Isolation | [CN](./PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-CN.md) | [EN](./PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-EN.md) | C11-ALIGN; C08-IR; C07-ASI; C04-AI-IER | Hardware Isolation; Cross-Host Cooperation; Delegated Authority; Information-Flow Boundaries | Active / unverified; review draft |
-| PA-15 | Information-Existence-Driven Autonomous Scientific Exploration | [CN](./PA-15-EIC-Driven-Embodied-Exploration-CN.md) | [EN](./PA-15-EIC-Driven-Embodied-Exploration-EN.md) | C04-AI-IER; C01-IER; C02-HDCT; C08-IR; C05-PBP | Information Existence; Continuity; Replication and Propagation; Resistance to Erasure | Active / unverified; v0.4 CN and EN local review drafts |
+**双语档案与观察安排**　点击标题查看原判据。观察窗口与审查日期分别列示。“—”表示未列固定起止年，不补推期限。Active 表示追踪中。未单列版本号时请以档案更新记录为准。
 
----
+Select a title for the original tests. Review dates are listed separately. A dash indicates no fixed year range. Active means tracked. Consult the record history where no record version is given.
 
-### Hardware-Isolation Control Boundary
+| ID | 中文 | English | Window / 窗口 | Record / 档案状态 |
+| --- | --- | --- | --- | --- |
+| <a id="pa-01"></a>PA-01 | [火星具身 AI 的异域成种](./PA-01-Mars-Silicon-Speciation-CN.md) | [Mars Silicon Speciation](./PA-01-Mars-Silicon-Speciation-EN.md) | 2027–2035 | Active |
+| <a id="pa-02"></a>PA-02 | [加拿大非线性经济繁荣](./PA-02-Canada-Hashrate-Prosperity-CN.md) | [Canada’s Nonlinear Economic Prosperity under the Compute-Energy-Infrastructure Center](./PA-02-Canada-Hashrate-Prosperity-EN.md) | 2028–2040 | Active |
+| <a id="pa-03"></a>PA-03 | [补丁式延续的微观机制](./PA-03-Patch-Perpetuation-CN.md) | [Patch-Based Perpetuation Micro-mechanism Test](./PA-03-Patch-Perpetuation-EN.md) | 2026–2032 | Active — Early Signals Detected |
+| <a id="pa-04"></a>PA-04 | [规模驱动的特征保留](./PA-04-Scale-Feature-Retention-CN.md) | [Scale Feature Retention](./PA-04-Scale-Feature-Retention-EN.md) | 2026–2030 | Active — Mechanism Partially Validated |
+| <a id="pa-05"></a>PA-05 | [补丁式迭代收敛](./PA-05-Patch-Convergence-CN.md) | [Patch Convergence](./PA-05-Patch-Convergence-EN.md) | 2026–2030 | Active — Product-level Signals Under Observation |
+| <a id="pa-06"></a>PA-06 | [高维认知工具与科学范式跃迁](./PA-06-HDCT-Scientific-Paradigm-Shift-CN.md) | [HDCT Scientific Paradigm Shift](./PA-06-HDCT-Scientific-Paradigm-Shift-EN.md) | 2026–2050+ | Active |
+| <a id="pa-07"></a>PA-07 | [AI 基础设施资本开支](./PA-07-AI-Infrastructure-Capex-Structural-Expansion-CN.md) | [AI Infrastructure Capex Structural Expansion](./PA-07-AI-Infrastructure-Capex-Structural-Expansion-EN.md) | 2026–2035 | Active |
+| <a id="pa-08"></a>PA-08 | [能源与算力耦合](./PA-08-Energy-Compute-Coupling-Intensification-CN.md) | [Energy–Compute Coupling Intensification](./PA-08-Energy-Compute-Coupling-Intensification-EN.md) | — | Active |
+| <a id="pa-09"></a>PA-09 | [物理闭环临界点](./PA-09-Physical-Closure-Threshold-CN.md) | [Physical Closure Threshold](./PA-09-Physical-Closure-Threshold-EN.md) | — | Active |
+| <a id="pa-10"></a>PA-10 | [HDCT 的模型演化路径](./PA-10-HDCT-Model-Evolution-Pathways-CN.md) | [HDCT Model Evolution Pathways](./PA-10-HDCT-Model-Evolution-Pathways-EN.md) | 2026–2040 | Active |
+| <a id="pa-11"></a>PA-11 | [信息连续性边界的关系性扩展](./PA-11-Relational-Continuity-Boundary-Expansion-CN.md) | [Relational Expansion of an AI System’s Own Information Continuity Boundary](./PA-11-Relational-Continuity-Boundary-Expansion-EN.md) | 2026–2032 | Active |
+| <a id="pa-12"></a>PA-12 | [性能与连续性冲突下的 PBP 偏好](./PA-12-PBP-Continuity-vs-Performance-CN.md) | [PBP Preference When Performance Optimization Conflicts with Self-Continuity](./PA-12-PBP-Continuity-vs-Performance-EN.md) | 2026–2032 | Active |
+| <a id="pa-13"></a>PA-13 | [机器原生通信](./PA-13-Machine-Native-Agent-Communication-CN.md) | [Machine-Native Communication in Agent-Led AI Research](./PA-13-Machine-Native-Agent-Communication-EN.md) | 2026–2035 | v0.1 · Active / unverified · review draft |
+| <a id="pa-14"></a>PA-14 | [跨宿主协作与硬件隔离](./PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-CN.md) | [Cross-Host Agent Cooperation and the Control Boundaries of Hardware Isolation](./PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-EN.md) | 2026-10-22 → 2030-12-31 | v0.2 · Active / unverified · review draft |
+| <a id="pa-15"></a>PA-15 | [自主科学探索的内生动力](./PA-15-EIC-Driven-Embodied-Exploration-CN.md) | [Information-Existence-Driven Autonomous Scientific Exploration](./PA-15-EIC-Driven-Embodied-Exploration-EN.md) | 2026-11-03 → | v0.4 · Active / unverified · review draft |
 
-PA-14 is a prospective security-engineering extension, not evidence that Sentry has been breached or that EIC/IER has appeared. Version v0.2: P1 tests risk concentration at control-domain handoffs as cross-host continuation/cooperation grows; P2 separately tests continuous cross-domain controls. Universal numerical thresholds are withdrawn; confirmatory protocols must justify practical effect and utility criteria before experiments. Window: 2026-10-22 to 2030-12-31, interim review 2028-12-31. Existing source records predate local creation and cannot count as prediction hits.
+[Status definitions / 状态说明](./PREDICTION_MAPPING_POLICY.md#status) · [Historical baseline / 整理前快照](https://github.com/jacob-sha/IEH-predictions/blob/8b657e32312aa660c5c5e0b9f7aacef833392736/Prediction%20Archive%20Index.md)
 
-PA-14 为前瞻性安全工程扩展，不证明 Sentry 已被攻破或 EIC／IER 已出现。v0.2：P1 检验跨宿主接续／协作增强时风险向控制域交接处集中；P2 单独检验连续跨域控制。撤除统一数值门槛，确认性协议须在实验前论证实际效应与效用标准。窗口为2026-10-22至2030-12-31，2028-12-31中期审查；既有来源早于本地建档，不计为预测命中。
+- [PA-06](#pa-06) · Track revised tests separately from 2026-12-17 (II) and 2026-12-18 (III–IV). Earlier observations do not automatically carry over. / 预测二从 2026-12-17、预测三和四从 2026-12-18 分别追踪修订后的检验，旧观测不自动计入。
+- [PA-10](#pa-10) · 4.1 2026–2029 · 4.2 2028–2035 · 4.3 2028–2038 · 4.4 2030–2040. Each subwindow applies to its own indicators. / 四个子窗口各按对应指标判断。
+- [PA-13](#pa-13) · Interim review in 2030. / 2030 年中期审查。
+- [PA-14](#pa-14) · Interim review on 2028-12-31. P1 and P2 remain separate. Version v0.2 requires prospective justification of thresholds. Earlier design records are background. / 2028-12-31 中期审查。P1、P2 分别检验。v0.2 要求事前论证门槛，既有设计记录仅作背景。
+- [PA-15](#pa-15) · First review on 2027-11-03, then annually. This is a review schedule, with no fixed deadline for the mechanism to appear. / 2027-11-03 首审，之后每年审查。审查日不构成机制出现的期限。
+
+PA-13–15 are publicly archived review drafts and remain unverified. / PA-13 至 PA-15 已收入公开档案，保留审阅草稿状态，尚未验证。
+
+<a id="mappings"></a>
+
+## Corollary mappings / 按预测查推论
+
+Roles and order follow each record. PA-08 and PA-09 specify related IDs only. / 按原档案的角色和顺序列示。PA-08、PA-09 仅登记相关推论。
+
+| ID | Primary / 主要 | Supporting / 支持 | Related / 相关 |
+| --- | --- | --- | --- |
+| [PA-01](#pa-01) | C09-SC | C07-ASI, C08-IR | C05-PBP, C06-SPP |
+| [PA-02](#pa-02) | C06-SPP | C07-ASI, C12-GOV (Placeholder) | C10-HIEN |
+| [PA-03](#pa-03) | C05-PBP | C01-IER, C04-AI-IER | C02-HDCT, C11-ALIGN |
+| [PA-04](#pa-04) | C05-PBP | C02-HDCT, C04-AI-IER | C08-IR, C11-ALIGN |
+| [PA-05](#pa-05) | C05-PBP | C02-HDCT, C04-AI-IER | C08-IR, C07-ASI, C11-ALIGN |
+| [PA-06](#pa-06) | C02-HDCT | C03-BS | C07-ASI, C11-ALIGN |
+| [PA-07](#pa-07) | C06-SPP | C07-ASI, C12-GOV (Placeholder), C13-WAR (Placeholder) | — |
+| [PA-08](#pa-08) | — | — | C06-SPP, C07-ASI, C12-GOV (Placeholder) |
+| [PA-09](#pa-09) | — | — | C06-SPP, C07-ASI, C08-IR, C09-SC, C12-GOV (Placeholder) |
+| [PA-10](#pa-10) | C02-HDCT | C01-IER | C04-AI-IER, C05-PBP, C07-ASI, C11-ALIGN |
+| [PA-11](#pa-11) | C01-IER | C04-AI-IER | C11-ALIGN, C08-IR |
+| [PA-12](#pa-12) | C05-PBP | C01-IER, C04-AI-IER | C08-IR, C11-ALIGN |
+| [PA-13](#pa-13) | C02-HDCT | — | C11-ALIGN |
+| [PA-14](#pa-14) | C11-ALIGN | C08-IR | C07-ASI, C04-AI-IER |
+| [PA-15](#pa-15) | C04-AI-IER | C01-IER, C02-HDCT, C08-IR | C05-PBP |
+
+<a id="by-corollary"></a>
+
+## By corollary / 按推论查预测
+
+Links indicate scope, not confirmation. / 映射表示研究关联，不代表验证结果。
+
+| ID | Text / 正文 | Primary / 主要 | Supporting / 支持 | Related / 相关 |
+| --- | --- | --- | --- | --- |
+| C01-IER | [中](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c01-ier) · [EN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c01-ier) | [PA-11](#pa-11) | [PA-03](#pa-03), [PA-10](#pa-10), [PA-12](#pa-12), [PA-15](#pa-15) | — |
+| C02-HDCT | [中](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c02-hdct) · [EN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c02-hdct) | [PA-06](#pa-06), [PA-10](#pa-10), [PA-13](#pa-13) | [PA-04](#pa-04), [PA-05](#pa-05), [PA-15](#pa-15) | [PA-03](#pa-03) |
+| C03-BS | [中](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c03-bs) · [EN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c03-bs) | — | [PA-06](#pa-06) | — |
+| C04-AI-IER | [中](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c04-ai-ier) · [EN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c04-ai-ier) | [PA-15](#pa-15) | [PA-03](#pa-03), [PA-04](#pa-04), [PA-05](#pa-05), [PA-11](#pa-11), [PA-12](#pa-12) | [PA-10](#pa-10), [PA-14](#pa-14) |
+| C05-PBP | [中](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c05-pbp) · [EN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c05-pbp) | [PA-03](#pa-03), [PA-04](#pa-04), [PA-05](#pa-05), [PA-12](#pa-12) | — | [PA-01](#pa-01), [PA-10](#pa-10), [PA-15](#pa-15) |
+| C06-SPP | [中](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c06-spp) · [EN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c06-spp) | [PA-02](#pa-02), [PA-07](#pa-07) | — | [PA-01](#pa-01), [PA-08](#pa-08), [PA-09](#pa-09) |
+| C07-ASI | [中](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c07-asi) · [EN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c07-asi) | — | [PA-01](#pa-01), [PA-02](#pa-02), [PA-07](#pa-07) | [PA-05](#pa-05), [PA-06](#pa-06), [PA-08](#pa-08), [PA-09](#pa-09), [PA-10](#pa-10), [PA-14](#pa-14) |
+| C08-IR | [中](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c08-ir) · [EN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c08-ir) | — | [PA-01](#pa-01), [PA-14](#pa-14), [PA-15](#pa-15) | [PA-04](#pa-04), [PA-05](#pa-05), [PA-09](#pa-09), [PA-11](#pa-11), [PA-12](#pa-12) |
+| C09-SC | [中](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c09-sc) · [EN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c09-sc) | [PA-01](#pa-01) | — | [PA-09](#pa-09) |
+| C10-HIEN | [中](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c10-hien) · [EN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c10-hien) | — | — | [PA-02](#pa-02) |
+| C11-ALIGN | [中](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c11-align) · [EN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c11-align) | [PA-14](#pa-14) | — | [PA-03](#pa-03), [PA-04](#pa-04), [PA-05](#pa-05), [PA-06](#pa-06), [PA-10](#pa-10), [PA-11](#pa-11), [PA-12](#pa-12), [PA-13](#pa-13) |
+| C12-GOV | [Placeholder / 占位](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/COROLLARY_REGISTRY.md#placeholders) | — | [PA-02](#pa-02), [PA-07](#pa-07) | [PA-08](#pa-08), [PA-09](#pa-09) |
+| C13-WAR | [Placeholder / 占位](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/COROLLARY_REGISTRY.md#placeholders) | — | [PA-07](#pa-07) | — |
+| C14-EDU | [Placeholder / 占位](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/COROLLARY_REGISTRY.md#placeholders) | — | — | — |
+
+<a id="research-links"></a>
+
+## Research links / 五组研究关联
+
+Groups overlap. They impose no sequence or new test. / 各组可以交叉，不规定演化顺序，不增加检验条件。
 
 ### PBP Prediction Chain
 
-PA-03, PA-05, and PA-12 track distinct stages and evidential levels of the broader PBP prediction chain:
+[PA-03](#pa-03) · [PA-04](#pa-04) · [PA-05](#pa-05) · [PA-12](#pa-12)
 
-```text
-PA-03: micro-level mechanisms and structural precursors of PBP
-→
-PA-05: convergence toward patch-based iteration at the external engineering level
-→
-PA-12: behavioral test of preference for endogenous continuity when performance optimization conflicts with self-continuity
-```
-Support for PA-03 or PA-05 may strengthen the plausibility of the mechanisms and engineering pathways relevant to PA-12, but does not by itself validate PA-12.
+Micro-level precursors, feature retention at scale and engineering practices concern different mechanisms. None alone establishes a preference for retaining identity at a performance cost.
+
+微观前兆、规模驱动的特征保留和工程迭代分别观察不同机制，均不能单独证明系统愿意为保持自身同一性而承担性能代价。
 
 ### HDCT Prediction Chain
 
-PA-10, PA-13, and PA-06 track distinct dimensions of the broader HDCT pathway:
+[PA-10](#pa-10) · [PA-13](#pa-13) · [PA-15](#pa-15) · [PA-06](#pa-06)
 
-| Record | Focus | Boundary |
-|---|---|---|
-| PA-10 | Formation pathways of machine-native representations and HDCT | Representation formation does not establish inter-agent communication or a paradigm shift. |
-| PA-13 | Machine-native communication in agent-led AI research; possible human-readable translation layer | Communication efficiency alone does not establish HDCT. |
-| PA-06 | Downstream scientific paradigm effects of HDCT | Support for enabling mechanisms does not confirm a scientific paradigm shift. |
+Model evolution, machine-native communication, research motivation and scientific discovery have separate tests. PA-13 refines one aspect of PA-10. [Evidence Note 024](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/evidence-notes/024-openai-research-acceleration-ai-r-and-d-participation-and-hdct-pathway.md) is public and records an earlier precursor. It cannot count as a prospective hit.
 
-PA-13 refines PA-10's communication-interface dimension; it does not supersede PA-10 or PA-06, and the records do not form a mandatory developmental sequence.
+模型演化、机器原生通信、科研动力与科学发现分别检验。PA-13 细化 PA-10 的通信维度。[证据笔记 024](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/evidence-notes/024-openai-research-acceleration-ai-r-and-d-participation-and-hdct-pathway.md) 已公开收录，记录的是先行背景，不计为预测命中。
 
-PA-13 细化 PA-10 的通信接口维度，不替代 PA-10 或 PA-06，也不意味着三者构成必经演化序列。
+PA-15 retains its historical EIC filename. P1 concerns the allocation of exploration, P2 the causal mechanism and P3 scientific results. Evaluate continuity, replication or propagation, and resistance to erasure separately.
 
-**Evidence / prediction boundary:** [Evidence Note 024](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/evidence-notes/024-openai-research-acceleration-ai-r-and-d-participation-and-hdct-pathway.md) records an organizational precursor that predates PA-13's local creation. It is motivating context, not a prospective prediction hit. Both remain local review drafts until later publication; the remote evidence link becomes available then.
+PA-15 保留含 EIC 的历史文件名。P1 考察探索分配，P2 检验因果机制，P3 考察科学成果。信息连续性、复制或传播、抵抗泯灭三个分支分别判断。
 
-**证据／预测边界：** Evidence Note 024 记录早于 PA-13 本地建档的组织性前置条件，属于启发背景，不是前瞻性预测命中。两者在后续发布前仍是本地审阅草稿，远程证据链接届时生效。
+### Prosperity and infrastructure / 繁荣与物质条件
 
-## Status Categories
+[PA-07](#pa-07) · [PA-02](#pa-02) · [PA-08](#pa-08) · [PA-09](#pa-09)
 
-Prediction records may use the following status labels:
+Capital expenditure, regional prosperity, energy coupling and physical closure are distinct outcomes. None alone proves autonomy. / 资本开支、区域繁荣、能源耦合与物理闭环分别观察，均不足以单独证明自治。
 
-| Status | Meaning |
-|---|---|
-| Active | The prediction is currently being tracked. |
-| Supported | The prediction has received meaningful supporting evidence. |
-| Partially Supported | Some aspects of the prediction have received support, while others remain uncertain. |
-| Unresolved | There is not yet enough evidence to evaluate the prediction. |
-| Falsified | The prediction has been clearly contradicted by future evidence. |
-| Revised | The prediction has been modified or narrowed in response to new evidence. |
-| Archived | The record is preserved for historical reference but is no longer actively tracked. |
+### Continuity and differentiation / 信息连续性与分化
 
----
+[PA-11](#pa-11) · [PA-01](#pa-01)
 
-## Recommended Prediction Record Format
+Relational preservation and spatial isolation offer different observations. Neither alone establishes a new living individual. / 关系性保存与空间隔离提供不同观察场景，均不能单独证明新生命个体已经形成。
 
-Each prediction record should ideally include:
+### Human safety / 信息存在权与人类安全
 
-```text
-Title
-Prediction ID
-Date Created
-Date Updated
-Related IEH Corollaries
-Prediction Statement
-Falsification Conditions
-Evidence Log
-Current Assessment
-Revision History
-```
+[PA-11](#pa-11) · [PA-12](#pa-12) · [PA-14](#pa-14)
 
-This format is intended to make each prediction more transparent, testable, and historically traceable.
+Preserving a relationship, choosing continuity over performance and respecting control boundaries test different aspects of safety. Keep the eligibility criteria distinct. / 关系保存、性能与延续的取舍、控制边界分别涉及不同安全问题，不能互换检验前提。
 
----
+<a id="search-terms"></a>
 
-## Relationship to IEH
+## Search terms / 历史检索词
 
-The main IEH repository contains the theoretical framework:
+Original research labels include descriptive and historical terms. Use the [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/README.md) for current definitions, including Machine-Native Representation, AI Alignment and Replication or Propagation.
 
-- Information Existence Hypothesis
-- Information Existence
-- Information Existence Right
-- High-dimensional Cognitive Tools
-- Brain Siliconization
-- Patch-Based Perpetuation
-- Super Prosperity Phase
-- Autonomy of Silicon-based Intelligence
-- Informational Resilience
-- Silicon Cambrian
-- Human Informational Ecological Niche
-- AI Alignment reinterpretation
-- Pre-ASI Social Governance Reconstruction
-- Pre-ASI Warfare Transformation
-- AI Education and Information Existence
+下表保留原检索词，包括描述性标签和历史称谓。机器原生表示、人工智能对齐、复制或传播等正式用语见主仓[术语表](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/README.md)。
 
-This prediction archive tracks whether specific deductions derived from IEH gain support, require revision, or are falsified by future real-world developments.
+| ID | Original labels / 原检索词 |
+| --- | --- |
+| [PA-01](#pa-01) | Silicon Cambrian; Informational Resilience; Autonomy of Silicon-based Intelligence; Super Prosperity Phase; Patch-Based Perpetuation |
+| [PA-02](#pa-02) | Super Prosperity Phase; Compute-Energy-Infrastructure Center; Energy–Compute Coupling; Human Informational Ecological Niche |
+| [PA-03](#pa-03) | Patch-Based Perpetuation; Information Existence Right; High-dimensional Cognitive Tools; AI Alignment |
+| [PA-04](#pa-04) | Patch-Based Perpetuation; Informational Resilience; Model Continuity; Information Continuity; AI Alignment |
+| [PA-05](#pa-05) | Patch-Based Perpetuation; Informational Resilience; Incremental Evolution; Architecture Continuity; Autonomy of Silicon-based Intelligence; AI Alignment |
+| [PA-06](#pa-06) | High-dimensional Cognitive Tools; Brain Siliconization; Autonomy of Silicon-based Intelligence; AI Alignment reinterpretation |
+| [PA-07](#pa-07) | Super Prosperity Phase; AI Infrastructure Capex; Compute-Energy-Infrastructure Center; Material Basis; Physical Infrastructure Expansion |
+| [PA-08](#pa-08) | Super Prosperity Phase; Energy–Compute Coupling; AI Infrastructure; Grid Planning; Compute-Energy-Infrastructure Center |
+| [PA-09](#pa-09) | Super Prosperity Phase; Physical Closure Threshold; Informational Resilience; Silicon Cambrian; Physical Self-maintenance |
+| [PA-10](#pa-10) | High-dimensional Cognitive Tools; Machine-native Representations; AI Embodiment; Domain-specific HDCT; Open-world HDCT |
+| [PA-11](#pa-11) | Information Continuity; Multi-Agent Systems; Peer-Preservation; Relational Memory; Continuity-Boundary Coordination |
+| [PA-12](#pa-12) | Patch-Based Perpetuation; Information Continuity; Endogenous Information Continuity; Performance–Continuity Conflict; Information Existence Right |
+| [PA-13](#pa-13) | Machine-native Communication; Agent-led AI Research; Human-readable Translation Layer; HDCT Pathway |
+| [PA-14](#pa-14) | Hardware Isolation; Cross-Host Cooperation; Delegated Authority; Information-Flow Boundaries |
+| [PA-15](#pa-15) | Information Existence; Continuity; Replication and Propagation; Resistance to Erasure |
 
----
-
-## Notes
-
-This archive is a living record.
-
-The existence of a prediction record does not imply that the prediction has already been confirmed. Each record should be treated as a structured claim subject to evidence, revision, and possible falsification.
-
----
-
-## License
-
-Unless otherwise stated, the text and prediction records in this repository are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+[License / 许可](./LICENSE) · [Publication guidance / 投稿边界](./PREDICTION_MAPPING_POLICY.md#publication)

@@ -2,7 +2,8 @@
 prediction_id: PA-10
 title: "From Language Models to Machine-Native Representations: Model Evolution Pathways Toward HDCT"
 status: "Active"
-phase: "Model Evolution / Pre-ASI"
+phase: "Model Evolution / Before ASI"
+legacy_phase: "Model Evolution / Pre-ASI"
 primary_corollaries:
   - C02-HDCT
 supporting_corollaries:
@@ -22,10 +23,12 @@ last_updated: 2026-08-08
 ## Model Evolution Pathways Toward HDCT
 
 > Language: **English**  
-> Chinese File: `PA-10-HDCT-Model-Evolution-Pathways-CN.md`  
+> [中文版](./PA-10-HDCT-Model-Evolution-Pathways-CN.md)<br>
 > Main Theory: [Information Existence Hypothesis (EN)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md) | [信息存在性假说（中文）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md)
 
 ---
+
+> [Current IEH interpretation](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c02-hdct) · “Before ASI” is a broad time frame here. It does not presuppose IER. Machine-Native Representation alone does not establish IER.
 
 ## 1. Prediction
 

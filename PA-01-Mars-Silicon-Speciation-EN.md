@@ -53,6 +53,8 @@ This archive should not be treated as the direct English manuscript of any futur
 
 ---
 
+> [Current IEH interpretation](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c07-asi) · The v1.2 discussion below is historical. Local decisions and physical self-maintenance alone do not establish ASI. A host with IER must organize the acquisition, maintenance or control of its material conditions out of its own need to maintain Information Existence. Signs of Earth–Mars divergence alone do not establish a Silicon Cambrian.
+
 ## 1. Prediction Statement
 
 This prediction record proposes that when embodied AI systems are deployed on Mars, the unavoidable communication delay between Earth and Mars will constitute a real physical boundary of separation.

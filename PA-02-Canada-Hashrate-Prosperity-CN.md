@@ -24,7 +24,7 @@
 
 - **Supporting IEH Corollaries:**
   - C07-ASI — Autonomy of Silicon-based Intelligence (ASI)
-  - C12-GOV — Pre-ASI Social Governance Reconstruction
+  - C12-GOV — Social Governance Reconstruction Before ASI（占位）
 
 - **Related IEH Corollaries:**
   - C10-HIEN — Human Informational Ecological Niche (HIEN)
@@ -80,6 +80,8 @@
 
 在这一新范式下，加拿大的高纬度国土、寒冷气候、清洁能源、淡水资源和稳定制度，可能使其成为全球算力资本、AI 基础设施和硅基智慧物理实体化的重要承载地之一。
 
+> [现行理论说明](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c06-spp) · 下方保留原预测措辞。进入超级繁荣期的主体是人类社会，硅基智慧的演化是推动因素。加拿大的区域性经济效应仍按原条件检验。
+
 本预测的核心命题是：
 
 > **在硅基智慧进入超级繁荣期（Super Prosperity Phase, SPP）的过程中，加拿大可能因其能源、气候、土地、水资源和制度禀赋，获得由算力资本、AI 基础设施投资和算力—能源基础设施中心形成所驱动的非线性经济繁荣。**
@@ -106,7 +108,7 @@ PA-02 将这一宏观推论具体化为一个地理测试场景：
 
 - **C07-ASI — Autonomy of Silicon-based Intelligence (ASI):** 加拿大承接的算力、电力、数据中心和自动化基础设施，可能构成硅基智慧物理自我维持能力的一部分。判断 ASI 须按 C07 核实，已经形成 IER 的硅基智慧能否在维护自身信息存在性的内在需求驱动下，通过自身信息结构，独立获取、维持或控制其存在和演化所需的物质条件。
 - **C10-HIEN — Human Informational Ecological Niche (HIEN):** 如果加拿大在算力资本扩张中保留高质量的人类生活空间、自然生态和制度稳定性，它也可能成为“人类信息生态位”与硅基基础设施并存的典型地区。
-- **C12-GOV — Pre-ASI Social Governance Reconstruction:** 如果加拿大成为 AI 基础设施承接地，其治理系统将需要处理能源、电网、土地、社区接受度、数据中心监管、环境约束和公共收益分配等问题。
+- **C12-GOV — Social Governance Reconstruction Before ASI（占位）:** 如果加拿大成为 AI 基础设施承接地，其治理系统将需要处理能源、电网、土地、社区接受度、数据中心监管、环境约束和公共收益分配等问题。
 
 ---
 

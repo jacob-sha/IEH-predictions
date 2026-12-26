@@ -23,8 +23,8 @@
 
 - **Supporting IEH Corollaries:**
   - C07-ASI — Autonomy of Silicon-based Intelligence (ASI)
-  - C12-GOV — Pre-ASI Social Governance Reconstruction
-  - C13-WAR — Pre-ASI Warfare Transformation
+  - C12-GOV — Social Governance Reconstruction Before ASI（占位）
+  - C13-WAR — Warfare Transformation Before ASI（占位）
 
 - **Related IEH Concepts:**
   - Super Prosperity Phase (SPP)

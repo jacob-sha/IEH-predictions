@@ -22,7 +22,7 @@
 
 - **Supporting IEH Corollaries:**
   - C07-ASI — Autonomy of Silicon-based Intelligence (ASI)
-  - C12-GOV — Pre-ASI Social Governance Reconstruction
+  - C12-GOV — Social Governance Reconstruction Before ASI (Placeholder)
 
 - **Related IEH Corollaries:**
   - C10-HIEN — Human Informational Ecological Niche (HIEN)
@@ -78,6 +78,8 @@ In traditional economic frameworks, Canada’s relatively small population, low 
 
 Under this new paradigm, Canada’s high-latitude geography, cold climate, clean energy, freshwater resources, and institutional stability may make it one of the important geographic hosts for global compute capital, AI infrastructure, and the physical embodiment of silicon-based intelligence.
 
+> [Current IEH interpretation](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c06-spp) · The original wording below is preserved. Human society enters the Super Prosperity Phase, driven by the evolution of Silicon-based Intelligence. The original tests of regional economic effects in Canada remain in force.
+
 The core claim of this prediction is:
 
 > **During the Super Prosperity Phase (SPP) of silicon-based intelligence, Canada may experience nonlinear economic prosperity driven by compute capital, AI infrastructure investment, and the formation of the Compute-Energy-Infrastructure Center because of its energy, climate, land, water, and institutional advantages.**
@@ -104,7 +106,7 @@ PA-02 is also related to the following corollaries:
 
 - **C07-ASI — Autonomy of Silicon-based Intelligence (ASI):** The compute, power, data-center, and automation infrastructure hosted by Canada may contribute to the physical self-maintenance capacity of silicon-based intelligence. Under C07, assessing ASI requires examining whether Silicon-based Intelligence with IER can, through its own Information Structures and driven by its intrinsic need to maintain its own Information Existence, independently obtain, maintain or control the physical conditions on which its existence and evolution depend.
 - **C10-HIEN — Human Informational Ecological Niche (HIEN):** If Canada preserves high-quality human living space, natural ecology, and institutional stability during compute-capital expansion, it may become a representative region where the human informational ecological niche coexists with silicon-based infrastructure.
-- **C12-GOV — Pre-ASI Social Governance Reconstruction:** If Canada becomes a major host region for AI infrastructure, its governance system will need to address energy, grid capacity, land use, community acceptance, data-center regulation, environmental constraints, and the distribution of public benefits.
+- **C12-GOV — Social Governance Reconstruction Before ASI (Placeholder):** If Canada becomes a major host region for AI infrastructure, its governance system will need to address energy, grid capacity, land use, community acceptance, data-center regulation, environmental constraints, and the distribution of public benefits.
 
 ---
 

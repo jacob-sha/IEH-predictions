@@ -1,47 +1,18 @@
-# Prediction Record Template
+# Prediction Record Template / 预测档案模板
 
-This template is used for new prediction records in the IEH Prediction Archive.
+[Home / 首页](./README.md) · [Index / 索引](./Prediction%20Archive%20Index.md#prediction-records) · [Mapping policy / 映射规则](./PREDICTION_MAPPING_POLICY.md) · [Template / 模板](./PREDICTION_TEMPLATE.md)
 
-Each prediction should map to stable IEH corollary IDs defined in the main repository:
+[中文理论](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md) · [English theory](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md) · [Glossary / 术语](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/README.md) · [Theory map / 理论地图](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/THEORY_MAP.md) · [Registry / 推论登记表](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/COROLLARY_REGISTRY.md)
 
-- `COROLLARY_REGISTRY.md`
-- `THEORY_MAP.md`
+For new records, copy the [blank template](#blank-template), replace `PA-XX` with the next available number and use the same ID in both languages. Leave unknown values null. No retrospective completion is required.
 
----
-
-# 预测文档模板
-
-本模板用于 IEH 预测仓中的新预测文档。
-
-每一篇预测文档都应通过稳定推论 ID 与主仓理论体系建立映射。稳定 ID 请参见主仓：
-
-- `COROLLARY_REGISTRY.md`
-- `THEORY_MAP.md`
-
----
+新建档案请复制[空白模板](#blank-template)，将 `PA-XX` 替换为下一可用编号，双语沿用同一 ID。未知值留空，不给旧档案强制补填。
 
 ## Metadata / 元信息
 
-```yaml
----
-prediction_id: PRED-YYYY-XXX
-title: ""
-status: "Active"
-phase: ""
-primary_corollaries:
-  - 
-supporting_corollaries:
-  - 
-related_corollaries:
-  - 
-legacy_corollary_refs:
-  - 
-created: YYYY-MM-DD
-last_updated: YYYY-MM-DD
----
-```
+Use the [mapping rules](./PREDICTION_MAPPING_POLICY.md) for stable IDs, time frames and independent status fields. Preserve subwindows separately from review dates. Identify which version each piece of evidence tests.
 
----
+稳定编号、时段及独立状态字段见[映射规则](./PREDICTION_MAPPING_POLICY.md)。子观察窗口与审查日期分别记录。注明每条证据检验的版本。
 
 ## 1. Prediction / 预测
 
@@ -49,53 +20,17 @@ State the prediction clearly and compactly.
 
 用清晰、紧凑的方式陈述预测。
 
-Example:
-
-> Before ASI, AI will restructure warfare not only by improving weapons, but by changing how war capability and war will are generated, targeted, and degraded.
-
-中文示例：
-
-> 在 ASI 到来之前，AI 不只是改进武器，而是会改变战争能力和战争意愿的生成、打击和衰减方式。
-
----
+Specify the population, conditions, expected change and time frame. / 明确观察对象、前提、预期变化及时段。
 
 ## 2. Theoretical Basis / 理论依据
 
-Explain which IEH corollaries support this prediction.
-
-说明该预测由哪些 IEH 推论支撑。
-
-Recommended format:
-
-```yaml
-primary_corollaries:
-  - C13-WAR
-supporting_corollaries:
-  - C06-SPP
-  - C12-GOV
-related_corollaries:
-  - C07-ASI
-```
-
-Then explain briefly:
-
-- why the primary corollary is central;
-- how supporting corollaries contribute;
-- whether this prediction refines or extends an older mapping.
-
-中文说明：
-
-- 为什么 primary corollary 是核心；
-- supporting corollaries 如何提供机制支撑；
-- 该预测是否细化或扩展了旧映射。
-
----
+See the [PA-01 example](./PREDICTION_MAPPING_POLICY.md) for a real mapping. Explain the function of each link. / 参照[PA-01 实例](./PREDICTION_MAPPING_POLICY.md)，说明各推论的作用。
 
 ## 3. Mechanism / 机制
 
 Describe the causal mechanism.
 
-Keep this section structured and archival.  
+Keep this section structured and archival.
 Do not write it as a polished essay.
 
 描述预测背后的因果机制。
@@ -194,161 +129,55 @@ List conditions that would weaken or falsify the prediction.
 
 列出可能削弱或证伪该预测的条件。
 
-Examples:
-
-1. If the relevant AI capability does not improve beyond current levels by a specified timeframe.
-2. If institutions do not respond in the predicted direction.
-3. If alternative explanations better account for the observed evidence.
-4. If the predicted trend reverses over a sustained period.
-
-中文示例：
-
-1. 如果相关 AI 能力在特定时间前没有继续提升；
-2. 如果制度没有朝预测方向反应；
-3. 如果其他解释更能说明现实证据；
-4. 如果预测趋势在较长时期内发生反转。
-
----
+State what would weaken or refute the claim once prerequisites hold. Record alternative explanations and exclusion rules in advance. / 事先列明适用前提满足后哪些结果会削弱或否定预测，以及备择解释和排除条件。
 
 ## 7. Current Status / 当前状态
 
-Use one of the following:
-
-| Status | Meaning |
-|---|---|
-| Active | The prediction is currently being observed. |
-| Supported | Evidence has meaningfully supported the prediction. |
-| Partially Supported | Some evidence supports the prediction, but the result remains incomplete or mixed. |
-| Weakened | Evidence has weakened the prediction. |
-| Falsified | Evidence has strongly contradicted the prediction. |
-| Archived | The prediction is retained for historical reference, but is no longer actively updated. |
-
-中文对应：
-
-| 状态 | 含义 |
-|---|---|
-| Active | 正在观察中。 |
-| Supported | 已有证据明显支持。 |
-| Partially Supported | 部分证据支持，但结果仍不完整或混合。 |
-| Weakened | 已有证据削弱该预测。 |
-| Falsified | 已有证据强烈反驳该预测。 |
-| Archived | 保留为历史记录，不再主动更新。 |
-
----
+Record tracking, evidence and version separately under the [status policy](./PREDICTION_MAPPING_POLICY.md#status). / 按[状态规则](./PREDICTION_MAPPING_POLICY.md#status)区分档案管理、证据评价与版本状态。
 
 ## 8. Relation to Existing Prediction Records / 与既有预测文档的关系
 
-If this prediction refines an older record, note it here.
-
-如果本预测细化了旧预测文档，在此说明。
-
-Example:
-
-```yaml
-refines:
-  - PA-02
-refined_by:
-  - C13-WAR
-legacy_corollary_refs:
-  - Corollary VI
-```
-
-Possible relation types:
-
-| Field | Meaning |
-|---|---|
-| `refines` | This prediction refines an older prediction record. |
-| `refined_by` | This prediction is further refined by a newer corollary or prediction. |
-| `overlaps_with` | This prediction overlaps with another prediction. |
-| `supersedes` | This prediction replaces an older prediction. Use sparingly. |
-
-中文对应：
-
-| 字段 | 含义 |
-|---|---|
-| `refines` | 本预测细化旧预测。 |
-| `refined_by` | 本预测被新推论或新预测进一步细化。 |
-| `overlaps_with` | 本预测与其他预测存在重叠。 |
-| `supersedes` | 本预测替代旧预测，应谨慎使用。 |
-
----
+Use only documented relationships. Explain what the new prediction adds and which observations it shares with earlier records. / 依据[档案关系](./PREDICTION_MAPPING_POLICY.md)说明独立增量及与原档案共享的观察材料。
 
 ## 9. Publication Boundary / 投稿边界
 
-This prediction record is not a publication-ready essay.
-
-It is intended to preserve theoretical priority, mechanism clarity, observability, and evidence tracking.
-
-本文档不是投稿成稿。
-
-它用于保留理论优先权、机制清晰度、可观测性和证据追踪。
-
-This document may include:
-
-- prediction statement;
-- mechanism;
-- observable indicators;
-- evidence log;
-- status;
-- related corollaries.
-
-This document should avoid:
-
-- polished magazine-style openings;
-- full op-ed structure;
-- full pitch letters;
-- publication-ready titles intended for external magazines;
-- long narrative passages that can be directly translated into a submitted essay;
-- complete case-study development.
-
-中文说明：
-
-本文档可以包含：
-
-- 预测陈述；
-- 机制；
-- 可观测指标；
-- 证据日志；
-- 状态；
-- 相关推论。
-
-本文档应避免包含：
-
-- 高度打磨的媒体化开头；
-- 完整评论文章结构；
-- 完整投稿 pitch；
-- 面向外部刊物的最终标题；
-- 可直接翻译成投稿稿的大段叙事；
-- 完整案例展开。
-
----
+Follow the [publication guidance](./PREDICTION_MAPPING_POLICY.md#publication). / 参见[投稿边界](./PREDICTION_MAPPING_POLICY.md#publication)。
 
 ## 10. Update History / 更新记录
 
-| Date | Update | Notes |
-|---|---|---|
-| YYYY-MM-DD | Created | Initial prediction record. |
+Distinguish editorial maintenance from revisions of the prediction. / 区分档案维护与预测修订。
 
----
+<a id="blank-template"></a>
 
-# Blank Template / 空白模板
+## Blank Template / 空白模板
 
 ```markdown
 ---
-prediction_id: PRED-YYYY-XXX
+prediction_id: PA-XX
 title: ""
+language: null
+author: null
+record_version: null
+theory_version_at_creation: null
+created: null
+first_public_date: null
+git_commit: null
+preregistration_date: null
+last_updated: null
+revision_effective_date: null
 status: "Active"
-phase: ""
-primary_corollaries:
-  - 
-supporting_corollaries:
-  - 
-related_corollaries:
-  - 
-legacy_corollary_refs:
-  - 
-created: YYYY-MM-DD
-last_updated: YYYY-MM-DD
+evidence_status: null
+version_status: null
+phase: null
+prerequisites: []
+observation_window: null
+subwindows: []
+review_schedule: []
+evidence_baseline: []
+primary_corollaries: []
+supporting_corollaries: []
+related_corollaries: []
+legacy_corollary_refs: []
 ---
 
 # [Prediction Title]
@@ -380,11 +209,3 @@ last_updated: YYYY-MM-DD
 |---|---|---|
 | YYYY-MM-DD | Created | Initial prediction record. |
 ```
-
----
-
-## Core Rule / 核心规则
-
-> **Prediction records should preserve mechanism and observability, not consume publication expression.**
-
-> **预测文档应保留机制和可观测性，而不是消耗投稿表达。**

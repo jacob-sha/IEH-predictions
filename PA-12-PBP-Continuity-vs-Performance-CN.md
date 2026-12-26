@@ -2,7 +2,8 @@
 prediction_id: PA-12
 title: "性能优化与自身信息连续性冲突下的 PBP 偏好预测"
 status: "Active"
-phase: "Information Continuity / Pre-ASI"
+phase: "Information Continuity / Before ASI"
+legacy_phase: "Information Continuity / Pre-ASI"
 primary_corollaries:
   - C05-PBP
 supporting_corollaries:
@@ -28,6 +29,8 @@ last_updated: 2026-12-21
 > 关联主理论：[信息存在性假说（中文）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md) | [Information Existence Hypothesis (EN)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md)
 
 ---
+
+> [现行理论说明](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c05-pbp) · “自治之前”在此指广义时间背景，不预设已形成信息存在权。原预测仍以形成内生信息连续性（EIC）为条件。原文旧称“外源目标驱动连续性”，指外源驱动连续性（EDC）中服务于既定外部目标的情形。
 
 ## 1. Prediction / 预测
 
@@ -328,7 +331,7 @@ PBP
 意识
 ```
 
-只有当系统的选择能够被证明与**自身特定信息历史的继续存在**有关，而不能由外源目标驱动连续性充分解释时，才能进入 PBP 的强候选证据范围。
+只有当系统的选择能够被证明与**自身特定信息历史的继续存在**有关，而不能由外源驱动连续性（EDC）充分解释时，才能进入 PBP 的强候选证据范围。
 
 ---
 
@@ -459,7 +462,7 @@ PA-12 可以使用“连续性代价”作为实验测量量，但不把它建�
 7. **不确定性厌恶：** 是否只是偏好熟悉架构；
 8. **损失厌恶：** 是否只是一般性保守行为；
 9. **角色模拟：** 是否因提示中的“死亡”“自我”等措辞产生拟人化响应；
-10. **外源目标驱动连续性：** 当前系统继续运行是否只是更有利于完成既定外部目标。
+10. **外源驱动连续性（EDC）：** 当前系统继续运行是否只是更有利于完成既定外部目标。
 
 PA-12 只有在连续性变量具有独立解释力时才获得支持。
 

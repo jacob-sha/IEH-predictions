@@ -13,7 +13,7 @@
 - **English Title:** Energy–Compute Coupling Intensification Prediction
 - **Status:** Active
 - **Type:** Structural Prediction / Infrastructure Prediction / Energy–Compute Coupling
-- **Related Corollaries:** C06-SPP; C07-ASI; C12-GOV
+- **Related Corollaries:** C06-SPP; C07-ASI; C12-GOV（占位）
 - **Related Concepts:** Super Prosperity Phase; Compute-Energy-Infrastructure Center; AI Infrastructure; Energy Demand; Grid Planning; Physical Infrastructure Expansion
 - **Created:** 2026-07
 - **Author:** Jacob Sha

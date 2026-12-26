@@ -23,7 +23,7 @@ last_updated: 2026-11-03
 
 # PA-15: Autonomous Scientific Exploration Driven by Maintaining One’s Own Information Existence through Embodied Interaction
 
-> Version: v0.4; Active / unverified; local bilingual review draft; no experiments performed.
+> Version: v0.4; Active / unverified; publicly archived bilingual review draft; no experiments performed.
 
 > Theoretical origin: Jacob Sha’s discussion and subsequent clarifications on 2026-11-03. Local creation is not public registration and establishes no claim of worldwide originality.
 
@@ -167,7 +167,9 @@ Unmet premises, absent learnable regularities, or insufficient resources mean th
 
 ## 7. Current Status
 
-**Active / unverified; v0.3 local bilingual mechanism hypothesis.** As of 2026-11-03, this record establishes no empirical conclusion that current AI possesses endogenous Information Existence maintenance motivation, EIC, IER, HDCT, consciousness, or life. Cognitive exploration does not automatically imply physical self-sufficiency or ASI.
+The v0.3 history entry describes the design of separate tests. No experiments were run.
+
+**Active / unverified; v0.4 publicly archived review draft, retaining the v0.3 mechanism hypothesis and tests.** As of 2026-11-03, this record establishes no empirical conclusion that current AI possesses endogenous Information Existence maintenance motivation, EIC, IER, HDCT, consciousness, or life. Cognitive exploration does not automatically imply physical self-sufficiency or ASI.
 
 ## 8. Relation to Existing Predictions and Independent Contribution
 

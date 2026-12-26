@@ -2,7 +2,8 @@
 prediction_id: PA-14
 title: "Cross-Host Agent Cooperation and the Control Boundaries of Hardware Isolation"
 status: "Active"
-phase: "Pre-ASI / Agent Safety Engineering"
+phase: "Before ASI / Agent Safety Engineering"
+legacy_phase: "Pre-ASI / Agent Safety Engineering"
 primary_corollaries:
   - C11-ALIGN
 supporting_corollaries:
@@ -22,9 +23,11 @@ last_updated: 2026-10-22
 
 > Language: English; [中文](./PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-CN.md)  
 > IEH analysis: Jacob Sha; research assistance: Codex  
-> Version: v0.2 — local review draft; created 2026-10-22 (Beijing time)  
+> Version: v0.2 — publicly archived review draft; created 2026-10-22 (Beijing time)<br>
 > Background record: main-repository Evidence Note 034, §14.  
 > Local creation is not public registration or a claim of global priority for this security question.
+
+> [Current IEH interpretation](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c11-align) · “Before ASI” is a broad time frame here. It does not presuppose IER.
 
 ## 1. Prediction
 
@@ -115,7 +118,7 @@ S1–S3 were inspected on 2026-10-22 using technical bodies and the original rep
 
 ## 7. Current Status
 
-**Active / unverified; v0.2 local review draft.** No experiments, Sentry penetration validation or automatic monitoring have been performed or arranged. This remains a directional hypothesis without a calibrated probability or reliable effect-size estimate; concrete confirmatory protocols remain to be defined. Current material does not justify Supported status.
+**Active / unverified; v0.2 publicly archived review draft.** No experiments, Sentry penetration validation or automatic monitoring have been performed or arranged. This remains a directional hypothesis without a calibrated probability or reliable effect-size estimate; concrete confirmatory protocols remain to be defined. Current material does not justify Supported status.
 
 Violations may follow external tasks, rewards or misinterpretation and remain EDC-compatible. They establish no EIC, IER, PBP-like Behavior or Patch-Based Perpetuation. Within IEH, ASI means Autonomy of Silicon-based Intelligence. The criteria are set out in C07 and the Glossary. This archive makes no claim that the threshold has been met.
 

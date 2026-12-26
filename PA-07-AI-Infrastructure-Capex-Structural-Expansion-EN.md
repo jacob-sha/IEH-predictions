@@ -20,8 +20,8 @@
   - C06-SPP — Corollary VI: The Evolution of Silicon-based Intelligence Will Propel Human Society into a Super Prosperity Phase (SPP)
 - **Supporting IEH Corollaries:**
   - C07-ASI — Autonomy of Silicon-based Intelligence (ASI)
-  - C12-GOV — Pre-ASI Social Governance Reconstruction
-  - C13-WAR — Pre-ASI Warfare Transformation
+  - C12-GOV — Social Governance Reconstruction Before ASI (Placeholder)
+  - C13-WAR — Warfare Transformation Before ASI (Placeholder)
 - **Related IEH Concepts:**
   - Super Prosperity Phase (SPP)
   - Material Basis

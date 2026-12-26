@@ -2,7 +2,8 @@
 prediction_id: PA-11
 title: "AI 自身信息连续性边界的关系性扩展预测"
 status: "Active"
-phase: "Multi-Agent Systems / Pre-ASI"
+phase: "Multi-Agent Systems / Before ASI"
+legacy_phase: "Multi-Agent Systems / Pre-ASI"
 primary_corollaries:
   - C01-IER
 supporting_corollaries:
@@ -26,6 +27,8 @@ last_updated: 2026-12-21
 > 关联主理论：[信息存在性假说（中文）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md) | [Information Existence Hypothesis (EN)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md)
 
 ---
+
+> [现行理论说明](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c08-ir) · “自治之前”在此指广义时间背景，不预设已形成信息存在权。保存关系节点也可能源于协作价值，不能据此认定个体生命边界已经改变或多个生命个体已经聚合。
 
 ## 1. Prediction / 预测
 

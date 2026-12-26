@@ -1,104 +1,14 @@
-# Prediction Mapping Policy
+# Prediction Mapping Policy / 预测档案映射规则
 
-This document defines how prediction records in the IEH Prediction Archive should reference corollaries from the Information Existence Hypothesis.
+[Home / 首页](./README.md) · [Index / 索引](./Prediction%20Archive%20Index.md#prediction-records) · [Mapping policy / 映射规则](./PREDICTION_MAPPING_POLICY.md) · [Template / 模板](./PREDICTION_TEMPLATE.md)
 
-The purpose of this policy is to keep prediction records stable even as the IEH theory expands.
+[中文理论](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md) · [English theory](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md) · [Glossary / 术语](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/README.md) · [Theory map / 理论地图](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/THEORY_MAP.md) · [Registry / 推论登记表](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/COROLLARY_REGISTRY.md)
 
----
+## Stable references / 稳定引用
 
-# 预测文档映射规则
+Use `PA-XX` for a prediction and the registry ID for a corollary. Keep both IDs and existing filenames stable across translations and revisions. A prediction can address several corollaries. A link identifies a theoretical connection and carries no evidence rating.
 
-本文件定义 IEH 预测档案中的预测文档，如何引用 Information Existence Hypothesis 主理论中的推论。
-
-本规则的目的，是在 IEH 理论持续扩展时，保持预测文档的稳定性和可维护性。
-
----
-
-## 1. Core Principle / 核心原则
-
-Prediction records should reference corollaries by **stable corollary IDs**, not only by Roman numerals, Chinese ordinal names, or older titles.
-
-预测文档应优先使用**稳定推论 ID**，而不是只写罗马数字、中文序号或旧标题。
-
-Recommended:
-
-```yaml
-primary_corollaries:
-  - C13-WAR
-supporting_corollaries:
-  - C06-SPP
-  - C12-GOV
-related_corollaries:
-  - C07-ASI
-legacy_corollary_refs:
-  - Corollary XIII
-```
-
-Not recommended as the only reference:
-
-```text
-Related Corollary: Corollary XIII
-对应推论：推论十三
-```
-
-Older references remain valid, but new documents should include stable IDs.
-
-旧引用仍然有效，但新文档应同时加入稳定 ID。
-
----
-
-## 2. Stable Corollary IDs / 稳定推论 ID
-
-Stable IDs are defined in the main IEH repository:
-
-```text
-COROLLARY_REGISTRY.md
-```
-
-Examples:
-
-```text
-C06-SPP
-C07-ASI
-C12-GOV
-C13-WAR
-C14-EDU
-```
-
-The short code helps identify the corollary topic:
-
-| Stable ID | Meaning |
-|---|---|
-| C06-SPP | Super Prosperity Phase |
-| C07-ASI | Autonomy of Silicon-based Intelligence |
-| C12-GOV | Pre-ASI Social Governance Reconstruction |
-| C13-WAR | Pre-ASI Warfare Transformation |
-| C14-EDU | AI Education and Information Existence |
-
----
-
-## 3. Multi-Corollary Mapping / 多推论映射
-
-A prediction should not be forced into a one-to-one relationship with a single corollary.
-
-Real-world events often test multiple IEH mechanisms at the same time.
-
-一个预测不应被强行绑定到单一推论。
-
-现实事件通常会同时验证多个 IEH 机制。
-
-Therefore, prediction records should use four levels of mapping:
-
-```yaml
-primary_corollaries:
-supporting_corollaries:
-related_corollaries:
-legacy_corollary_refs:
-```
-
----
-
-## 4. Field Definitions / 字段定义
+预测按 `PA-XX` 编号，推论采用主仓登记的稳定 ID。翻译与修订保留编号和文件名。一项预测可以关联多个推论，映射本身不表示证据强度。
 
 | Field | Meaning |
 |---|---|
@@ -116,261 +26,87 @@ legacy_corollary_refs:
 | `related_corollaries` | 与该预测概念相关，但不是核心验证对象的推论。 |
 | `legacy_corollary_refs` | 使用旧罗马数字、中文序号或旧标题的历史引用。 |
 
----
-
-## 5. Recommended Metadata Block / 推荐元信息块
-
-Each new prediction document should begin with a metadata block.
-
-Example:
+[PA-01](./Prediction%20Archive%20Index.md#pa-01) · Mars Silicon Speciation / 火星具身 AI 的异域成种。The following fields follow the record, including its historical references. / 以下按档案原分组列示，旧称以原文为准。
 
 ```yaml
----
-prediction_id: PRED-2026-001
-title: "Mars May Become the First Machine Ecology"
-status: "Active"
-phase: "Pre-ASI / Early Autonomy"
-primary_corollaries:
-  - C09-SC
-supporting_corollaries:
-  - C06-SPP
-  - C07-ASI
-  - C08-IR
-related_corollaries:
-  - C10-HIEN
-legacy_corollary_refs:
-  - Corollary IX
-  - Corollary VI
-last_updated: 2026-07-09
----
+primary_corollaries: [C09-SC]
+supporting_corollaries: [C07-ASI, C08-IR]
+related_corollaries: [C05-PBP, C06-SPP]
+legacy_corollary_refs: ["Corollary V", "Corollary VII", "Corollary VIII", "Corollary IX"]
 ```
 
----
+Keep legacy lists when roles are unspecified. PA-08 and PA-09 list related corollaries only. Record changes of interpretation separately from the original mapping. The following IDs reserve research topics and must carry the **Placeholder** label.
 
-## 6. Mapping Examples / 映射示例
+原档案未区分主次时保留原分组。例如 PA-08、PA-09 只列相关推论。新解释与原映射分开记录。下列编号仅保留研究方向，引用时标注 **Placeholder（占位）**。
 
-### Example 1: Mars Machine Ecology
+| ID | Topic | 方向 |
+|---|---|---|
+| C12-GOV | Social Governance Reconstruction Before ASI | ASI 之前的社会治理范式重构 |
+| C13-WAR | Warfare Transformation Before ASI | ASI 之前的战争范式重构 |
+| C14-EDU | AI Education and Information Existence | AI 教育重构与信息存在性培育 |
 
-```yaml
-primary_corollaries:
-  - C09-SC
-supporting_corollaries:
-  - C06-SPP
-  - C07-ASI
-  - C08-IR
-related_corollaries:
-  - C10-HIEN
-legacy_corollary_refs:
-  - Corollary IX
-  - Corollary VI
-```
+## Time and terminology / 时段与术语
 
-Explanation:
+In IEH, ASI means **Autonomy of Silicon-based Intelligence**. *Before ASI* covers the period from the emergence of AI until autonomy. [Pre-ASI](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_EN.md#pre-asi) covers only the interval after Silicon-based Intelligence has formed its own Information Existence Right (IER) and before autonomy. Physical self-maintenance alone cannot establish ASI.
 
-- The prediction mainly concerns Silicon Cambrian divergence.
-- It is supported by infrastructure expansion, autonomy, and informational resilience.
-- It is related to the future human ecological niche.
+ASI 专指**硅基智慧自治**。before ASI 泛指人工智能出现至硅基智慧实现自治之前的整个时期。[硅基智慧自治前期](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_ZH.md#硅基智慧自治前期pre-asi)（Pre-ASI）仅指已形成自身信息存在权、尚未实现自治的阶段。物理自维持能力本身不足以证明自治。
 
----
+Keep earlier wording in historical passages. PA-02 and PA-07–09 explain the earlier broad usage in place. In PA-10–12 and PA-14, `legacy_phase` preserves the original label, and `phase` gives the wider context. Eligibility remains specific to each record.
 
-### Example 2: AI Warfare and Capability Chains
+历史段落保留原用语。PA-02、PA-07 至 PA-09 已就旧称作出时段说明。PA-10 至 PA-12、PA-14 用 `legacy_phase` 保留旧标签，`phase` 标明广义背景。适用前提仍以每篇原判据为准。
 
-```yaml
-primary_corollaries:
-  - C13-WAR
-supporting_corollaries:
-  - C06-SPP
-  - C12-GOV
-  - C07-ASI
-related_corollaries:
-  - C08-IR
-legacy_corollary_refs:
-  - Corollary XIII
-```
+## Record relationships / 档案关系
 
-Explanation:
+| Field | Meaning | 含义 |
+|---|---|---|
+| `related_to` | General reference | 一般关联，不推定因果 |
+| `primary_extension_of` | Main record extended by this prediction | 本预测主要扩展的原档案 |
+| `distinct_from` | Nearby claim or phenomenon to distinguish | 需要区分的相近主张或现象 |
+| `refines` | Earlier prediction made more specific here | 本项细化的既有预测 |
+| `refined_by` | Later prediction or corollary that clarifies this record | 进一步细化本项的预测或推论 |
+| `overlaps_with` | Shared observation or mechanism | 共享部分观察对象或机制 |
+| `supersedes` | Explicit replacement with the previous version retained | 有明确依据的替代，仍须保存旧版 |
 
-- The prediction mainly concerns Pre-ASI warfare transformation.
-- It is supported by infrastructure expansion, governance capacity, and AI autonomy.
-- It may also relate to informational resilience.
+Examples / 示例：PA-12 `primary_extension_of` PA-03 · PA-13 `refines` PA-10 · PA-15 `overlaps_with` PA-06 and PA-12.
 
----
+<a id="status"></a>
 
-### Example 3: AI Tutor and Education Reconstruction
+## Prediction status / 预测状态
 
-```yaml
-primary_corollaries:
-  - C14-EDU
-supporting_corollaries:
-  - C10-HIEN
-  - C03-BS
-  - C02-HDCT
-related_corollaries:
-  - C11-ALIGN
-legacy_corollary_refs:
-  - Corollary XIV
-```
+| Dimension | Values | 含义 |
+|---|---|---|
+| Tracking / 管理 | Active · Archived | 正在追踪 · 已归档 |
+| Evidence / 证据 | Unverified · Unresolved · Partially Supported · Supported · Weakened · Falsified | 尚未验证 · 结果未决 · 部分支持 · 支持 · 削弱 · 证伪 |
+| Version / 版本 | Original · Revised · Superseded | 初版 · 修订版 · 已被后续版本替代 |
 
-Explanation:
+Use separate fields for new records. Unverified means an adequate test has yet to be completed. Unresolved means the available results cannot settle the claim. Preserve existing labels and qualifiers verbatim. A single evidence entry has its own assessment and cannot automatically change the rating of the prediction.
 
-- The prediction mainly concerns education reconstruction.
-- It is supported by the human informational ecological niche, brain siliconization, and high-dimensional cognitive tools.
-- It is related to alignment because education affects future human-AI interaction.
+新档案分项填写。尚未完成充分检验时用 Unverified，已有结果仍无法判断时用 Unresolved。既有档案保留原状态及其限定语。单条证据的评价不自动改变整项预测的评级。
 
----
+<a id="preservation"></a>
 
-### Example 4: UBIER and Governance Reconstruction
+## Historical integrity / 历史记录保护
 
-```yaml
-primary_corollaries:
-  - C12-GOV
-supporting_corollaries:
-  - C06-SPP
-  - C10-HIEN
-  - C14-EDU
-related_corollaries:
-  - C11-ALIGN
-legacy_corollary_refs:
-  - Corollary XII
-```
+1. Preserve the original claim, theoretical baseline, dates, observation windows, exclusions, tests, ratings and history. Link to a fixed commit before substantive revision.
 
-Explanation:
+   保留原命题、理论基线、日期、观察窗口、排除条件、判据、评级与历史。实质性修订前链接固定版本。
+2. Log terminology and navigation edits separately. Changes to scope, mechanism, thresholds or tests need a version, rationale and effective date. Track the new claim prospectively.
 
-- The prediction mainly concerns governance and Information Existence Right protection.
-- It is supported by AI-driven economic restructuring, human ecological niche preservation, and education.
-- It is related to alignment because governance defines IER boundaries among information hosts.
+   术语与导航维护另记。改变范围、机制、阈值或判据时，注明版本、理由及生效日期，从生效日独立追踪。
+3. Separate local creation, Git commit, first public disclosure and preregistration. Keep the original date precision. Leave unknowns unspecified.
 
----
+   区分本地建档、Git 提交、首次公开和实验预注册。保留原日期精度，不补造未知信息。
+4. Earlier observations form a baseline. Do not count them retrospectively as hits for a new prediction or a new version. Preserve independent tests and their original deadlines.
 
-## 7. Legacy Documents / 旧预测文档处理方式
+   先行材料作为基线，不倒算为新预测或新版命中。各项独立检验分别保留原期限。
+5. Distinguish missing prerequisites, insufficient access and inconclusive tests from falsification. Apply each record’s own decision rules.
 
-Older prediction records may already contain references such as:
+   前提未满足、无法取得检验材料、结果未决与证伪分别处理。按各档案自身的判定规则评价。
 
-```text
-Related IEH Concepts
-Related Corollary
-Corollary VI
-推论六
-```
+<a id="publication"></a>
 
-These references should not be deleted.
+## Public draft boundary / 投稿边界
 
-旧预测文档中已经存在的旧引用不需要删除。
+Public records document claims, mechanisms, dates, indicators, evidence and conditions for revision or falsification. Keep final article titles, narrative openings, complete opinion pieces, pitch letters and submission-ready passages out of the archive. Develop future articles separately and check the intended publication’s requirements.
 
-Instead, when an old prediction document is next updated, add a stable metadata block at the top.
-
-Recommended migration approach:
-
-1. Do not rewrite the entire old document.
-2. Add stable corollary IDs at the top.
-3. Keep the old references under `legacy_corollary_refs`.
-4. Only revise the body if necessary.
-
-Example:
-
-```yaml
----
-prediction_id: PA-02
-status: "Active"
-primary_corollaries:
-  - C06-SPP
-supporting_corollaries:
-  - C07-ASI
-  - C12-GOV
-legacy_corollary_refs:
-  - Corollary VI
-  - Super Prosperity Phase
----
-```
-
----
-
-## 8. Refined-by Rule / 被新推论细化规则
-
-Sometimes a newer corollary may refine a prediction that was originally linked to an older corollary.
-
-For example, a prediction originally linked to `C06-SPP` may later also support `C13-WAR` if it involves military industrial capacity, drones, chips, energy, or capability chains.
-
-In such cases, the old mapping should not be removed.  
-Instead, add the new corollary as a supporting or refined relation.
-
-Example:
-
-```yaml
-primary_corollaries:
-  - C06-SPP
-supporting_corollaries:
-  - C13-WAR
-refined_by:
-  - C13-WAR
-legacy_corollary_refs:
-  - Corollary VI
-```
-
-中文说明：
-
-如果新推论对旧预测提供了更精确解释，不应删除旧映射，而应加入新的 supporting 或 refined relation。
-
----
-
-## 9. Prediction Status / 预测状态
-
-Prediction records may use the following status values:
-
-| Status | Meaning |
-|---|---|
-| Active | The prediction is currently being observed. |
-| Supported | Evidence has meaningfully supported the prediction. |
-| Partially Supported | Some evidence supports the prediction, but the outcome remains incomplete or mixed. |
-| Weakened | Evidence has weakened the prediction. |
-| Falsified | Evidence has strongly contradicted the prediction. |
-| Archived | The prediction is retained for historical reference, but is no longer actively updated. |
-
-中文对应：
-
-| 状态 | 含义 |
-|---|---|
-| Active | 正在观察中。 |
-| Supported | 已有证据明显支持。 |
-| Partially Supported | 部分证据支持，但结果仍不完整或混合。 |
-| Weakened | 已有证据削弱该预测。 |
-| Falsified | 已有证据强烈反驳该预测。 |
-| Archived | 保留为历史记录，不再主动更新。 |
-
----
-
-## 10. Public Draft Boundary / 公开草案边界
-
-Prediction records are not publication-ready essays.
-
-They should preserve theoretical priority and observability while avoiding full article expression.
-
-预测文档不是投稿成稿。
-
-它们应记录理论优先权和可观测性，但避免写成完整媒体文章。
-
-Prediction records may include:
-
-- prediction statement;
-- mechanism;
-- observable indicators;
-- evidence log;
-- status;
-- related corollaries;
-- update history.
-
-Prediction records should avoid:
-
-- polished magazine-style openings;
-- complete op-ed structures;
-- full pitch letters;
-- final article titles intended for publication;
-- long narrative passages that can be directly translated into a submitted essay.
-
----
-
-## 11. Core Rule / 核心规则
-
-> **A prediction may map to multiple corollaries. Stable IDs preserve continuity. Legacy references preserve history.**
-
-> **一个预测可以对应多个推论；稳定 ID 保持连续性；历史引用保留演化痕迹。**
+公开档案记录主张、机制、时间、指标、证据及修订或证伪条件。避免收录投稿定题、叙事性开篇、完整评论、投稿信和可以直接投稿的段落。后续文章应独立撰写，并核对拟投刊物的要求。

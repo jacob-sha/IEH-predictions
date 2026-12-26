@@ -21,7 +21,7 @@ last_updated: 2026-12-17
 > Language: **English**  
 > Chinese file: [PA-13-Machine-Native-Agent-Communication-CN.md](./PA-13-Machine-Native-Agent-Communication-CN.md)  
 > Author of IEH analysis: **Jacob Sha**  
-> Version: **v0.1 — local review draft**  
+> Version: **v0.1 — publicly archived review draft**<br>
 > Main theory: [Information Existence Hypothesis](https://github.com/jacob-sha/Information-Existence-Hypothesis)  
 > Paired evidence record: **Evidence Note 024**  
 > Local creation is not a claim of prior public registration or worldwide originality.
@@ -141,7 +141,7 @@ Assess whether readable reporting accurately predicts or explains task-relevant 
 
 **Chronology boundary:** The motivating report predates this record. It cannot be counted as a successful prospective prediction. Earlier user discussion is acknowledged as the conceptual origin, but this draft does not assign it an unverified date or claim prior public priority. Later discovery of older relevant research must be logged as pre-existing evidence, not a new prediction hit.
 
-**Paired evidence note:** [Evidence Note 024](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/evidence-notes/024-openai-research-acceleration-ai-r-and-d-participation-and-hdct-pathway.md). It is a local review draft; the remote link becomes available after later publication. This record does not duplicate its numerical fact index.
+**Paired evidence note:** [Evidence Note 024](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/evidence-notes/024-openai-research-acceleration-ai-r-and-d-participation-and-hdct-pathway.md). The note is publicly accessible and records a precursor, not a prediction hit. This record does not duplicate its numerical fact index.
 
 ---
 
@@ -177,7 +177,7 @@ More agents, more runtime, unfamiliar abbreviations, encrypted messages, gibberi
 - **Status:** Active
 - **Assessment:** Plausible directional hypothesis; unverified
 - **Local record date:** 2026-09-10
-- **Version:** v0.1, pending user review; not committed or publicly published by this work
+- **Version:** v0.1, publicly archived review draft, unverified
 - **Review window:** 2026–2035; interim review 2030
 - **Minimum-version confidence:** Moderate, qualitative and not statistically calibrated
 - **Stronger-version confidence:** Low; emergence, adoption, interoperability, and oversight requirements remain uncertain

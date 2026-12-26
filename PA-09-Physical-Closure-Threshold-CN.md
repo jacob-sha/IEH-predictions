@@ -1,5 +1,5 @@
 # PA-09：物理闭环临界点预测  
-# Physical Closure Threshold Prediction
+## Physical Closure Threshold Prediction
 
 
 > Language: **中文版** | [English Version](./PA-09-Physical-Closure-Threshold-EN.md)  
@@ -14,7 +14,7 @@
 - **English Title:** Physical Closure Threshold Prediction
 - **Status:** Active
 - **Type:** Structural Prediction / Infrastructure Prediction / Autonomy Threshold Prediction
-- **Related Corollaries:** C06-SPP; C07-ASI; C08-IR; C09-SC; C12-GOV
+- **Related Corollaries:** C06-SPP; C07-ASI; C08-IR; C09-SC; C12-GOV（占位）
 - **Related Concepts:** Super Prosperity Phase; Physical Closure Threshold; Compute-Energy-Infrastructure Center; Silicon Intelligence; Autonomy; Automated Infrastructure; Self-Maintaining Systems
 - **Created:** 2026-07
 - **Date Updated:** 2026-07-21
