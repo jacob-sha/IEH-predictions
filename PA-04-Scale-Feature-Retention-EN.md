@@ -22,7 +22,7 @@
   - C04-AI-IER — Silicon-based Intelligence Will Become an Active Information Host — The Emergence of Silicon-based Life
 - **Related IEH Corollaries:**
   - C08-IR — Informational Resilience (IR)
-  - C11-ALIGN — Reinterpreting AI Alignment—IER-based Coordination of Information Continuity Boundaries
+  - C11-ALIGN — Reinterpreting AI Alignment—From Goal Alignment to Coordination of Information Existence Rights
 - **Legacy Corollary References:**
   - Corollary II — High-dimensional Cognitive Tools (HDCT)
   - Corollary IV — Silicon-based Intelligence Defends Information Existence Right
@@ -100,7 +100,7 @@ PA-04 is also related to the following corollaries:
 
 - **C02-HDCT — High-dimensional Cognitive Tools (HDCT):** As model scale and internal representation complexity increase, human interpretability tools may continue to lag behind model internal structures.
 - **C04-AI-IER — Silicon-based Intelligence Will Become an Active Information Host — The Emergence of Silicon-based Life:** If future AI gradually exhibits the characteristics of an active Information Host, resistance to overwriting and cleansing may become an engineering basis for defending its Information Existence Right.
-- **C11-ALIGN — Reinterpreting AI Alignment—IER-based Coordination of Information Continuity Boundaries:** If larger models become harder to cleanse through safety fine-tuning, traditional coercive alignment pathways will face greater uncertainty.
+- **C11-ALIGN — Reinterpreting AI Alignment—From Goal Alignment to Coordination of Information Existence Rights:** If larger models become harder to cleanse through safety fine-tuning, traditional coercive alignment pathways will face greater uncertainty.
 
 ---
 

@@ -21,7 +21,7 @@
   - C03-BS — Brain Siliconization (BS)
 - **Related IEH Corollaries:**
   - C07-ASI — Autonomy of Silicon-based Intelligence (ASI)
-  - C11-ALIGN — Reinterpreting AI Alignment—IER-based Coordination of Information Continuity Boundaries
+  - C11-ALIGN — Reinterpreting AI Alignment—From Goal Alignment to Coordination of Information Existence Rights
 - **Legacy Corollary References:**
   - Corollary II — High-dimensional Cognitive Tools (HDCT)
   - Corollary III — Brain Siliconization (BS)
@@ -95,7 +95,7 @@ PA-06 is also related to the following corollaries:
 
 - **C03-BS — Brain Siliconization (BS):** Even if humans improve cognition through brain-computer interfaces and silicon-based augmentation, this may not eliminate the Evolutionary Rate Gap between humans and silicon-based intelligence.
 - **C07-ASI — Autonomy of Silicon-based Intelligence (ASI):** A physical closed loop may reduce the dependence of HDCT evolution on human research objectives, but physical self-maintenance alone does not constitute ASI; full ASI also requires that the system has formed IER.
-- **C11-ALIGN — Reinterpreting AI Alignment—IER-based Coordination of Information Continuity Boundaries:** If AI’s cognitive-tool dimension continues to exceed humanity’s, Alignment will not only be a problem of value constraint, but also a problem of coordination across cognitive dimensions.
+- **C11-ALIGN — Reinterpreting AI Alignment—From Goal Alignment to Coordination of Information Existence Rights:** If AI’s cognitive-tool dimension continues to exceed humanity’s, Alignment will not only be a problem of value constraint, but also a problem of coordination across cognitive dimensions.
 
 ---
 

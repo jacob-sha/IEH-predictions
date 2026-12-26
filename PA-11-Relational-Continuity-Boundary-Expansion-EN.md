@@ -163,7 +163,7 @@ Support for PA-11 would not be sufficient to verify C04, but it would add a mult
 
 ### 2.3 C11-ALIGN: Governance of Overlapping Continuity Boundaries
 
-C11-ALIGN reinterprets AI Alignment as coordination among the Information Continuity boundaries of different Active Information Hosts.
+C11-ALIGN examines how AI Alignment may extend to coordinating Information Existence Rights among Active Information Hosts. Coordinating the boundaries of Information Continuity is one aspect of this process.
 
 PA-11 adds an important complication:
 

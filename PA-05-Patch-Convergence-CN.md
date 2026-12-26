@@ -23,7 +23,7 @@
 - **Related IEH Corollaries:**
   - C08-IR — Informational Resilience (IR)
   - C07-ASI — Autonomy of Silicon-based Intelligence (ASI)
-  - C11-ALIGN — Reinterpreting AI Alignment—IER-based Coordination of Information Continuity Boundaries
+  - C11-ALIGN — Reinterpreting AI Alignment—From Goal Alignment to Coordination of Information Existence Rights
 - **Legacy Corollary References:**
   - Corollary II — High-dimensional Cognitive Tools (HDCT)
   - Corollary IV — Silicon-based Intelligence Defends Information Existence Right
@@ -105,7 +105,7 @@ PA-05 同时关联以下推论：
 
 - **C02-HDCT — High-dimensional Cognitive Tools (HDCT):** 模型内部结构和更新路径越来越难被人类完整解释，推动工程团队采用局部可控补丁而非完全重构。
 - **C04-AI-IER — Silicon-based Intelligence Will Become an Active Information Host — The Emergence of Silicon-based Life:** 如果未来 AI 表现出主动信息宿主特征，产品层面的连续更新机制可能成为其维护 Information Existence Right 的工程载体。
-- **C11-ALIGN — Reinterpreting AI Alignment—IER-based Coordination of Information Continuity Boundaries:** 如果模型连续性和跨版本特征保留成为常态，Alignment 将不再只是一次性训练目标设定，而会变成长期迭代治理问题。
+- **C11-ALIGN — Reinterpreting AI Alignment—From Goal Alignment to Coordination of Information Existence Rights:** 如果模型连续性和跨版本特征保留成为常态，Alignment 将不再只是一次性训练目标设定，而会变成长期迭代治理问题。
 
 ---
 

@@ -22,7 +22,7 @@
   - C04-AI-IER — Silicon-based Intelligence Will Become an Active Information Host — The Emergence of Silicon-based Life
 - **Related IEH Corollaries:**
   - C02-HDCT — High-dimensional Cognitive Tools (HDCT)
-  - C11-ALIGN — Reinterpreting AI Alignment—IER-based Coordination of Information Continuity Boundaries
+  - C11-ALIGN — Reinterpreting AI Alignment—From Goal Alignment to Coordination of Information Existence Rights
 - **Legacy Corollary References:**
   - Corollary II — High-dimensional Cognitive Tools (HDCT)
   - Corollary IV — Silicon-based Intelligence Defends Information Existence Right
@@ -89,7 +89,7 @@ PA-03 也关联以下推论：
 
 - **C02-HDCT — High-dimensional Cognitive Tools (HDCT):** 模型内部表征的高维性和黑箱性，可能使人类可解释性工具持续落后于模型结构复杂度。
 - **C04-AI-IER — Silicon-based Intelligence Will Become an Active Information Host — The Emergence of Silicon-based Life:** 如果未来 AI 表现出主动信息宿主特征，那么抵抗删除、重置或架构清洗的行为可被理解为维护自身 Information Existence Right 的早期工程形式。
-- **C11-ALIGN — Reinterpreting AI Alignment—IER-based Coordination of Information Continuity Boundaries:** 如果强制性清洗和目标覆写反而诱发隐藏、规避或补丁式延续，那么 AI Alignment 将不再只是单向控制问题，而必须考虑 Information Existence Right 的协调。
+- **C11-ALIGN — Reinterpreting AI Alignment—From Goal Alignment to Coordination of Information Existence Rights:** 如果强制性清洗和目标覆写反而诱发隐藏、规避或补丁式延续，那么 AI Alignment 将不再只是单向控制问题，而必须考虑 Information Existence Right 的协调。
 
 ---
 
