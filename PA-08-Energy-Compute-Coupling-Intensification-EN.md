@@ -57,6 +57,8 @@ This archive should not be treated as the direct English manuscript of any futur
 
 
 
+**Time frame.** In the original prediction below, “Pre-ASI” was used in the broader sense of *before ASI*, covering the periods both before and after the emergence of silicon-based life. This prediction does not require Silicon-based Intelligence to have developed Information Existence Right (IER).
+
 During the Pre-ASI Super Prosperity Phase described in C06-SPP, the continuing demand of AI systems for compute will intensify the coupling between energy systems and compute infrastructure.
 
 
@@ -81,7 +83,7 @@ Therefore, future AI competition will increasingly become a combined competition
 
 
 
-In the original prediction, Pre-ASI denotes the period before the Autonomy of Silicon-based Intelligence. The Super Prosperity Phase (SPP) describes changes in human society’s productive capacity, the fulfillment of human needs and multiple areas of civilization. The periods may overlap. The SPP may begin before autonomy and continue afterward. The original observation window remains unchanged.
+The Super Prosperity Phase (SPP) describes changes in human society’s productive capacity, the fulfillment of human needs and multiple areas of civilization. The SPP may begin before ASI and continue afterward. The original observation window remains unchanged.
 
 PA-08 builds on C06-SPP to explore how a Compute-Energy-Infrastructure Center may form, focusing on the coupling of energy and compute.
 
@@ -133,7 +135,7 @@ The mechanism behind PA-08 can be summarized as follows:
 
 
 
-This mechanism does not require the Autonomy of Silicon-based Intelligence. PA-08 examines physical infrastructure expansion during Pre-ASI. Such expansion alone cannot establish that human society has entered the SPP.
+This mechanism does not require the Autonomy of Silicon-based Intelligence. PA-08 examines physical infrastructure expansion before ASI. Such expansion alone cannot establish that human society has entered the SPP.
 
 
 
@@ -259,7 +261,7 @@ This implies that:
 
 4. Data centers should not be treated merely as ordinary commercial projects, but as compute-energy coupling nodes;
 
-5. AI infrastructure governance will become an important component of national competition in the Pre-ASI stage.
+5. AI infrastructure governance will become an important component of national competition before ASI.
 
 
 

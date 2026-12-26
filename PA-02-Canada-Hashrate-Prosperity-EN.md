@@ -36,11 +36,10 @@
   - Information Existence
   - Information Existence Right (IER)
   - silicon-based intelligence
-  - Pre-ASI
   - Super Prosperity Phase (SPP)
   - Material Basis
   - Compute-Energy-Infrastructure Center
-  - High-Speed Input-Output Positive Feedback Loop
+  - high-speed positive feedback loop between AI development and economic growth
   - Physical Closure Threshold
   - energy-compute coupling
   - compute-centered infrastructure
@@ -63,6 +62,8 @@ This archive should not be treated as the direct English manuscript of any futur
 ---
 
 ## 1. Prediction Statement
+
+**Time frame.** In the original prediction below, “Pre-ASI” was used in the broader sense of *before ASI*, covering the periods both before and after the emergence of silicon-based life. This prediction does not require Silicon-based Intelligence to have developed Information Existence Right (IER).
 
 This prediction record proposes that as the underlying logic of the global economy gradually expands from a human-demand-centered structure toward a Compute-Energy-Infrastructure Center, Canada’s long-perceived population disadvantage may undergo a structural revaluation during the physical embodiment of silicon-based intelligence.
 
@@ -92,6 +93,8 @@ More precisely, this prediction proposes that Canada may become one of the most 
 PA-02 primarily corresponds to the revised **C06-SPP — Corollary VI: The Evolution of Silicon-based Intelligence Will Propel Human Society into a Super Prosperity Phase (SPP)**.
 
 In the original prediction, it is human society that enters the Super Prosperity Phase (SPP). The Super Prosperity Phase (SPP) is a period in history driven by the continuing evolution of Silicon-based Intelligence, marked by a substantial increase in society’s productive capacity and an unprecedented degree of fulfillment of diverse human needs, and accompanied by profound changes across many areas of human civilization. PA-02 examines compute infrastructure and related investment in Canada as a regional case. Neither regional investment, physical closure nor the Autonomy of Silicon-based Intelligence defines the SPP.
+
+In this prediction, the Compute-Energy-Infrastructure Center refers to the possibility that, as AI develops, demand for computing power and the associated demand for energy, data centers and related infrastructure may increasingly drive investment, industrial location decisions and economic growth.
 
 PA-02 translates this macro-level corollary into a geographic test case:
 

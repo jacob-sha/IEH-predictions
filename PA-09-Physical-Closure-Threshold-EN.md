@@ -59,6 +59,8 @@ This archive should not be treated as the direct English manuscript of any futur
 
 
 
+**Time frame.** In the original prediction below, “Pre-ASI” was used in the broader sense of *before ASI*, covering the periods both before and after the emergence of silicon-based life. This prediction does not require Silicon-based Intelligence to have developed Information Existence Right (IER).
+
 During the Pre-ASI Super Prosperity Phase described in C06-SPP, AI systems’ demand for compute, energy, chips, cooling, minerals, robotics, and automated infrastructure will drive human society to continuously expand the physical substrate of AI.
 
 
@@ -91,7 +93,7 @@ The Physical Closure Threshold constitutes a capability foundation of ASI, but d
 
 
 
-In the original prediction, Pre-ASI denotes the period before the Autonomy of Silicon-based Intelligence. The Super Prosperity Phase (SPP) describes changes in human society’s productive capacity, the fulfillment of human needs and multiple areas of civilization. The periods may overlap. The SPP may begin before autonomy and continue afterward. The original observation window remains unchanged.
+The Super Prosperity Phase (SPP) describes changes in human society’s productive capacity, the fulfillment of human needs and multiple areas of civilization. The SPP may begin before ASI and continue afterward. The original observation window remains unchanged.
 
 PA-09 builds on C06-SPP to examine a possible path from infrastructure expansion to physical closure. It directly tracks the physical self-maintenance capacity required by C07-ASI and is related to C08-IR, C09-SC, and C12-GOV.
 

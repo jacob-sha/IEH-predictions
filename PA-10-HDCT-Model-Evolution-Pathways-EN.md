@@ -78,17 +78,19 @@ Likely early domains include:
 - materials, drug, physics, and engineering simulation;
 - design spaces with explicit objective functions and independently testable outcomes.
 
-### 1.3 Sub-Prediction B: Open-World HDCT Will Depend More Heavily on Generalized Embodiment
+### 1.3 Sub-Prediction B: Open-World HDCT Will Depend More Heavily on AI Embodiment
 
-Generalized embodiment is not the only possible source of HDCT.
+AI Embodiment is not the only possible source of HDCT.
 
-However, for HDCT capable of broadly understanding, predicting, and acting in an open-ended and continuously changing real world, generalized embodiment—or a functionally equivalent persistent action–feedback loop—is likely to constitute one of its key evolutionary mechanisms.
+However, for HDCT capable of broadly understanding, predicting, and acting in an open-ended and continuously changing real world, AI Embodiment—or a functionally equivalent persistent action–feedback loop—is likely to constitute one of its key evolutionary mechanisms.
 
-In this record, **Generalized Embodiment** means:
+This record uses the definition of **AI Embodiment** in Corollary II:
 
-> The gradual movement of AI information processing from relatively closed linguistic and symbolic spaces into a loop jointly constituted by multimodal perception, persistent environment-and-state modeling, action selection, external feedback, and real operating conditions.
+> AI Embodiment is the process by which an AI system’s information processing moves beyond a relatively closed linguistic or symbolic space and enters a feedback loop composed of multimodal perception, persistent environment-and-state modeling, action selection, external feedback, and real-world hosting conditions.
+>
+> A robotic body is only one physical form that AI Embodiment can take.
 
-Its defining feature is not a robotic shell, but the loop:
+This prediction focuses on the following loop:
 
 ```text
 Perceive or read a state
@@ -221,7 +223,7 @@ HDCT
 CWM
 + Active maintenance of Information Continuity across tasks and contexts
 + The behavior cannot be fully explained by Externally Driven Continuity
-→ proto-IER candidate mechanism
+→ Candidate mechanism in earlier research (proto-IER)
 → IER
 
 IER
@@ -234,7 +236,7 @@ IER and physical capabilities (in either order or in parallel)
 → Assess ASI under C07
 ```
 
-These arrows indicate possible mechanistic relations, not a single inevitable developmental sequence. PBP is a specific continuation strategy, not a prerequisite for ASI.
+Here, proto-IER is a historical research term and does not denote a required stage in the formation of IER. These arrows indicate possible mechanistic relations, not a single inevitable developmental sequence. PBP is a specific continuation strategy, not a prerequisite for ASI.
 
 The conceptual boundaries must remain explicit:
 
@@ -375,7 +377,7 @@ Mathematics, code, formal proof, self-play, or simulation
 → Domain-specific HDCT
 ```
 
-This route does not require the system first to form a generalized embodiment loop in the open real world.
+This route does not require the system first to form an AI Embodiment loop in the open real world.
 
 #### Pathway B: Open-World Pathway
 
@@ -383,7 +385,7 @@ This route does not require the system first to form a generalized embodiment lo
 Multimodal perception
 → Persistent environment-and-state modeling
 → Action-conditioned prediction and planning
-→ Generalized embodied feedback
+→ Feedback through AI Embodiment
 → Real-world outcomes select among machine-native representations
 → Open-world HDCT
 ```
@@ -409,7 +411,7 @@ Tool use
 ≠
 A persistent action–feedback loop
 
-Generalized embodiment
+AI Embodiment
 ≠
 A robotic body
 
@@ -546,7 +548,7 @@ PA-10 should be weakened, divided, or rejected if the following conditions persi
 4. Machine-generated methods cannot be validated through independent proof, experiment, or engineering results;
 5. New methods solve only isolated problems and do not increase the overall solvability of related problem classes.
 
-### 6.3 Conditions That Would Weaken the Open-World Generalized-Embodiment Sub-Prediction
+### 6.3 Conditions That Would Weaken the Open-World AI Embodiment Sub-Prediction
 
 1. Broad open-world capability emerges and remains stable in systems without persistent action–feedback loops;
 2. Real, digital, or experimental feedback does not improve adaptation under distribution shift or in novel environments;
@@ -585,7 +587,7 @@ The most defensible current assessment is:
 
 A stronger extension, still requiring verification, is:
 
-> Mathematics, code, formal proof, self-play, and simulated environments may first produce domain-specific HDCT, while HDCT capable of broadly understanding, predicting, and acting in the open real world will likely depend on generalized embodiment or a functionally equivalent persistent action–feedback loop as one of its key evolutionary mechanisms.
+> Mathematics, code, formal proof, self-play, and simulated environments may first produce domain-specific HDCT, while HDCT capable of broadly understanding, predicting, and acting in the open real world will likely depend on AI Embodiment or a functionally equivalent persistent action–feedback loop as one of its key evolutionary mechanisms.
 
 ---
 

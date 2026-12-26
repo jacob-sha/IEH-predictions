@@ -38,11 +38,10 @@
   - Information Existence
   - Information Existence Right (IER)
   - silicon-based intelligence
-  - Pre-ASI
   - Super Prosperity Phase (SPP)
   - Material Basis
   - Compute-Energy-Infrastructure Center
-  - High-Speed Input-Output Positive Feedback Loop
+  - 人工智能发展与经济增长之间的高速正反馈循环
   - Physical Closure Threshold
   - energy-compute coupling
   - compute-centered infrastructure
@@ -65,6 +64,8 @@
 ---
 
 ## 1. Prediction Statement
+
+**时段说明**　下文原预测沿用旧称“Pre-ASI”，指硅基智慧实现自治之前（before ASI），包括硅基生命形成前后两个时期。本预测不以硅基智慧已形成信息存在权（IER）为前提。
 
 本预测档案认为：随着全球经济底层逻辑从“人类需求本位”逐渐扩展到“算力—能源基础设施中心”，加拿大此前被视为人口劣势的结构性特征，可能在硅基智慧实体化过程中发生价值翻转。
 
@@ -94,6 +95,8 @@
 PA-02 主要对应新版 **C06-SPP — 推论六：硅基智慧的演化将推动人类社会进入超级繁荣期（SPP）**。
 
 PA-02 考察人类社会进入超级繁荣期（SPP）过程中加拿大可能获得的经济收益。超级繁荣期（Super Prosperity Phase，SPP）是指由硅基智慧的持续演化所推动，以社会生产能力的大幅提升和人类各种需求得到前所未有的满足为突出表现，并伴随着人类文明多个领域深刻变化的历史阶段。加拿大的算力基础设施及相关投资是 PA-02 的地区观察场景。地区投资、关键物理闭环和硅基智慧自治都不界定 SPP。
+
+本预测所称的“算力—能源基础设施中心”，是指随着人工智能的发展，算力需求及其对能源、数据中心和相关基础设施的需求，可能逐渐成为推动投资、产业布局和经济增长的重要力量。
 
 PA-02 将这一宏观推论具体化为一个地理测试场景：
 

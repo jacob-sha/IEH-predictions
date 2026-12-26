@@ -24,10 +24,9 @@
   - C13-WAR — Pre-ASI Warfare Transformation
 - **Related IEH Concepts:**
   - Super Prosperity Phase (SPP)
-  - Pre-ASI
   - Material Basis
   - Compute-Energy-Infrastructure Center
-  - High-Speed Input-Output Positive Feedback Loop
+  - high-speed positive feedback loop between AI development and economic growth
   - AI Systems' Own Material Demand
   - AI Embodiment Demand
   - Physical Closure Threshold
@@ -49,6 +48,8 @@ This archive should not be treated as the direct Chinese or English manuscript o
 ---
 
 ## 1. Prediction Statement
+
+**Time frame.** In the original prediction below, “Pre-ASI” was used in the broader sense of *before ASI*, covering the periods both before and after the emergence of silicon-based life. This prediction does not require Silicon-based Intelligence to have developed Information Existence Right (IER).
 
 This prediction argues that the growth of AI infrastructure capital expenditure should not be understood merely as a short-term investment boom within the technology sector. Nor should it be understood only as a temporary phase in which large cloud providers expand data centers or purchase GPUs.
 
@@ -98,9 +99,9 @@ Therefore, PA-07 predicts that AI will gradually shift from being a software-sec
 
 ## 2. Relationship to C06-SPP and IEH
 
-In the original prediction, Pre-ASI denotes the period before the Autonomy of Silicon-based Intelligence. The Super Prosperity Phase (SPP) describes changes in human society’s productive capacity, the fulfillment of human needs and multiple areas of civilization. The periods may overlap. The SPP may begin before autonomy and continue afterward. The original observation window remains unchanged.
+The Super Prosperity Phase (SPP) describes changes in human society’s productive capacity, the fulfillment of human needs and multiple areas of civilization. The SPP may begin before ASI and continue afterward. The original observation window remains unchanged.
 
-PA-07 builds on C06-SPP to predict that before silicon-based intelligence becomes fully autonomous, AI will operate as a special technology that reconstructs demand generation, supply boundaries, and material infrastructure. Human society will reorganize resources around compute, energy, data centers, chips, minerals, automated manufacturing, robotics systems, and grids.
+PA-07 builds on C06-SPP to predict that before ASI, AI will operate as a special technology that reconstructs demand generation, supply boundaries, and material infrastructure. Human society will reorganize resources around compute, energy, data centers, chips, minerals, automated manufacturing, robotics systems, and grids.
 
 PA-07 concretizes this corollary into an observable prediction:
 
@@ -119,7 +120,7 @@ PA-07 proposes the following investment pathway for the positive feedback loop d
 4. More capital flows into AI infrastructure;
 5. AI capability continues to improve.
 
-This inference relates to the **High-Speed Input-Output Positive Feedback Loop** in the Glossary.
+This investment pathway is one possible manifestation of the high-speed positive feedback loop between AI development and economic growth described in Corollary VI.
 
 The value of PA-07 does not lie in pointing out the already visible fact that “AI infrastructure investment is increasing.” Its value lies in judging whether such investment will acquire the following structural features:
 
@@ -388,7 +389,7 @@ The following conditions constitute strong signals:
 - AI infrastructure investment significantly affects macroeconomics, energy planning, industrial policy, and capital market valuations;
 - AI capital expenditure expansion forms a cross-industry long-term cycle rather than a short-term boom within a single technology sector;
 - Data centers, grids, chips, cooling, automated manufacturing, and robotics systems jointly form a statistically identifiable AI material foundation expansion chain;
-- AI infrastructure expansion begins to be treated as the core material foundation of the Pre-ASI stage.
+- AI infrastructure expansion begins to be treated as the core material foundation of the period before ASI.
 
 ---
 
@@ -513,7 +514,7 @@ However, the real verification point of PA-07 is not whether “AI infrastructur
 
 1. AI infrastructure investment moves from a short-term boom into a long-term capital expenditure cycle;
 2. It further spills over into systemic reorganization of energy, grids, chips, cooling, minerals, robotics, and automated manufacturing;
-3. It eventually forms the material foundation of the Pre-ASI stage.
+3. It eventually forms the material foundation of the period before ASI.
 
 This prediction still requires continuous observation of whether AI application returns can support sustained capital expenditure expansion, and whether energy, grids, regulation, and social acceptance will become binding constraints.
 
