@@ -1,5 +1,7 @@
 # IEH Predictions Archive / 信息存在性假说预测档案
 
+[中文预测速查](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/reading/IEH_ZH.md#predictions) · [Prediction reader](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/reading/IEH_EN.md#predictions) · [中文问题索引](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/RESEARCH_OVERVIEW_ZH.md) · [Research questions](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/RESEARCH_OVERVIEW_EN.md)
+
 **Jacob Sha** · [15 bilingual predictions / 15 项双语预测](./Prediction%20Archive%20Index.md#prediction-records) · [By corollary / 按推论检索](./Prediction%20Archive%20Index.md#by-corollary) · [Research links / 研究关联](./Prediction%20Archive%20Index.md#research-links)
 
 [*A Brief Future History of Silicon-based Intelligence: Exploring Paths to Human Survival Based on the Information Existence Hypothesis*](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md)
