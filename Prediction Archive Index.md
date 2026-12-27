@@ -2,6 +2,10 @@
 
 **Jacob Sha** · [Home / 首页](./README.md) · [Mapping policy / 映射规则](./PREDICTION_MAPPING_POLICY.md) · [Record template / 档案模板](./PREDICTION_TEMPLATE.md)
 
+[预测核查](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_ZH.md#predictions) · [Prediction checks](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_EN.md#predictions) · [证据逆向索引](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_ZH.md#reverse) · [Evidence reverse index](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_EN.md#reverse)
+
+[中文问题索引](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/RESEARCH_OVERVIEW_ZH.md) · [Research questions](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/RESEARCH_OVERVIEW_EN.md) · Associations do not establish prediction outcomes. / 研究关联不能据以判定预测命中。
+
 [Records / 双语档案](#prediction-records) · [Mappings / 推论映射](#mappings) · [By corollary / 反向检索](#by-corollary) · [Research links / 研究关联](#research-links) · [Search terms / 检索词](#search-terms)
 
 [中文理论](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md) · [English theory](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md) · [Glossary / 术语](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/README.md) · [Theory map / 理论地图](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/THEORY_MAP.md) · [Registry / 推论登记表](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/COROLLARY_REGISTRY.md)
