@@ -18,6 +18,8 @@ This archive tracks observable predictions derived from the **Information Existe
 
 ## Repository Structure / 阅读入口
 
+[PA-15 中文](./PA-15-EIC-Driven-Embodied-Exploration-CN.md) · [PA-15 English](./PA-15-EIC-Driven-Embodied-Exploration-EN.md) · [Workflow / 协作流程](./PREDICTION_MAPPING_POLICY.md#workflow) · [Acceptance / 验收](./PREDICTION_MAPPING_POLICY.md#acceptance)
+
 [Index / 索引](./Prediction%20Archive%20Index.md#prediction-records) · [Mapping policy / 映射规则](./PREDICTION_MAPPING_POLICY.md) · [Template / 模板](./PREDICTION_TEMPLATE.md)
 
 Start with the index to compare the observation windows and follow a theoretical link. Read the original record before evaluating any claim. For example, infrastructure investment, energy coupling and physical self-maintenance are separate observations. None alone demonstrates autonomy.
@@ -36,10 +38,10 @@ An active record may still be unverified. A public review draft establishes neit
 
 正在追踪的预测仍可能尚未验证。公开收录审阅草稿不代表完成实验预注册，也不能据此推定首次公开日期。引用时请注明作者、PA 编号、版本或 Git 提交及原文位置。参见[历史记录保护规则](./PREDICTION_MAPPING_POLICY.md#preservation)。
 
-## Publication and Copyright Boundary / 投稿与许可
+## Writing and license / 写作与许可
 
-These are research records. See the [publication guidance](./PREDICTION_MAPPING_POLICY.md#publication) for the distinction between an archive entry and a submission manuscript.
+Follow the reasoning from the opening question to a testable prediction, then check its evidence and revision history. See the [PA-15 structure](./PREDICTION_TEMPLATE.md#structure).
 
-预测档案用于研究与复核。档案与投稿文章的区别见[投稿边界](./PREDICTION_MAPPING_POLICY.md#publication)。
+从问题出发，顺着理论推演读到可检验的预测，再查阅证据和修订记录。参见 [PA-15 行文结构](./PREDICTION_TEMPLATE.md#structure)。
 
 Unless otherwise stated, [CC BY 4.0](./LICENSE) applies to the text and prediction records. / 除另有说明外，文本与预测记录采用 [CC BY 4.0](./LICENSE) 许可。

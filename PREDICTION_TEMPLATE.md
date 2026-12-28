@@ -4,154 +4,48 @@
 
 [中文理论](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md) · [English theory](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md) · [Glossary / 术语](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/README.md) · [Theory map / 理论地图](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/THEORY_MAP.md) · [Registry / 推论登记表](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/COROLLARY_REGISTRY.md)
 
-For new records, copy the [blank template](#blank-template), replace `PA-XX` with the next available number and use the same ID in both languages. Leave unknown values null. No retrospective completion is required.
+[PA-15 中文](./PA-15-EIC-Driven-Embodied-Exploration-CN.md) · [PA-15 English](./PA-15-EIC-Driven-Embodied-Exploration-EN.md) · [Workflow / 协作流程](./PREDICTION_MAPPING_POLICY.md#workflow) · [Blank template / 空白模板](#blank-template)
 
-新建档案请复制[空白模板](#blank-template)，将 `PA-XX` 替换为下一可用编号，双语沿用同一 ID。未知值留空，不给旧档案强制补填。
+<a id="structure"></a>
 
-## Metadata / 元信息
+## From question to evidence / 从问题到证据
 
-Use the [mapping rules](./PREDICTION_MAPPING_POLICY.md) for stable IDs, time frames and independent status fields. Preserve subwindows separately from review dates. Identify which version each piece of evidence tests.
+Follow PA-15’s reasoning at the scale the subject needs. Keep the author’s strongest passages. Group closely related sentences into short paragraphs. Use the current Glossary for the interpretation and identify the original wording and its date separately.
 
-稳定编号、时段及独立状态字段见[映射规则](./PREDICTION_MAPPING_POLICY.md)。子观察窗口与审查日期分别记录。注明每条证据检验的版本。
+参照 PA-15 的推演顺序，篇幅与分节随问题而定。保留原稿中有表现力的文字，意思紧密的几句话合成一个短段。现行解释采用最新术语，原始命题保留当时的用语并注明时间。
 
-## 1. Prediction / 预测
+| Section / 章节 | What the reader needs | 每节解决的问题 |
+|---|---|---|
+| I · 问题 | Open with the observation or puzzle. State the insight early. | 从现象或疑问切入，尽早点明最有价值的思想。 |
+| II · 推演 | Give the section a substantive title. Trace the relevant IEH premise to the expected change. | 用核心论断作小标题。从相关理论前提出发，解释为何会出现这一变化。 |
+| III · 预测 | State who or what changes, under which conditions, in which direction and over what period. Keep conditional branches distinct. | 写清对象、前提、方向和时段。多项命题分别编号，保留原有条件和预测力度。 |
+| IV · 机制 | Show how the change could unfold and where competing explanations differ. | 解释变化怎样发生、可能在哪一步分化，以及据何观察区分不同解释。 |
+| V · 验证 | Specify observable indicators, design, controls, thresholds, windows and exclusions for each claim. | 逐项说明观察指标、实验设计、对照、阈值、窗口和排除条件。 |
+| VI · 证伪 | Distinguish failed prerequisites, inconclusive tests, weakening results and refutation. | 分清前提未满足、结果未决、削弱与证伪，写明反证适用的分支。 |
+| VII · 进展 | Assess each claim against dated evidence and counterevidence. Identify what remains untested. | 逐项对照正反证据、同源关系和时间，给出当前判断及尚缺的检验。 |
+| VIII · 关联 | Explain the role of each corollary and what this prediction adds to related records. | 说明各推论的作用，与其他预测共享哪些观察、独立增量在哪里。 |
+| IX · 追踪 | Identify the next observation, review schedule and recording rules. | 交代后续观察、复核安排和证据记录方法。 |
+| X · 历史 | Append dated changes and link the fixed prior text. | 追加日期、版本、改动原因和未改判据，链接此前固定原文。 |
 
-State the prediction clearly and compactly.
+Adjust the surrounding sections freely. Keep the two extraction headings **核心预测 / Core Predictions** and **证伪 / Falsify** as shown below, with the full claims and falsifiers under separate level-two headings. Use level three for individual branches.
 
-用清晰、紧凑的方式陈述预测。
+可按需合并或拆分其他章节。为便于机器读取，核心预测和证伪条件分别采用下列二级标题，写全命题和反证条件，分支用三级标题。两语的段落、编号、表格及限定语逐一对应。
 
-Specify the population, conditions, expected change and time frame. / 明确观察对象、前提、预期变化及时段。
+## Evidence and metadata / 证据与元信息
 
-## 2. Theoretical Basis / 理论依据
+For individual observations, retain Supports（支持）, Partially Supports（部分支持）, Neutral（中性）, Weakens（削弱） or Contradicts（反驳）. Assess the record separately under the [status rules](./PREDICTION_MAPPING_POLICY.md#status). See [evidence review / 证据复核](./PREDICTION_MAPPING_POLICY.md#evidence-review).
 
-See the [PA-01 example](./PREDICTION_MAPPING_POLICY.md) for a real mapping. Explain the function of each link. / 参照[PA-01 实例](./PREDICTION_MAPPING_POLICY.md)，说明各推论的作用。
-
-## 3. Mechanism / 机制
-
-Describe the causal mechanism.
-
-Keep this section structured and archival.
-Do not write it as a polished essay.
-
-描述预测背后的因果机制。
-
-本节应保持档案化结构，不应写成完整投稿文章。
-
-Suggested structure:
-
-```text
-AI capability change
-→ system-level pressure
-→ institutional / economic / military / educational response
-→ observable outcome
-```
-
-中文结构：
-
-```text
-AI 能力变化
-→ 系统层压力
-→ 制度 / 经济 / 军事 / 教育反应
-→ 可观察结果
-```
-
----
-
-## 4. Observable Indicators / 可观测指标
-
-List concrete indicators that would support or weaken the prediction.
-
-列出能够支持或削弱该预测的现实指标。
-
-Examples:
-
-- policy changes;
-- institutional reforms;
-- investment patterns;
-- infrastructure expansion;
-- military procurement;
-- education curriculum changes;
-- labor market shifts;
-- legal or regulatory changes;
-- repeated real-world cases.
-
-中文示例：
-
-- 政策变化；
-- 制度改革；
-- 投资方向；
-- 基础设施扩张；
-- 军事采购；
-- 教育课程变化；
-- 劳动力市场变化；
-- 法律或监管变化；
-- 重复出现的现实案例。
-
----
-
-## 5. Evidence Log / 证据日志
-
-Record external evidence over time.
-
-按时间记录外部证据。
-
-Suggested format:
-
-| Date | Evidence | Source / Link | Relevance | Status |
-|---|---|---|---|---|
-| YYYY-MM-DD |  |  |  |  |
-
-Status options:
-
-| Status | Meaning |
-|---|---|
-| Supports | The evidence supports the prediction. |
-| Partially Supports | The evidence supports part of the prediction. |
-| Neutral | The evidence is relevant but not clearly supportive or weakening. |
-| Weakens | The evidence weakens the prediction. |
-| Contradicts | The evidence contradicts the prediction. |
-
-中文状态：
-
-| 状态 | 含义 |
-|---|---|
-| Supports | 支持该预测。 |
-| Partially Supports | 部分支持该预测。 |
-| Neutral | 相关，但暂不明确支持或削弱。 |
-| Weakens | 削弱该预测。 |
-| Contradicts | 反驳该预测。 |
-
----
-
-## 6. Falsifiability Conditions / 证伪条件
-
-List conditions that would weaken or falsify the prediction.
-
-列出可能削弱或证伪该预测的条件。
-
-State what would weaken or refute the claim once prerequisites hold. Record alternative explanations and exclusion rules in advance. / 事先列明适用前提满足后哪些结果会削弱或否定预测，以及备择解释和排除条件。
-
-## 7. Current Status / 当前状态
-
-Record tracking, evidence and version separately under the [status policy](./PREDICTION_MAPPING_POLICY.md#status). / 按[状态规则](./PREDICTION_MAPPING_POLICY.md#status)区分档案管理、证据评价与版本状态。
-
-## 8. Relation to Existing Prediction Records / 与既有预测文档的关系
-
-Use only documented relationships. Explain what the new prediction adds and which observations it shares with earlier records. / 依据[档案关系](./PREDICTION_MAPPING_POLICY.md)说明独立增量及与原档案共享的观察材料。
-
-## 9. Publication Boundary / 投稿边界
-
-Follow the [publication guidance](./PREDICTION_MAPPING_POLICY.md#publication). / 参见[投稿边界](./PREDICTION_MAPPING_POLICY.md#publication)。
-
-## 10. Update History / 更新记录
-
-Distinguish editorial maintenance from revisions of the prediction. / 区分档案维护与预测修订。
+单条材料沿用上述五类评价。整项预测的管理、证据和版本状态分别填写。事件发生、来源首发和收录日期分别记录，观察窗口、子窗口与复核日各自保留。
 
 <a id="blank-template"></a>
 
-## Blank Template / 空白模板
+## Blank template / 空白模板
 
-```markdown
+For a new pair, start each file with this metadata and append the matching body. Use one available ID, actual filenames, matching title and language, verified dates and documented corollary IDs. Keep unknowns null. Preserve existing fields and history when revising.
+
+新建时将下列元信息放在两份文件首行起始处，再分别接上对应正文。两语共用一个可用编号，填入实际文件名、各自题名和语种，核对日期与推论编号。未知值留空。修订旧档时保留原有字段及历史。
+
+~~~markdown
 ---
 prediction_id: PA-XX
 title: ""
@@ -179,33 +73,84 @@ supporting_corollaries: []
 related_corollaries: []
 legacy_corollary_refs: []
 ---
+~~~
 
-# [Prediction Title]
+### 中文
 
-## 1. Prediction
+~~~markdown
+# PA-XX：〔题名〕
 
-## 2. Theoretical Basis
+[English](./PA-XX-Slug-EN.md) · [Index / 索引](./Prediction%20Archive%20Index.md#pa-xx)
 
-## 3. Mechanism
+## 一、问题的提出
 
-## 4. Observable Indicators
+## 二、〔理论推演的核心论断〕
 
-## 5. Evidence Log
+## 三、核心预测
 
-| Date | Evidence | Source / Link | Relevance | Status |
+〔条件、对象、方向、时段〕
+
+## 四、可能的演化机制
+
+## 五、如何验证这一预测
+
+## 六、如何证伪这一预测
+
+〔各分支的反证条件〕
+
+## 七、证据与研究进展
+
+| 命题与版本 | 事件、首发与收录日期 | 观察与同源标识 | 原始来源与笔记 | 评价与局限 |
 |---|---|---|---|---|
+| | | | | |
 
-## 6. Falsifiability Conditions
+## 八、与 IEH 理论体系及其他预测的关系
 
-## 7. Current Status
+## 九、后续研究与证据记录原则
 
-## 8. Relation to Existing Prediction Records
+## 十、历史修订记录
 
-## 9. Publication Boundary
+| 日期与版本 | 修改及理由 | 判据与生效时间 | 固定原文 |
+|---|---|---|---|
+| | | | |
+~~~
 
-## 10. Update History
+### English
 
-| Date | Update | Notes |
-|---|---|---|
-| YYYY-MM-DD | Created | Initial prediction record. |
-```
+~~~markdown
+# PA-XX: [Title]
+
+[中文](./PA-XX-Slug-CN.md) · [Index / 索引](./Prediction%20Archive%20Index.md#pa-xx)
+
+## I. The Question
+
+## II. [Main inference]
+
+## III. Core Predictions
+
+[Conditions, population, direction and time frame]
+
+## IV. Possible Evolutionary Mechanisms
+
+## V. How to Test These Predictions
+
+## VI. How to Falsify These Predictions
+
+[Refutation criteria for each branch]
+
+## VII. Evidence and Research Progress
+
+| Claim and version | Event, disclosure and entry dates | Observation and shared event ID | Primary source and note | Assessment and limits |
+|---|---|---|---|---|
+| | | | | |
+
+## VIII. Relationship to the IEH Theoretical Framework and Other Predictions
+
+## IX. Principles for Future Research and Evidence Documentation
+
+## X. Revision History
+
+| Date and version | Change and reason | Criteria and effective date | Fixed original |
+|---|---|---|---|
+| | | | |
+~~~

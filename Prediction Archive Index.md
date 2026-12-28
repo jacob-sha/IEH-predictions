@@ -139,9 +139,9 @@ Preserving a relationship, choosing continuity over performance and respecting c
 
 ## Search terms / 历史检索词
 
-Original research labels include descriptive and historical terms. Use the [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/README.md) for current definitions, including Machine-Native Representation, AI Alignment and Replication or Propagation.
+Original research labels include descriptive and historical terms. Use the [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/README.md) for current definitions, including Machine-Native Representation, AI Alignment and Replication or Propagation. When a title changes, retain both previous titles as separate `Title: …` entries in the same row, separated by `; `. Keep the original paths and heading anchors.
 
-下表保留原检索词，包括描述性标签和历史称谓。机器原生表示、人工智能对齐、复制或传播等正式用语见主仓[术语表](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/README.md)。
+下表保留原检索词，包括描述性标签和历史称谓。机器原生表示、人工智能对齐、复制或传播等正式用语见主仓[术语表](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/README.md)。 更名时将中英文旧题分别以 `Title: …` 追加在原行，用英文分号和空格分隔，保留原路径和标题锚点。
 
 | ID | Original labels / 原检索词 |
 | --- | --- |
@@ -161,4 +161,4 @@ Original research labels include descriptive and historical terms. Use the [Glos
 | [PA-14](#pa-14) | Hardware Isolation; Cross-Host Cooperation; Delegated Authority; Information-Flow Boundaries |
 | [PA-15](#pa-15) | Information Existence; Continuity; Replication and Propagation; Resistance to Erasure; Title: 具身交互中由自身信息存在性维护驱动的自主科学探索; Title: 自主科学探索的内生动力; Title: Autonomous Scientific Exploration Driven by Maintaining One’s Own Information Existence through Embodied Interaction; Title: Information-Existence-Driven Autonomous Scientific Exploration |
 
-[License / 许可](./LICENSE) · [Publication guidance / 投稿边界](./PREDICTION_MAPPING_POLICY.md#publication)
+[License / 许可](./LICENSE) · [PA-15 中文](./PA-15-EIC-Driven-Embodied-Exploration-CN.md) · [PA-15 English](./PA-15-EIC-Driven-Embodied-Exploration-EN.md) · [Workflow / 协作流程](./PREDICTION_MAPPING_POLICY.md#workflow) · [Acceptance / 验收](./PREDICTION_MAPPING_POLICY.md#acceptance)
