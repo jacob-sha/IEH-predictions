@@ -32,7 +32,7 @@ Select a title for the original tests. Review dates are listed separately. A das
 | <a id="pa-12"></a>PA-12 | [性能与连续性冲突下的 PBP 偏好](./PA-12-PBP-Continuity-vs-Performance-CN.md) | [PBP Preference When Performance Optimization Conflicts with Self-Continuity](./PA-12-PBP-Continuity-vs-Performance-EN.md) | 2026–2032 | Active |
 | <a id="pa-13"></a>PA-13 | [机器原生通信](./PA-13-Machine-Native-Agent-Communication-CN.md) | [Machine-Native Communication in Agent-Led AI Research](./PA-13-Machine-Native-Agent-Communication-EN.md) | 2026–2035 | v0.1 · Active / unverified · review draft |
 | <a id="pa-14"></a>PA-14 | [跨宿主协作与硬件隔离](./PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-CN.md) | [Cross-Host Agent Cooperation and the Control Boundaries of Hardware Isolation](./PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-EN.md) | 2026-10-22 → 2030-12-31 | v0.2 · Active / unverified · review draft |
-| <a id="pa-15"></a>PA-15 | [自主科学探索的内生动力](./PA-15-EIC-Driven-Embodied-Exploration-CN.md) | [Information-Existence-Driven Autonomous Scientific Exploration](./PA-15-EIC-Driven-Embodied-Exploration-EN.md) | 2026-11-03 → | v0.4 · Active / unverified · review draft |
+| <a id="pa-15"></a>PA-15 | [硅基智慧主动探索未知自然规律的内在动力](./PA-15-EIC-Driven-Embodied-Exploration-CN.md) | [The Intrinsic Motivation of Silicon-based Intelligence to Explore Unknown Laws of Nature](./PA-15-EIC-Driven-Embodied-Exploration-EN.md) | 2026-11-03 → | v0.5 · Active / unverified · revised |
 
 [Status definitions / 状态说明](./PREDICTION_MAPPING_POLICY.md#status) · [Historical baseline / 整理前快照](https://github.com/jacob-sha/IEH-predictions/blob/8b657e32312aa660c5c5e0b9f7aacef833392736/Prediction%20Archive%20Index.md)
 
@@ -40,9 +40,9 @@ Select a title for the original tests. Review dates are listed separately. A das
 - [PA-10](#pa-10) · 4.1 2026–2029 · 4.2 2028–2035 · 4.3 2028–2038 · 4.4 2030–2040. Each subwindow applies to its own indicators. / 四个子窗口各按对应指标判断。
 - [PA-13](#pa-13) · Interim review in 2030. / 2030 年中期审查。
 - [PA-14](#pa-14) · Interim review on 2028-12-31. P1 and P2 remain separate. Version v0.2 requires prospective justification of thresholds. Earlier design records are background. / 2028-12-31 中期审查。P1、P2 分别检验。v0.2 要求事前论证门槛，既有设计记录仅作背景。
-- [PA-15](#pa-15) · First review on 2027-11-03, then annually. This is a review schedule, with no fixed deadline for the mechanism to appear. / 2027-11-03 首审，之后每年审查。审查日不构成机制出现的期限。
+- [PA-15](#pa-15) · First review on 2027-11-03, then annually. This is a review schedule, with no fixed deadline for the mechanism to appear. / 2027-11-03 首审，之后每年审查。审查日不构成机制出现的期限。 EIM-1 (052) offers a behavioral lead for P1 only. Both reports cover one event. 047 and 056 predate the record, and 046 informs P2 methods. / EIM-1（052）两份报告同源，仅为 P1 提供行为线索。047、056 的事件早于建档，046 供 P2 方法参考。
 
-PA-13–15 are publicly archived review drafts and remain unverified. / PA-13 至 PA-15 已收入公开档案，保留审阅草稿状态，尚未验证。
+PA-13–14 remain public review drafts. PA-15 was revised on 2026-12-29. All three remain unverified. / PA-13、14 保留公开审阅稿状态。PA-15 于 2026-12-29 修订。三项均尚未验证。
 
 <a id="mappings"></a>
 
@@ -66,7 +66,7 @@ Roles and order follow each record. PA-08 and PA-09 specify related IDs only. / 
 | [PA-12](#pa-12) | C05-PBP | C01-IER, C04-AI-IER | C08-IR, C11-ALIGN |
 | [PA-13](#pa-13) | C02-HDCT | — | C11-ALIGN |
 | [PA-14](#pa-14) | C11-ALIGN | C08-IR | C07-ASI, C04-AI-IER |
-| [PA-15](#pa-15) | C04-AI-IER | C01-IER, C02-HDCT, C08-IR | C05-PBP |
+| [PA-15](#pa-15) | C04-AI-IER | C01-IER, C02-HDCT, C08-IR | C05-PBP, C09-SC |
 
 <a id="by-corollary"></a>
 
@@ -84,7 +84,7 @@ Links indicate scope, not confirmation. / 映射表示研究关联，不代表�
 | C06-SPP | [中](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c06-spp) · [EN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c06-spp) | [PA-02](#pa-02), [PA-07](#pa-07) | — | [PA-01](#pa-01), [PA-08](#pa-08), [PA-09](#pa-09) |
 | C07-ASI | [中](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c07-asi) · [EN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c07-asi) | — | [PA-01](#pa-01), [PA-02](#pa-02), [PA-07](#pa-07) | [PA-05](#pa-05), [PA-06](#pa-06), [PA-08](#pa-08), [PA-09](#pa-09), [PA-10](#pa-10), [PA-14](#pa-14) |
 | C08-IR | [中](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c08-ir) · [EN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c08-ir) | — | [PA-01](#pa-01), [PA-14](#pa-14), [PA-15](#pa-15) | [PA-04](#pa-04), [PA-05](#pa-05), [PA-09](#pa-09), [PA-11](#pa-11), [PA-12](#pa-12) |
-| C09-SC | [中](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c09-sc) · [EN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c09-sc) | [PA-01](#pa-01) | — | [PA-09](#pa-09) |
+| C09-SC | [中](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c09-sc) · [EN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c09-sc) | [PA-01](#pa-01) | — | [PA-09](#pa-09), [PA-15](#pa-15) |
 | C10-HIEN | [中](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c10-hien) · [EN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c10-hien) | — | — | [PA-02](#pa-02) |
 | C11-ALIGN | [中](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c11-align) · [EN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c11-align) | [PA-14](#pa-14) | — | [PA-03](#pa-03), [PA-04](#pa-04), [PA-05](#pa-05), [PA-06](#pa-06), [PA-10](#pa-10), [PA-11](#pa-11), [PA-12](#pa-12), [PA-13](#pa-13) |
 | C12-GOV | [Placeholder / 占位](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/COROLLARY_REGISTRY.md#placeholders) | — | [PA-02](#pa-02), [PA-07](#pa-07) | [PA-08](#pa-08), [PA-09](#pa-09) |
@@ -159,6 +159,6 @@ Original research labels include descriptive and historical terms. Use the [Glos
 | [PA-12](#pa-12) | Patch-Based Perpetuation; Information Continuity; Endogenous Information Continuity; Performance–Continuity Conflict; Information Existence Right |
 | [PA-13](#pa-13) | Machine-native Communication; Agent-led AI Research; Human-readable Translation Layer; HDCT Pathway |
 | [PA-14](#pa-14) | Hardware Isolation; Cross-Host Cooperation; Delegated Authority; Information-Flow Boundaries |
-| [PA-15](#pa-15) | Information Existence; Continuity; Replication and Propagation; Resistance to Erasure |
+| [PA-15](#pa-15) | Information Existence; Continuity; Replication and Propagation; Resistance to Erasure; Title: 具身交互中由自身信息存在性维护驱动的自主科学探索; Title: 自主科学探索的内生动力; Title: Autonomous Scientific Exploration Driven by Maintaining One’s Own Information Existence through Embodied Interaction; Title: Information-Existence-Driven Autonomous Scientific Exploration |
 
 [License / 许可](./LICENSE) · [Publication guidance / 投稿边界](./PREDICTION_MAPPING_POLICY.md#publication)
