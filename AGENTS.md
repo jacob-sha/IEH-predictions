@@ -1,5 +1,7 @@
 # IEH predictions · Editing instructions / 预测档案协作入口
 
+[Filename review / 文件名复核](./PREDICTION_MAPPING_POLICY.md#filenames) · Check both actual filenames against the final titles for PA-13 through PA-01 and every new or revised record. / PA-13 至 PA-01 及今后新增、重审时逐篇核对双语实际文件名与定稿题意，获准更名后同步现行链接并验证旧名检索。
+
 **Every prediction, either language.** Start the [Full evidence review / 全库证据复核](./PREDICTION_MAPPING_POLICY.md#evidence-review) at initial review, including new records and handoffs. Read all current evidence notes and both matrices before the first full draft. Report coverage, counterevidence, and the verdict for each claim in the initial analysis. Include the findings in Section VII and log the review in Section X. If incomplete, report gaps and keep the review open. During the current pass edit only this archive. The theory repository, Glossary and evidence are read-only. Defer main-repository synchronization to the separately authorized joint review.
 
 **每篇必查，不分语种。** 初审、续接或新增时主动按[全库证据复核](./PREDICTION_MAPPING_POLICY.md#evidence-review)执行，首份全文前扫完当前全部证据笔记和双语矩阵。初审报告覆盖范围、反证及逐项判断，第七节写进展，第十节记复核。缺项明示，未查完不得标为完成。本轮只改预测仓，主仓、术语表和证据只读。主仓同步留待统一审查时另行授权。

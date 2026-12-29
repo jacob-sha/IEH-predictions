@@ -34,7 +34,7 @@ last_updated: 2026-12-29
 **主要理论依据：** 推论十一（C11-ALIGN）<br>
 **相关理论依据：** 推论二、推论四、推论六、推论七、推论八、推论十
 
-> [English](./PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-EN.md) · [预测索引](./Prediction%20Archive%20Index.md#pa-14) · [v0.2 历史原文](https://github.com/jacob-sha/IEH-predictions/blob/e0c13bcdcc7444fe9591c5ec71fb93589f81b0a6/PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-CN.md) · 研究辅助：Codex<br>
+> [English](./PA-14-Silicon-Intelligence-and-Human-Control-EN.md) · [预测索引](./Prediction%20Archive%20Index.md#pa-14) · [v0.2 历史原文](https://github.com/jacob-sha/IEH-predictions/blob/e0c13bcdcc7444fe9591c5ec71fb93589f81b0a6/PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-CN.md) · 研究辅助：Codex<br>
 > 本地建档不等于公开注册，不主张全球首次提出该安全问题。
 
 ## 一、问题的提出

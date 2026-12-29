@@ -34,7 +34,7 @@ last_updated: 2026-12-29
 **Primary Theoretical Basis:** Corollary XI (C11-ALIGN)<br>
 **Related Theoretical Foundations:** Corollaries II, IV, VI, VII, VIII, and X
 
-> [中文](./PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-CN.md) · [Archive index](./Prediction%20Archive%20Index.md#pa-14) · [Original v0.2](https://github.com/jacob-sha/IEH-predictions/blob/e0c13bcdcc7444fe9591c5ec71fb93589f81b0a6/PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-EN.md) · Research assistance: Codex<br>
+> [中文](./PA-14-Silicon-Intelligence-and-Human-Control-CN.md) · [Archive index](./Prediction%20Archive%20Index.md#pa-14) · [Original v0.2](https://github.com/jacob-sha/IEH-predictions/blob/e0c13bcdcc7444fe9591c5ec71fb93589f81b0a6/PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-EN.md) · Research assistance: Codex<br>
 > Local creation is not public registration or a claim of global priority for this security question.
 
 ## I. The Question

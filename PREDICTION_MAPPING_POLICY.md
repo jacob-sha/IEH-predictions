@@ -6,13 +6,21 @@
 
 ## Stable references / 稳定引用
 
-Use `PA-XX` for a prediction and the registry ID for a corollary. Keep both IDs and existing filenames stable across translations and revisions. A prediction can address several corollaries. A link identifies a theoretical connection and carries no evidence rating.
+Keep the prediction ID and registry IDs stable. A prediction can address several corollaries. A theoretical link carries no evidence rating.
 
-预测按 `PA-XX` 编号，推论采用主仓登记的稳定 ID。翻译与修订保留编号和文件名。一项预测可以关联多个推论，映射本身不表示证据强度。
+预测沿用稳定编号，推论沿用主仓登记的 ID。一项预测可以关联多个推论，映射本身不表示证据强度。
 
-For new files use one short English stem in both languages, with `-CN.md` and `-EN.md`. Show the full title in the reader’s language. For a retitle, keep published links and add a current English search alias and both earlier titles to the index as separate `Title: …` entries. Quote the title from the record, never infer the claim from the path.
+<a id="filenames"></a>
 
-新增档案共用简短英文文件名主体，以 `-CN.md`、`-EN.md` 区分语种。引用时显示对应语种的完整题名。改题保留已发布路径，在索引中分别以 `Title: …` 收录现行英文检索简称与中英文旧题。题名以档案为准，不从历史路径推断命题。
+### Filename review / 文件名复核
+
+Review the actual filenames against the approved titles for every revision from PA-13 through PA-01 and for all future records. Record the decision to retain or rename. Use one concise English stem that captures the central idea, with `PA-XX-Short-English-Stem-CN.md` and `PA-XX-Short-English-Stem-EN.md`. Display the full title in the reader’s language in the index. Keep versions out of filenames.
+
+从 PA-13 至 PA-01 逐篇修订及今后新增、重审时，必须核对实际文件名与定稿题意，说明保留或更名的理由。双语共用概括核心思想的简短英文名，格式为 `PA-XX-英文简称-CN.md` 和 `PA-XX-英文简称-EN.md`。索引用各自语言的完整题名，文件名不含版本号。
+
+If a rename is approved, move both files together and update live links throughout the archive. Preserve historical commit URLs verbatim and retain legacy heading anchors. In [Search terms](./Prediction%20Archive%20Index.md#search-terms), keep both former titles and add the old English stem and filenames as separate `Title: …` aliases. Check both editions, current and former queries, and pinned sources. Old moving URLs may break. Log pending external updates for joint review.
+
+更名获准后同时改动两份实际文件，更新全仓现行链接。保留原提交固定链接及旧标题锚点。在[历史检索词](./Prediction%20Archive%20Index.md#search-terms)中保留双语旧题，将旧英文简称和文件名分别按 `Title: …` 收录。复核双语互链、新旧名检索及固定引用。旧分支地址可能失效，跨仓待同步项留待统一审查。
 
 | Field | Meaning |
 |---|---|
@@ -136,7 +144,7 @@ Give each prediction a title that conveys the central idea. A scene, an observat
 
 ## Revising one prediction / 单项预测协作流程
 
-[Full evidence review / 全库证据复核](./PREDICTION_MAPPING_POLICY.md#evidence-review) · [Section VIII / 第八节](./PREDICTION_MAPPING_POLICY.md#section-viii) · [PA-15 中文](./PA-15-EIC-Driven-Embodied-Exploration-CN.md) · [PA-15 English](./PA-15-EIC-Driven-Embodied-Exploration-EN.md) · [Writing template / 写作模板](./PREDICTION_TEMPLATE.md#structure) · [Acceptance / 验收](#acceptance)
+[Full evidence review / 全库证据复核](./PREDICTION_MAPPING_POLICY.md#evidence-review) · [Section VIII / 第八节](./PREDICTION_MAPPING_POLICY.md#section-viii) · [PA-15 中文](./PA-15-Intrinsic-Motivation-for-Scientific-Exploration-CN.md) · [PA-15 English](./PA-15-Intrinsic-Motivation-for-Scientific-Exploration-EN.md) · [Writing template / 写作模板](./PREDICTION_TEMPLATE.md#structure) · [Acceptance / 验收](#acceptance)
 
 Use PA-15 v0.5 as an editorial example. Keep each prediction’s own hypothesis, strength, tests and time frame. Work on one ID at a time. Resume at the last approved step and follow the author’s current instructions.
 
@@ -144,13 +152,13 @@ Use PA-15 v0.5 as an editorial example. Keep each prediction’s own hypothesis,
 
 | Step / 步骤 | Work and review point | 工作及审阅节点 |
 |---|---|---|
-| 1 · Baseline / 原稿 | Read both editions, the index, revision history and fixed snapshots. Record both repositories’ HEADs and outstanding changes. Identify the original claim and what must be preserved. | 通读两语原档、索引、修订记录及固定快照。记录双仓基线与未提交改动，列出原始命题和保留项。 |
+| 1 · Baseline / 原稿 | Read both editions, the index, revision history and fixed snapshots. Check both filenames against the titles. Record both repositories’ HEADs and outstanding changes. Identify the original claim and what must be preserved. | 通读两语原档、索引、修订记录及固定快照。核对双语实际文件名与题意。记录双仓基线与未提交改动，列出原始命题和保留项。 |
 | 2 · Full evidence review / 全库复核 | [Read every note and both matrices](#evidence-review). Trace relevant primary sources, conflicting observations and shared events. | [全库复核](#evidence-review)，逐项查找正反材料、原始来源及同源事件，首份全文前完成。 |
 | 3 · Analysis / 审校 | Compare the theory, Glossary, map, registry and neighboring predictions. Report strengths, gaps, title options and evidence by claim, including missing tests. | 对照理论、术语、地图、登记表及相邻预测。初审同时报告原稿亮点、逻辑问题、题名建议、证据增量及尚缺检验。 |
 | 4 · Chinese / 中文 | Discuss the argument and present a full Chinese draft including Section VII and the review log. Revise agreed passages for approval. | 推敲论点后给出含第七节证据进展及复核记录的中文全文，只改议定部分，由作者定稿。 |
 | 5 · English / 英文 | Translate the approved draft paragraph by paragraph. Match terms, tables, qualifiers, dates, criteria and evidence. | 依据中文定稿逐段核对英文术语、表格、限定词、日期、判据及证据。 |
 | 6 · Reconcile / 合稿 | Check for new or revised sources and changes in claim scope. Reassess affected findings before approval. Reconcile Sections VII and X in both editions. Submit rating or criteria proposals separately. | 定稿前复查新增、修订材料和命题变化，补查受影响部分。同步两语第七、十节。判据及评级变更单列审议。 |
-| 7 · Integration / 同步 | Once authorized, replace only the selected pair. Update the index, cross-references and retrieval inputs. Run the checks below and report exceptions. | 获准后只替换目标档案，更新索引、关联及检索入口。按下列清单验收，列明未通过或未执行的检查。 |
+| 7 · Integration / 同步 | Once authorized, replace only the selected pair. Apply approved [filename changes](#filenames) and update links, index and retrieval inputs. Run the checks below and report exceptions. | 获准后只替换目标档案，按[文件名复核](#filenames)落实获准更名，更新链接、索引及检索入口。按下列清单验收，列明未通过或未执行的检查。 |
 | 8 · Delivery / 交付 | Commit only as authorized. Give each repository a clear summary and description. Report commits, local status, remaining changes and the next review point. | 按授权分别提交。摘要点明编号和核心变化，详细说明理由、证据增量、保持不变的判据及验收结果。报告提交号、本地状态、遗留改动和下一断点。 |
 
 Approval of text alone does not authorize repository edits. A local commit does not authorize a push, deployment, upload, tag, release or DOI submission. State the completed step and any outstanding authorization when handing off.
@@ -188,7 +196,7 @@ Keep the detailed source analysis in the main repository. Link the note and prim
 
 - [ ] **Evidence / 证据** — [Coverage verified](#evidence-review), counterevidence considered, each claim assessed, bilingual progress and history reconciled. / 已核验全库覆盖，查找反证，逐项判断，同步双语进展与历史。
 - [ ] **Original record / 原始记录** — Compare the pair with the frozen version. Check all branches, populations, directions, thresholds, windows, exceptions and negative results. / 对照固定版本，核验分支、对象、方向、阈值、窗口、例外和负结果。
-- [ ] **Index / 索引** — Match the five-column entry, review note, forward and reverse mappings, research links and search terms. Keep one ID, two files, existing paths and anchors. / 核对五列索引、复核说明、正反向映射、研究关联和检索词。一个编号对应两份语言档案，保留旧路径和锚点。
+- [ ] **Index / 索引** — Match the five-column entry, review note, forward and reverse mappings, research links and search terms. Check the paired filenames, stable ID, legacy anchors and fixed references. / 核对五列索引、复核说明、正反向映射、研究关联和检索词。一个编号对应两份语言档案，核对文件名、旧锚点和固定引用。
 - [ ] **Retrieval / 检索** — Query the ID, both titles, old titles and filenames. Inspect the returned claims, falsifiers and source lines. Test similar terms and invalid IDs. / 实测编号、双语新旧题名和文件名，检查命题、证伪条件与来源行。反测相近术语及无效编号。
 - [ ] **Scope / 范围** — Compare Git diffs, staged paths and unrelated changes. Confirm that other predictions, notes, historical assessments and release preparations remain intact. / 检查差异、暂存路径及原有改动，保护其他预测、笔记、历史评价和版本准备成果。
 

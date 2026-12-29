@@ -28,7 +28,7 @@ last_updated: 2026-12-29
 
 > **作者** Jacob Sha · **首次建档** 2026-11-03 · **预测版本** v0.5 · **预测状态** Active／尚未验证<br>
 > **主要理论依据** 推论四（C04-AI-IER） · **相关理论依据** 推论一、推论二、推论五、推论八、推论九<br>
-> [English](./PA-15-EIC-Driven-Embodied-Exploration-EN.md) · [预测索引](./Prediction%20Archive%20Index.md#pa-15) · [v0.4 历史原文](https://github.com/jacob-sha/IEH-predictions/blob/720faca44ff03d7b8ba0f4e60c408714f2ef3d4f/PA-15-EIC-Driven-Embodied-Exploration-CN.md) · 文件名中的 EIC 沿用历史命名。
+> [English](./PA-15-Intrinsic-Motivation-for-Scientific-Exploration-EN.md) · [预测索引](./Prediction%20Archive%20Index.md#pa-15) · [v0.4 历史原文](https://github.com/jacob-sha/IEH-predictions/blob/720faca44ff03d7b8ba0f4e60c408714f2ef3d4f/PA-15-EIC-Driven-Embodied-Exploration-CN.md)
 
 ## 一、问题的提出
 

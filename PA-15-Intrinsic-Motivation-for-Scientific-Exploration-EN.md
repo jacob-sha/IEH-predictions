@@ -28,7 +28,7 @@ last_updated: 2026-12-29
 
 > **Author** Jacob Sha · **Date Created** 2026-11-03 · **Prediction Version** v0.5 · **Prediction Status** Active / Unverified<br>
 > **Primary Theoretical Basis** Corollary IV (C04-AI-IER) · **Related Theoretical Foundations** Corollaries I, II, V, VIII, and IX<br>
-> [中文](./PA-15-EIC-Driven-Embodied-Exploration-CN.md) · [Archive index](./Prediction%20Archive%20Index.md#pa-15) · [Original v0.4](https://github.com/jacob-sha/IEH-predictions/blob/720faca44ff03d7b8ba0f4e60c408714f2ef3d4f/PA-15-EIC-Driven-Embodied-Exploration-EN.md) · EIC in the filename is a historical label.
+> [中文](./PA-15-Intrinsic-Motivation-for-Scientific-Exploration-CN.md) · [Archive index](./Prediction%20Archive%20Index.md#pa-15) · [Original v0.4](https://github.com/jacob-sha/IEH-predictions/blob/720faca44ff03d7b8ba0f4e60c408714f2ef3d4f/PA-15-EIC-Driven-Embodied-Exploration-EN.md)
 
 ## I. The Question
 
