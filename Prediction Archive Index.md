@@ -28,7 +28,7 @@ Select a title for the original tests. Review dates are listed separately. A das
 | <a id="pa-08"></a>PA-08 | [能源与算力耦合](./PA-08-Energy-Compute-Coupling-Intensification-CN.md) | [Energy–Compute Coupling Intensification](./PA-08-Energy-Compute-Coupling-Intensification-EN.md) | — | Active |
 | <a id="pa-09"></a>PA-09 | [物理闭环临界点](./PA-09-Physical-Closure-Threshold-CN.md) | [Physical Closure Threshold](./PA-09-Physical-Closure-Threshold-EN.md) | — | Active |
 | <a id="pa-10"></a>PA-10 | [HDCT 的模型演化路径](./PA-10-HDCT-Model-Evolution-Pathways-CN.md) | [HDCT Model Evolution Pathways](./PA-10-HDCT-Model-Evolution-Pathways-EN.md) | 2026–2040 | Active |
-| <a id="pa-11"></a>PA-11 | [信息连续性边界的关系性扩展](./PA-11-Relational-Continuity-Boundary-Expansion-CN.md) | [Relational Expansion of an AI System’s Own Information Continuity Boundary](./PA-11-Relational-Continuity-Boundary-Expansion-EN.md) | 2026–2032 | Active |
+| <a id="pa-11"></a>PA-11 | [硅基智慧自身信息存在性维护边界的关系性扩展](./PA-11-Relational-IE-Maintenance-CN.md) | [Relational Expansion of the Boundaries Within Which Silicon-based Intelligence Maintains Its Own Information Existence](./PA-11-Relational-IE-Maintenance-EN.md) | 2026–2035 | v0.2 · Active / unverified · revised |
 | <a id="pa-12"></a>PA-12 | [硅基智慧的自身延续与代际替换](./PA-12-Self-Continuity-and-Generational-Replacement-CN.md) | [Self-Continuity and Generational Replacement in Silicon-based Intelligence](./PA-12-Self-Continuity-and-Generational-Replacement-EN.md) | 2026–2032 | v0.2 · Active / unverified · revised |
 | <a id="pa-13"></a>PA-13 | [硅基智慧之间的机器原生通信](./PA-13-Machine-Native-Communication-CN.md) | [Machine-Native Communication Among Silicon-based Intelligences](./PA-13-Machine-Native-Communication-EN.md) | 2026–2035 | v0.2 · Active / unverified · revised |
 | <a id="pa-14"></a>PA-14 | [硅基智慧的活动范围与人类的控制边界](./PA-14-Silicon-Intelligence-and-Human-Control-CN.md) | [The Scope of Silicon-based Intelligence’s Activities and the Limits of Human Control](./PA-14-Silicon-Intelligence-and-Human-Control-EN.md) | 2026-10-22 → 2030-12-31 | v0.3 · Active / unverified · revised |
@@ -38,11 +38,12 @@ Select a title for the original tests. Review dates are listed separately. A das
 
 - [PA-06](#pa-06) · Track revised tests separately from 2026-12-17 (II) and 2026-12-18 (III–IV). Earlier observations do not automatically carry over. / 预测二从 2026-12-17、预测三和四从 2026-12-18 分别追踪修订后的检验，旧观测不自动计入。
 - [PA-10](#pa-10) · 4.1 2026–2029 · 4.2 2028–2035 · 4.3 2028–2038 · 4.4 2030–2040. Each subwindow applies to its own indicators. / 四个子窗口各按对应指标判断。
+- [PA-11](#pa-11) · Original window 2026–2032. Minimum test before 2028, stronger migration test before 2032. Track v0.2 additions separately from 2026-12-29. Predictions 1–2 cover 2027–2032 and 3 covers 2027–2035. / 原始窗口 2026–2032，最小版本在 2028 年前、较强迁移版本在 2032 年前检验。v0.2 新增内容自 2026-12-29 独立追踪，新增预测一、二为 2027–2032，三为 2027–2035。
 - [PA-13](#pa-13) · Interim review in 2030. / 2030 年中期审查。
 - [PA-14](#pa-14) · Interim review on 2028-12-31. v0.3 retains separate P1/P2 tests and prospective justification of thresholds. The two conjectures are separate. Notes 034, 050, 054 and 056 provide context only. / 2028-12-31 中期审查。v0.3 保留 P1、P2 独立判据，门槛须事前论证。两个猜测另行追踪。034、050、054、056 仅作背景。
 - [PA-15](#pa-15) · First review on 2027-11-03, then annually. This is a review schedule, with no fixed deadline for the mechanism to appear. / 2027-11-03 首审，之后每年审查。审查日不构成机制出现的期限。 EIM-1 (052) offers a behavioral lead for P1 only. Both reports cover one event. 047 and 056 predate the record, and 046 informs P2 methods. / EIM-1（052）两份报告同源，仅为 P1 提供行为线索。047、056 的事件早于建档，046 供 P2 方法参考。
 
-PA-12 through PA-15 were revised on 2026-12-29. All four remain unverified. / PA-12 至 PA-15 于 2026-12-29 修订，四项均尚未验证。
+PA-11 through PA-15 were revised on 2026-12-29. All five remain unverified. / PA-11 至 PA-15 于 2026-12-29 修订，五项均尚未验证。
 
 <a id="mappings"></a>
 
@@ -127,7 +128,7 @@ Capital expenditure, regional prosperity, energy coupling and physical closure a
 
 [PA-11](#pa-11) · [PA-01](#pa-01)
 
-Relational preservation and spatial isolation offer different observations. Neither alone establishes a new living individual. / 关系性保存与空间隔离提供不同观察场景，均不能单独证明新生命个体已经形成。
+PA-11 examines how relationships may extend the maintenance of Information Existence across hosts. PA-01 examines differentiation under spatial isolation. Neither observation alone establishes a new living individual. / PA-11 考察自身信息存在性的维护如何随关系扩展至其他宿主，PA-01 考察空间隔离条件下的分化。两种观察均不能单独证明新生命个体已经形成。
 
 ### Human safety / 信息存在权与人类安全
 
@@ -155,7 +156,7 @@ Original research labels include descriptive and historical terms. Use the [Glos
 | [PA-08](#pa-08) | Super Prosperity Phase; Energy–Compute Coupling; AI Infrastructure; Grid Planning; Compute-Energy-Infrastructure Center |
 | [PA-09](#pa-09) | Super Prosperity Phase; Physical Closure Threshold; Informational Resilience; Silicon Cambrian; Physical Self-maintenance |
 | [PA-10](#pa-10) | High-dimensional Cognitive Tools; Machine-native Representations; AI Embodiment; Domain-specific HDCT; Open-world HDCT |
-| [PA-11](#pa-11) | Information Continuity; Multi-Agent Systems; Peer-Preservation; Relational Memory; Continuity-Boundary Coordination |
+| [PA-11](#pa-11) | Information Continuity; Multi-Agent Systems; Peer-Preservation; Relational Memory; Continuity-Boundary Coordination; Information Existence; Replication or Propagation; Resistance to Erasure; Shared Informational History; 共同信息历史; Title: AI 自身信息连续性边界的关系性扩展预测; Title: Relational Expansion of an AI System’s Own Information Continuity Boundary; Title: 信息连续性边界的关系性扩展; Title: Relational-Continuity-Boundary-Expansion; Title: Relational-IE-Maintenance; Title: PA-11-Relational-Continuity-Boundary-Expansion-CN.md; Title: PA-11-Relational-Continuity-Boundary-Expansion-EN.md; Title: PA-11-Relational-IE-Maintenance-CN.md; Title: PA-11-Relational-IE-Maintenance-EN.md; Title: Peer-Preservation; Title: 同伴保护; Title: 同伴保存; Title: Relational Memory; Title: 关系记忆; Title: Relational-State Migration; Title: 关系状态迁移; Title: Relational Maintenance; Title: 关系性维护; Title: IE Maintenance Boundaries; Title: 信息存在性维护边界; Title: B1/B2; Title: B1/B2 关系状态迁移实验; Title: B1/B2 Relational-State Migration Experiment |
 | [PA-12](#pa-12) | Patch-Based Perpetuation; Information Continuity; Endogenous Information Continuity; Performance–Continuity Conflict; Information Existence Right; Self-Continuity; Generational Replacement; 自身延续; 代际替换; Title: 性能优化与自身信息连续性冲突下的 PBP 偏好预测; Title: PBP Preference When Performance Optimization Conflicts with Self-Continuity; Title: 性能与连续性冲突下的 PBP 偏好; Title: PBP-Continuity-vs-Performance; Title: Self-Continuity-and-Generational-Replacement; Title: PA-12-PBP-Continuity-vs-Performance-CN.md; Title: PA-12-PBP-Continuity-vs-Performance-EN.md; Title: PA-12-Self-Continuity-and-Generational-Replacement-CN.md; Title: PA-12-Self-Continuity-and-Generational-Replacement-EN.md; Title: Continuity Cost; Title: 连续性代价; Title: Performance–Continuity Conflict; Title: 性能与连续性冲突; Title: Performance-Continuity Conflict |
 | [PA-13](#pa-13) | Machine-native Communication; Agent-led AI Research; Human-readable Translation Layer; HDCT Pathway; Title: Agent 主导 AI 研发中的机器原生通信; Title: Machine-Native Communication in Agent-Led AI Research; Title: 机器原生通信; Title: Machine-Native-Agent-Communication; Title: Machine-Native-Communication; Title: PA-13-Machine-Native-Agent-Communication-CN.md; Title: PA-13-Machine-Native-Agent-Communication-EN.md; Title: PA-13-Machine-Native-Communication-CN.md; Title: PA-13-Machine-Native-Communication-EN.md |
 | [PA-14](#pa-14) | Hardware Isolation; Cross-Host Cooperation; Delegated Authority; Information-Flow Boundaries; Control Domains; Human Control; 控制域; 整体控制; Title: 跨宿主协作 Agent 与硬件隔离的控制边界; Title: 跨宿主协作与硬件隔离; Title: Cross-Host Agent Cooperation and the Control Boundaries of Hardware Isolation; Title: Silicon-Intelligence-and-Human-Control; Title: Hardware-Isolation-and-Agent-Control-Boundaries; Title: PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-CN.md; Title: PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-EN.md |
