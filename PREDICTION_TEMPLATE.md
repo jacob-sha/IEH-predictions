@@ -18,6 +18,8 @@ Follow PA-15’s reasoning at the scale the subject needs. Keep the author’s s
 
 参照 PA-15 的推演顺序，篇幅与分节随问题而定。保留原稿中有表现力的文字，意思紧密的几句话合成一个短段。现行解释采用最新术语，原始命题保留当时的用语并注明时间。
 
+[Length and paragraphs / 篇幅与分段](./PREDICTION_MAPPING_POLICY.md#prose) · Keep the opening short. Before delivery, cut repetition, join sentence fragments into coherent paragraphs and split dense passages. / 开头简短，交付前删去重复论述，围绕同一意思合并零碎短段，按推理层次拆分过长段落。
+
 | Section / 章节 | What the reader needs | 每节解决的问题 |
 |---|---|---|
 | I · 问题 | Open with the observation or puzzle. State the insight early. | 从现象或疑问切入，尽早点明最有价值的思想。 |

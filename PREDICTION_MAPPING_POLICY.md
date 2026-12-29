@@ -140,6 +140,16 @@ Give each prediction a title that conveys the central idea. A scene, an observat
 
 题名直接点明核心思想。可以从故事、现象或问题写起，把最有价值的见解放在前面，顺着问题展开推演，落到可以检验的预测。每篇档案都应当让读者独立读懂，也便于研究者逐项复核。
 
+<a id="prose"></a>
+
+### Length and paragraphs / 篇幅与分段
+
+Apply these rules from the first draft through final review in both languages, including drafts shown in chat. / 中英文新增、修订和续接均适用，从对话初稿到定稿逐次检查。
+
+- **Focus / 聚焦** — Open directly with the question or one brief example. Develop each point where it belongs. Cut repeated questions, background, conclusions and summaries that duplicate tables. / 开头用一个问题或简短实例直入主题，避免散文化铺陈和连续设问。每个论点在最合适的地方讲清，删去重复背景、结论和照抄表格的复述。
+- **Paragraphs / 分段** — Keep related sentences together around one idea. Break long paragraphs at a change in reasoning. Avoid routine one-sentence paragraphs and excessive subheadings. Let a key prediction or definition stand alone when useful. / 一段集中讲一个核心意思，把意思相近、推理相连的几句话合成一段。段落过长时在推理转折处分开，避免一句一段和过密的小标题。关键预测或定义可按需独立成段。
+- **Review / 复读** — Read the draft for flow, merge fragments and split dense passages. Preserve the reasoning, qualifications, tests, counterevidence, citations, ratings, history and extraction headings. / 交付前通读，合并碎段、拆开长段。精简时保留必要推演、限定条件、判据、反证、出处、评级、历史和机器提取标题。
+
 <a id="workflow"></a>
 
 ## Revising one prediction / 单项预测协作流程
@@ -194,6 +204,7 @@ Keep the detailed source analysis in the main repository. Link the note and prim
 
 ## Integration and acceptance / 同步与验收
 
+- [ ] **Prose / 行文** — [Check length and paragraphs](#prose) in each language. / 逐语检查开头、重复论述、零碎分段及过长段落，确认精简未改变原意。
 - [ ] **Evidence / 证据** — [Coverage verified](#evidence-review), counterevidence considered, each claim assessed, bilingual progress and history reconciled. / 已核验全库覆盖，查找反证，逐项判断，同步双语进展与历史。
 - [ ] **Original record / 原始记录** — Compare the pair with the frozen version. Check all branches, populations, directions, thresholds, windows, exceptions and negative results. / 对照固定版本，核验分支、对象、方向、阈值、窗口、例外和负结果。
 - [ ] **Index / 索引** — Match the five-column entry, review note, forward and reverse mappings, research links and search terms. Check the paired filenames, stable ID, legacy anchors and fixed references. / 核对五列索引、复核说明、正反向映射、研究关联和检索词。一个编号对应两份语言档案，核对文件名、旧锚点和固定引用。
