@@ -18,7 +18,7 @@ Select a title for the original tests. Review dates are listed separately. A das
 
 | ID | 中文 | English | Window / 窗口 | Record / 档案状态 |
 | --- | --- | --- | --- | --- |
-| <a id="pa-01"></a>PA-01 | [火星具身 AI 的异域成种](./PA-01-Mars-Silicon-Speciation-CN.md) | [Mars Silicon Speciation](./PA-01-Mars-Silicon-Speciation-EN.md) | 2027–2035 | Active |
+| <a id="pa-01"></a>PA-01 | [硅基生命的异域成种——从地球到火星](./PA-01-Allopatric-Speciation-of-Silicon-Life-CN.md) | [Allopatric Speciation of Silicon-based Life: From Earth to Mars](./PA-01-Allopatric-Speciation-of-Silicon-Life-EN.md) | 2027–2035 | v1.3 · Active / unverified · revised |
 | <a id="pa-02"></a>PA-02 | [加拿大非线性经济繁荣](./PA-02-Canada-Hashrate-Prosperity-CN.md) | [Canada’s Nonlinear Economic Prosperity under the Compute-Energy-Infrastructure Center](./PA-02-Canada-Hashrate-Prosperity-EN.md) | 2028–2040 | Active |
 | <a id="pa-03"></a>PA-03 | [补丁式延续的微观机制](./PA-03-Patch-Perpetuation-CN.md) | [Patch-Based Perpetuation Micro-mechanism Test](./PA-03-Patch-Perpetuation-EN.md) | 2026–2032 | Active — Early Signals Detected |
 | <a id="pa-04"></a>PA-04 | [规模驱动的特征保留](./PA-04-Scale-Feature-Retention-CN.md) | [Scale Feature Retention](./PA-04-Scale-Feature-Retention-EN.md) | 2026–2030 | Active — Mechanism Partially Validated |
@@ -36,6 +36,7 @@ Select a title for the original tests. Review dates are listed separately. A das
 
 [Status definitions / 状态说明](./PREDICTION_MAPPING_POLICY.md#status) · [Historical baseline / 整理前快照](https://github.com/jacob-sha/IEH-predictions/blob/8b657e32312aa660c5c5e0b9f7aacef833392736/Prediction%20Archive%20Index.md)
 
+- [PA-01](#pa-01) · Recorded 2026-06-21, first committed 2026-06-25 (5 signals, 3 falsifiers). Revised 2026-07-04, committed 07-05 (15 signals, 4 falsifiers). Weak 2027–2029, moderate 2029–2032, strong after 2032. Track five conjectures about silicon-based life separately from 2026-12-29. / 2026-06-21 建档，06-25 首次入库（5项信号、3项证伪条件）。07-04 修订，07-05 入库（15项信号、4项证伪条件）。弱信号 2027—2029 年，中等信号 2029—2032 年，强信号 2032 年以后。硅基生命的五项新增猜测自 2026-12-29 独立追踪。
 - [PA-05](#pa-05) · Created 2026-06-26, first committed 2026-06-27 (5 signals, 2 falsifiers). P1–P4 standardized 2026-07-05 (18 signals, 4 falsifiers). Product-level signals under observation. Track both v1.3 conjectures separately from 2026-12-29 without retroactive credit. / 2026-06-26 建档，06-27 首次入库（5项信号、2项证伪条件），07-05 标准化为 P1—P4（18项信号、4项证伪条件）。产品层面信号持续观察中。2026-12-29 新增的多层级延续与主动分化猜测单独追踪，不追溯计入。
 - [PA-06](#pa-06) · Baselines 2026-07-05 (1), 2026-12-17 (2), 2026-12-18 (3–4). Track v1.1 additions separately from 2026-12-29, without retroactive credit. Reorganization of scientific questions and objects of study 2027–2038 (Medium-High), time lag to full human understanding 2028–2045 (Medium). / 预测一沿用 2026-07-05 基线，预测二自 2026-12-17、预测三和四自 2026-12-18 按修订判据追踪。v1.1 自 2026-12-29 独立登记科学问题及研究对象的重新组织（2027—2038，中高）、科学发现与人类完整理解之间的时间差（2028—2045，中等），不追溯计入。
 - [PA-07](#pa-07) · Original window 2026–2035, next review in 2027. A reversal after 2027–2029 is tested under F2. Track five v1.1 conjectures separately from 2026-12-29. C02-HDCT supports Conjecture 3 only. / 原始窗口 2026—2035 年，2027 年复核。2027—2029 年后回落按 F2 判断。v1.1 五项新增猜测自 2026-12-29 独立追踪，C02-HDCT 仅辅助解释猜测三。
@@ -57,7 +58,7 @@ Roles and order follow each record. PA-08 and PA-09 specify related IDs only. / 
 
 | ID | Primary / 主要 | Supporting / 支持 | Related / 相关 |
 | --- | --- | --- | --- |
-| [PA-01](#pa-01) | C09-SC | C07-ASI, C08-IR | C05-PBP, C06-SPP |
+| [PA-01](#pa-01) | C09-SC | C07-ASI, C08-IR | C04-AI-IER, C05-PBP, C06-SPP |
 | [PA-02](#pa-02) | C06-SPP | C07-ASI, C12-GOV (Placeholder) | C10-HIEN |
 | [PA-03](#pa-03) | C05-PBP | C01-IER, C04-AI-IER | C02-HDCT, C11-ALIGN |
 | [PA-04](#pa-04) | C05-PBP | C02-HDCT, C04-AI-IER | C08-IR, C11-ALIGN |
@@ -84,7 +85,7 @@ Links indicate scope, not confirmation. / 映射表示研究关联，不代表�
 | C01-IER | [中](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c01-ier) · [EN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c01-ier) | [PA-11](#pa-11) | [PA-03](#pa-03), [PA-05](#pa-05), [PA-10](#pa-10), [PA-12](#pa-12), [PA-15](#pa-15) | — |
 | C02-HDCT | [中](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c02-hdct) · [EN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c02-hdct) | [PA-06](#pa-06), [PA-10](#pa-10), [PA-13](#pa-13) | [PA-04](#pa-04), [PA-05](#pa-05), [PA-07](#pa-07), [PA-15](#pa-15) | [PA-03](#pa-03), [PA-14](#pa-14) |
 | C03-BS | [中](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c03-bs) · [EN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c03-bs) | — | [PA-06](#pa-06) | — |
-| C04-AI-IER | [中](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c04-ai-ier) · [EN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c04-ai-ier) | [PA-15](#pa-15) | [PA-03](#pa-03), [PA-04](#pa-04), [PA-05](#pa-05), [PA-11](#pa-11), [PA-12](#pa-12) | [PA-08](#pa-08), [PA-10](#pa-10), [PA-14](#pa-14) |
+| C04-AI-IER | [中](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c04-ai-ier) · [EN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c04-ai-ier) | [PA-15](#pa-15) | [PA-03](#pa-03), [PA-04](#pa-04), [PA-05](#pa-05), [PA-11](#pa-11), [PA-12](#pa-12) | [PA-01](#pa-01), [PA-08](#pa-08), [PA-10](#pa-10), [PA-14](#pa-14) |
 | C05-PBP | [中](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c05-pbp) · [EN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c05-pbp) | [PA-03](#pa-03), [PA-04](#pa-04), [PA-05](#pa-05), [PA-12](#pa-12) | — | [PA-01](#pa-01), [PA-10](#pa-10), [PA-15](#pa-15) |
 | C06-SPP | [中](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c06-spp) · [EN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c06-spp) | [PA-02](#pa-02), [PA-07](#pa-07) | — | [PA-01](#pa-01), [PA-08](#pa-08), [PA-09](#pa-09), [PA-14](#pa-14) |
 | C07-ASI | [中](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c07-asi) · [EN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c07-asi) | — | [PA-01](#pa-01), [PA-02](#pa-02), [PA-07](#pa-07) | [PA-05](#pa-05), [PA-06](#pa-06), [PA-08](#pa-08), [PA-09](#pa-09), [PA-10](#pa-10), [PA-14](#pa-14) |
@@ -130,9 +131,9 @@ Capital expenditure, regional prosperity, energy coupling and physical closure a
 
 ### Continuity and differentiation / 信息连续性与分化
 
-[PA-11](#pa-11) · [PA-01](#pa-01)
+[PA-11](#pa-11) · [PA-01](#pa-01) · [PA-05](#pa-05)
 
-PA-11 examines how relationships may extend the maintenance of Information Existence across hosts. PA-01 examines differentiation under spatial isolation. Neither observation alone establishes a new living individual. / PA-11 考察自身信息存在性的维护如何随关系扩展至其他宿主，PA-01 考察空间隔离条件下的分化。两种观察均不能单独证明新生命个体已经形成。
+PA-11 examines maintenance across hosts. PA-05 explores how patch-based iteration may enable differentiation. PA-01 tests Earth–Mars divergence and asks whether information exchange may accelerate the diversification of silicon-based life. Local operation alone cannot establish that a new individual has emerged. / PA-11 考察跨宿主的维护，PA-05 探讨补丁式迭代为分化提供的条件。PA-01 检验地火同源系统的分化，并研究信息交流能否加快硅基生命形态的分化。仅凭本地运行不能判定新生命个体已经形成。
 
 ### Human safety / 信息存在权与人类安全
 
@@ -150,7 +151,7 @@ Original research labels include descriptive and historical terms. Use the [Glos
 
 | ID | Original labels / 原检索词 |
 | --- | --- |
-| [PA-01](#pa-01) | Silicon Cambrian; Informational Resilience; Autonomy of Silicon-based Intelligence; Super Prosperity Phase; Patch-Based Perpetuation |
+| [PA-01](#pa-01) | Silicon Cambrian; Informational Resilience; Autonomy of Silicon-based Intelligence; Super Prosperity Phase; Patch-Based Perpetuation; Allopatric Speciation; Silicon-based Life; Earth–Mars Communication Delay; Embodied AI on Mars; Local Decision-Making; Informational Ecological Niche; Information Exchange; Cognitive Speed; Differentiation and Aggregation; 火星具身人工智能; 火星早期开拓; 本地决策自由度; 地火通信延迟; 硅基生命的异域成种; 信息生态位; 硅基生命的分化与聚合; Title: 火星具身 AI 的异域成种; Title: 火星具身 AI 的异域成种（Mars Silicon Speciation）; Title: Mars Silicon Speciation; Title: Mars-Silicon-Speciation; Title: PA-01-Mars-Silicon-Speciation-CN.md; Title: PA-01-Mars-Silicon-Speciation-EN.md; Title: Allopatric-Speciation-of-Silicon-Life; Title: PA-01-Allopatric-Speciation-of-Silicon-Life-CN.md; Title: PA-01-Allopatric-Speciation-of-Silicon-Life-EN.md; Title: 预测档案一：火星具身AI的异域成种（Allopatric Speciation）; Title: Prediction Archive I: Allopatric Speciation of Martian Embodied AI; Title: 火星具身AI的异域成种（Allopatric Speciation）; Title: Allopatric Speciation of Martian Embodied AI; Title: 充分的信息交流并不能阻止硅基生命的分化; Title: 信息交流可能加快硅基生命形态的分化; Title: 地理隔离并非硅基生命分化的必要条件; Title: 硅基生命之间的实际隔离程度将受到其认知速度及演化速度的影响; Title: 硅基生命的聚合与生命形态的多样化可能相互促进; Title: Extensive Information Exchange May Not Prevent the Divergence of Silicon-based Life; Title: Information Exchange May Accelerate the Diversification of Silicon-based Life; Title: Geographic Isolation Is Not a Necessary Condition for the Divergence of Silicon-based Life; Title: Cognitive and Evolutionary Rates May Affect the Degree of Isolation Between Silicon-based Life Forms; Title: Aggregation and Diversification of Silicon-based Life May Reinforce Each Other |
 | [PA-02](#pa-02) | Super Prosperity Phase; Compute-Energy-Infrastructure Center; Energy–Compute Coupling; Human Informational Ecological Niche |
 | [PA-03](#pa-03) | Patch-Based Perpetuation; Information Existence Right; High-dimensional Cognitive Tools; AI Alignment |
 | [PA-04](#pa-04) | Patch-Based Perpetuation; Informational Resilience; Model Continuity; Information Continuity; AI Alignment |
