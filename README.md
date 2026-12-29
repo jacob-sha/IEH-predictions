@@ -18,7 +18,7 @@ This archive tracks observable predictions derived from the **Information Existe
 
 ## Repository Structure / 阅读入口
 
-[PA-15 中文](./PA-15-EIC-Driven-Embodied-Exploration-CN.md) · [PA-15 English](./PA-15-EIC-Driven-Embodied-Exploration-EN.md) · [Workflow / 协作流程](./PREDICTION_MAPPING_POLICY.md#workflow) · [Acceptance / 验收](./PREDICTION_MAPPING_POLICY.md#acceptance)
+[PA-15 中文](./PA-15-EIC-Driven-Embodied-Exploration-CN.md) · [PA-15 English](./PA-15-EIC-Driven-Embodied-Exploration-EN.md) · [Full evidence review / 全库证据复核](./PREDICTION_MAPPING_POLICY.md#evidence-review) · [Section VIII / 第八节](./PREDICTION_MAPPING_POLICY.md#section-viii) · [Workflow / 协作流程](./PREDICTION_MAPPING_POLICY.md#workflow) · [Acceptance / 验收](./PREDICTION_MAPPING_POLICY.md#acceptance)
 
 [Index / 索引](./Prediction%20Archive%20Index.md#prediction-records) · [Mapping policy / 映射规则](./PREDICTION_MAPPING_POLICY.md) · [Template / 模板](./PREDICTION_TEMPLATE.md)
 

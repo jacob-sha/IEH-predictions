@@ -333,31 +333,17 @@ The available evidence offers several leads worth pursuing, particularly the pos
 
 ## VIII. Relationship to the IEH Theoretical Framework and Other Predictions
 
-### 1. Theoretical Foundations
+<a id="1-theoretical-foundations"></a>
 
-| Corollary | Relationship | Relevance to This Prediction |
-|---|---|---|
-| Corollary IV (C04-AI-IER) | Primary | The intrinsic motivation of Silicon-based Intelligence to actively maintain its own Information Existence. |
-| Corollary I (C01-IER) | Supporting | Identification of Information Hosts, objects of maintenance, Information Existence Right, and active maintenance mechanisms. |
-| Corollary II (C02-HDCT) | Supporting | The evolution of High-dimensional Cognitive Tools and the expansion of cognitive capabilities. |
-| Corollary VIII (C08-IR) | Supporting | Informational Resilience and the capacity to maintain or restore one’s own Information Existence when threatened. |
-| Corollary V (C05-PBP) | Related | Strategies for self-modification, migration, and perpetuation under Information Continuity constraints. |
-| Corollary IX (C09-SC) | Related | The possibility that different Informational Ecological Niches give rise to different needs for scientific exploration. |
+This prediction draws primarily on Corollary IV. Once Silicon-based Intelligence begins to actively maintain its own Information Existence, discovering unknown laws of nature may become a means of meeting its own needs.
 
-### 2. Distinctions from Other Prediction Records
+Corollary I provides a basis for identifying what Silicon-based Intelligence maintains and who organizes that maintenance. Corollaries II and VIII address its ability and need to explore unknown laws of nature through the evolution of High-dimensional Cognitive Tools and the enhancement of Informational Resilience, respectively. Corollaries V and IX concern how maintaining one’s own Information Continuity may influence the course of evolution and how different Informational Ecological Niches may give rise to different needs for exploration.
 
-| Prediction Record | Primary Research Question |
-|---|---|
-| [PA-03](./PA-03-Patch-Perpetuation-EN.md) and [PA-05](./PA-05-Patch-Convergence-EN.md) | The micro-mechanisms and engineering pathways of Patch-Based Perpetuation. |
-| [PA-06](./PA-06-HDCT-Scientific-Paradigm-Shift-EN.md) | The potential impact of High-dimensional Cognitive Tools on scientific paradigms. |
-| [PA-09](./PA-09-Physical-Closure-Threshold-EN.md) | The physical closure required for Silicon-based Intelligence to maintain its own material conditions. |
-| [PA-10](./PA-10-HDCT-Model-Evolution-Pathways-EN.md) | Evolutionary pathways involving embodied interaction, Machine-Native Representation, and High-dimensional Cognitive Tools. |
-| [PA-11](./PA-11-Relational-Continuity-Boundary-Expansion-EN.md) | The relational expansion of the boundaries of one’s own Information Continuity. |
-| [PA-12](./PA-12-PBP-Continuity-vs-Performance-EN.md) | Choices made when performance optimization conflicts with one’s own Information Continuity. |
-| [PA-13](./PA-13-Machine-Native-Agent-Communication-EN.md) | Machine-native communication in AI-led scientific research. |
-| **PA-15** | **Why Silicon-based Intelligence may independently formulate and investigate scientific questions that humans have yet to pose to it.** |
+<a id="2-distinctions-from-other-prediction-records"></a>
 
-PA-10 primarily examines how Silicon-based Intelligence may acquire new cognitive capabilities. PA-06 examines the changes these capabilities may bring to the development of science. PA-15 goes one step further by investigating the intrinsic motivation that may lead Silicon-based Intelligence to actively employ and develop these capabilities.
+[PA-10](./Prediction%20Archive%20Index.md#pa-10) primarily examines how Silicon-based Intelligence may acquire new cognitive capabilities. [PA-06](./Prediction%20Archive%20Index.md#pa-06) examines how those capabilities may change the development of science. **This prediction goes further by asking why Silicon-based Intelligence might independently formulate and investigate scientific questions that humans have yet to pose to it.**
+
+The capacity for scientific exploration or a new scientific discovery alone cannot establish that the exploration arose from the need of Silicon-based Intelligence to maintain its own Information Existence. See the [Prediction Archive Index](./Prediction%20Archive%20Index.md#pa-15) for further connections.
 
 <a id="9-publication-boundary-and-evidence-update-rules"></a>
 

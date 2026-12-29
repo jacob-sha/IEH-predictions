@@ -10,6 +10,10 @@ Use `PA-XX` for a prediction and the registry ID for a corollary. Keep both IDs 
 
 预测按 `PA-XX` 编号，推论采用主仓登记的稳定 ID。翻译与修订保留编号和文件名。一项预测可以关联多个推论，映射本身不表示证据强度。
 
+For new files use one short English stem in both languages, with `-CN.md` and `-EN.md`. Show the full title in the reader’s language. For a retitle, keep published links and add a current English search alias and both earlier titles to the index as separate `Title: …` entries. Quote the title from the record, never infer the claim from the path.
+
+新增档案共用简短英文文件名主体，以 `-CN.md`、`-EN.md` 区分语种。引用时显示对应语种的完整题名。改题保留已发布路径，在索引中分别以 `Title: …` 收录现行英文检索简称与中英文旧题。题名以档案为准，不从历史路径推断命题。
+
 | Field | Meaning |
 |---|---|
 | `primary_corollaries` | The corollary most directly tested, illustrated, or predicted by the document. |
@@ -69,6 +73,23 @@ Keep earlier wording in historical passages. PA-02 and PA-07–09 explain the ea
 
 Examples / 示例：PA-12 `primary_extension_of` PA-03 · PA-13 `refines` PA-10 · PA-15 `overlaps_with` PA-06 and PA-12.
 
+<a id="section-viii"></a>
+
+## Section VIII · Theory and related predictions / 第八节 · 理论依据与预测关联
+
+Apply this guidance when revising PA-13 through PA-01, revisiting PA-14 or PA-15, or adding a record. Follow [PA-14 中文](./Prediction%20Archive%20Index.md#pa-14) and [PA-15 English](./Prediction%20Archive%20Index.md#pa-15) for examples. Keep the equivalent discussion in a different section if the structure warrants it.
+
+本轮由 PA-13 至 PA-01 逐篇修订，今后重审或新增预测同样适用。参照 PA-14、PA-15 第八节。各篇结构可灵活调整，以下内容放在承担同一功能的章节即可。
+
+1. **Basis / 理论依据** — Identify the main corollary and the inference it supports. Briefly distinguish supporting theory, limits of applicability and later conjectures. / 先说明主要推论如何引出本篇命题，再简述支持依据、适用边界及新增猜测的理论来源。
+2. **Contribution / 独立增量** — In a few connected paragraphs, identify this record’s distinct question and what the same observation cannot establish. Cite only essential neighbors by stable PA ID using the index anchors. / 用几个短段说清本篇独立研究什么、共用的观察不能证明什么。只点明必要的相邻预测，以稳定编号链接索引锚点。尚未审定的相邻稿仅依据现有记录，不预判修订结果。
+3. **Maintenance / 集中维护** — Keep full titles, filenames, mapping tables and changing assessments in their canonical records, metadata and index. Preserve documented relations even when shortening the text. Regenerate machine data from sources. / 完整题名、文件名、映射表和动态评价在对应档案、元数据及索引中维护。正文不逐篇复述其他预测的机制、判据或进度。删减表格时保留已记录的关系，机器数据从源文件生成。
+4. **Review / 复核** — Check paragraph alignment, roles, bidirectional mappings, anchors and the distinction between original tests and later interpretation. Keep the original scope, strength, windows, evidence ratings and history. / 逐段核对双语、角色、正反向映射、链接及原始判据与后续解释的界限。保留原范围、力度、窗口、证据评级和历史。本篇之外的问题留待交叉审查。
+
+After the first 15 revisions, review all 15 together for overlap and gaps, terminology and stages, shared evidence, cross-repository references, retrieval and readability. Record proposed substantive changes separately for author review. For future records repeat the relevant checks on affected links.
+
+PA-01 至 PA-15 全部修订完毕后统一交叉审查，检查独立性与覆盖缺口、术语及阶段、同源证据、跨仓引用、双语阅读及检索。实质性调整另列作者审阅。以后新增档案时复核受影响的关联。
+
 <a id="status"></a>
 
 ## Prediction status / 预测状态
@@ -115,7 +136,7 @@ Give each prediction a title that conveys the central idea. A scene, an observat
 
 ## Revising one prediction / 单项预测协作流程
 
-[PA-15 中文](./PA-15-EIC-Driven-Embodied-Exploration-CN.md) · [PA-15 English](./PA-15-EIC-Driven-Embodied-Exploration-EN.md) · [Writing template / 写作模板](./PREDICTION_TEMPLATE.md#structure) · [Acceptance / 验收](#acceptance)
+[Full evidence review / 全库证据复核](./PREDICTION_MAPPING_POLICY.md#evidence-review) · [Section VIII / 第八节](./PREDICTION_MAPPING_POLICY.md#section-viii) · [PA-15 中文](./PA-15-EIC-Driven-Embodied-Exploration-CN.md) · [PA-15 English](./PA-15-EIC-Driven-Embodied-Exploration-EN.md) · [Writing template / 写作模板](./PREDICTION_TEMPLATE.md#structure) · [Acceptance / 验收](#acceptance)
 
 Use PA-15 v0.5 as an editorial example. Keep each prediction’s own hypothesis, strength, tests and time frame. Work on one ID at a time. Resume at the last approved step and follow the author’s current instructions.
 
@@ -124,11 +145,11 @@ Use PA-15 v0.5 as an editorial example. Keep each prediction’s own hypothesis,
 | Step / 步骤 | Work and review point | 工作及审阅节点 |
 |---|---|---|
 | 1 · Baseline / 原稿 | Read both editions, the index, revision history and fixed snapshots. Record both repositories’ HEADs and outstanding changes. Identify the original claim and what must be preserved. | 通读两语原档、索引、修订记录及固定快照。记录双仓基线与未提交改动，列出原始命题和保留项。 |
-| 2 · Analysis / 审校 | Check the thesis, relevant corollaries, Glossary, map, registry and neighboring predictions. Present valuable passages, gaps, repeated reasoning, title options and proposed changes before rewriting. | 对照立论、相关推论、术语表、理论地图、推论注册表和相邻预测。先列原稿亮点、逻辑缺口、重复论述、题名及修改建议。 |
-| 3 · Chinese / 中文 | Discuss the reasoning first. Present the full Chinese draft for review, then revise only the agreed passages. Recheck distinctions, uncertainty and testability before approval. | 先推敲核心思想，再在对话中给出中文全文。此后只改议定部分，复核概念、推断力度及可证伪性，由作者定稿。 |
-| 4 · English / 英文 | Translate the approved text paragraph by paragraph. Match terminology, headings, tables, qualifiers, dates and decision rules. | 依据中文定稿给出英文全文，逐段核对术语、标题、表格、限定词、日期和判据。 |
-| 5 · Evidence / 证据 | Review the full evidence collection and both matrices. Revisit primary sources, including adverse findings. Propose a revised progress section and a verdict for each claim. | 遍查既有笔记及双语矩阵，回溯原始来源，主动寻找反证。逐项说明证据增量和判断，给出证据与研究进展修订稿。 |
-| 6 · Reconcile / 合稿 | After author review, mirror the approved evidence changes in both editions and both revision logs. Report any proposed change to criteria or rating separately. | 作者审定证据补充后，同步两语正文及修订记录。任何判据或评级变化单列审议，不能随润色带入。 |
+| 2 · Full evidence review / 全库复核 | [Read every note and both matrices](#evidence-review). Trace relevant primary sources, conflicting observations and shared events. | [全库复核](#evidence-review)，逐项查找正反材料、原始来源及同源事件，首份全文前完成。 |
+| 3 · Analysis / 审校 | Compare the theory, Glossary, map, registry and neighboring predictions. Report strengths, gaps, title options and evidence by claim, including missing tests. | 对照理论、术语、地图、登记表及相邻预测。初审同时报告原稿亮点、逻辑问题、题名建议、证据增量及尚缺检验。 |
+| 4 · Chinese / 中文 | Discuss the argument and present a full Chinese draft including Section VII and the review log. Revise agreed passages for approval. | 推敲论点后给出含第七节证据进展及复核记录的中文全文，只改议定部分，由作者定稿。 |
+| 5 · English / 英文 | Translate the approved draft paragraph by paragraph. Match terms, tables, qualifiers, dates, criteria and evidence. | 依据中文定稿逐段核对英文术语、表格、限定词、日期、判据及证据。 |
+| 6 · Reconcile / 合稿 | Check for new or revised sources and changes in claim scope. Reassess affected findings before approval. Reconcile Sections VII and X in both editions. Submit rating or criteria proposals separately. | 定稿前复查新增、修订材料和命题变化，补查受影响部分。同步两语第七、十节。判据及评级变更单列审议。 |
 | 7 · Integration / 同步 | Once authorized, replace only the selected pair. Update the index, cross-references and retrieval inputs. Run the checks below and report exceptions. | 获准后只替换目标档案，更新索引、关联及检索入口。按下列清单验收，列明未通过或未执行的检查。 |
 | 8 · Delivery / 交付 | Commit only as authorized. Give each repository a clear summary and description. Report commits, local status, remaining changes and the next review point. | 按授权分别提交。摘要点明编号和核心变化，详细说明理由、证据增量、保持不变的判据及验收结果。报告提交号、本地状态、遗留改动和下一断点。 |
 
@@ -139,6 +160,15 @@ Approval of text alone does not authorize repository edits. A local commit does 
 <a id="evidence-review"></a>
 
 ## Evidence review / 证据复核
+
+**Required on every initial review, substantive revision and new prediction, regardless of language.** On resumption, verify the previous coverage and source revision. Reuse documented checks for unchanged inputs and claims. If coverage is missing or cannot be verified, run the full review.
+
+**每篇初审、实质性修订及新增预测均主动执行，不分语种。** 续接时先核对上次覆盖记录和来源版本。来源及命题未变且有可核验记录的部分可复用。覆盖不明或无法核验时重新全查。
+
+1. **Inventory / 清点** — In the sibling `Information-Existence-Hypothesis` repository, enumerate all current notes under `evidence-notes/`, reconcile with its README and read `IEH_EVIDENCE_MATRIX_ZH.md` and `IEH_EVIDENCE_MATRIX_EN.md`. Record date, HEAD, local differences, note count, IDs, omissions and matrix cutoffs. / 动态清点全部笔记并核对目录、双语矩阵。记录复核日、主仓提交、相关本地差异、实际篇数、编号、遗漏和矩阵截止日。不能写死篇数或以最大编号代替篇数。
+2. **Screen / 全文筛查** — Screen every note in full against each original claim and later conjecture. Use bilingual terms, aliases, mechanisms, outcomes and alternatives. Read candidates closely and check original sources, including successful safeguards and negative results. / 全文筛查所有笔记，覆盖中英文术语、新旧称谓、机制、结果和替代解释。不能只查标题、已有映射或原稿引用。精读相关笔记，回溯一手来源，主动查找削弱、反驳及防护有效的材料。
+3. **Assess / 判断** — Compare each finding with the original tests and dates below. Separate direct tests, mechanism clues, background and exclusions. Assess support, weakening, falsification or remaining uncertainty for each claim. Track later conjectures separately. / 逐项核对原始判据、时间和同源关系。区分直接检验、机制线索、背景及排除项，说明能否支持、削弱或证伪，尚缺哪些条件。新增猜测单列，原评级及历史不随编辑改写。
+4. **Report / 交付** — Give coverage and gaps in the initial report. In Section VII summarize material changes, counterevidence, note IDs, primary sources and limits. In Section X record the review date, scope and outcome, even if no new qualifying evidence emerged. Flag unavailable sources or language discrepancies. / 初审列出覆盖和缺项。第七节按命题写证据增量、反向结果、笔记编号、一手来源及局限。第十节记复核日期、范围和结论。无新增合格证据也须说明。来源不可核验或两语冲突应明确列出，不把未检验当作证伪。
 
 Compare the event or experimental period, first disclosure, prediction date, effective version and preregistration separately. Check whether the study measured the predicted object under the stated controls. Distinguish earlier background, overlapping research, later observations and direct prospective tests. Treat methods as methods. Record what would change the assessment.
 
@@ -156,10 +186,19 @@ Keep the detailed source analysis in the main repository. Link the note and prim
 
 ## Integration and acceptance / 同步与验收
 
+- [ ] **Evidence / 证据** — [Coverage verified](#evidence-review), counterevidence considered, each claim assessed, bilingual progress and history reconciled. / 已核验全库覆盖，查找反证，逐项判断，同步双语进展与历史。
 - [ ] **Original record / 原始记录** — Compare the pair with the frozen version. Check all branches, populations, directions, thresholds, windows, exceptions and negative results. / 对照固定版本，核验分支、对象、方向、阈值、窗口、例外和负结果。
 - [ ] **Index / 索引** — Match the five-column entry, review note, forward and reverse mappings, research links and search terms. Keep one ID, two files, existing paths and anchors. / 核对五列索引、复核说明、正反向映射、研究关联和检索词。一个编号对应两份语言档案，保留旧路径和锚点。
 - [ ] **Retrieval / 检索** — Query the ID, both titles, old titles and filenames. Inspect the returned claims, falsifiers and source lines. Test similar terms and invalid IDs. / 实测编号、双语新旧题名和文件名，检查命题、证伪条件与来源行。反测相近术语及无效编号。
 - [ ] **Scope / 范围** — Compare Git diffs, staged paths and unrelated changes. Confirm that other predictions, notes, historical assessments and release preparations remain intact. / 检查差异、暂存路径及原有改动，保护其他预测、笔记、历史评价和版本准备成果。
+
+### Current pass / 本轮范围
+
+Edit only the prediction archive during this pass. Treat the main repository as read-only, including approved theory, Glossary, matrices, notes, generated files and existing release preparations. Record pending main-index updates in the handoff. After all 15 records are reviewed, audit the set together and obtain separate authorization before synchronizing the main repository.
+
+本轮逐篇修订只写预测仓。主仓只读，冻结审定正文和 Glossary，保留矩阵、证据笔记、生成文件及版本准备改动。交接注明待同步项。全部 15 项审完后统一交叉审查，另获授权后再集中刷新主仓。
+
+### Deferred cross-repository checks / 后续跨仓验收
 
 Run the main repository’s [maintenance workflow](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/WORKFLOW.md) from its root. Use `python -B scripts/maintain_ieh.py plan` to inspect dependencies. For a pre-commit rehearsal, run `refresh --preview` followed by `audit --preview` in an isolated copy. These commands use the same script. A preview is local only.
 

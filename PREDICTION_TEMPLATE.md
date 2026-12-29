@@ -10,6 +10,8 @@
 
 ## From question to evidence / 从问题到证据
 
+[Full evidence review / 全库证据复核](./PREDICTION_MAPPING_POLICY.md#evidence-review) · Before drafting, screen all notes and both matrices. Report gaps even if no new evidence qualifies. / 起草前全查笔记与双语矩阵，未发现新增合格证据也要说明尚缺哪些检验。
+
 Follow PA-15’s reasoning at the scale the subject needs. Keep the author’s strongest passages. Group closely related sentences into short paragraphs. Use the current Glossary for the interpretation and identify the original wording and its date separately.
 
 参照 PA-15 的推演顺序，篇幅与分节随问题而定。保留原稿中有表现力的文字，意思紧密的几句话合成一个短段。现行解释采用最新术语，原始命题保留当时的用语并注明时间。
@@ -23,7 +25,7 @@ Follow PA-15’s reasoning at the scale the subject needs. Keep the author’s s
 | V · 验证 | Specify observable indicators, design, controls, thresholds, windows and exclusions for each claim. | 逐项说明观察指标、实验设计、对照、阈值、窗口和排除条件。 |
 | VI · 证伪 | Distinguish failed prerequisites, inconclusive tests, weakening results and refutation. | 分清前提未满足、结果未决、削弱与证伪，写明反证适用的分支。 |
 | VII · 进展 | Assess each claim against dated evidence and counterevidence. Identify what remains untested. | 逐项对照正反证据、同源关系和时间，给出当前判断及尚缺的检验。 |
-| VIII · 关联 | Explain the role of each corollary and what this prediction adds to related records. | 说明各推论的作用，与其他预测共享哪些观察、独立增量在哪里。 |
+| [Section VIII / 第八节](./PREDICTION_MAPPING_POLICY.md#section-viii) | Give the basis, distinct question and limits in short paragraphs. Link essential PA IDs through the index. | 简述理论依据、独立问题及结论边界。只链接必要的相邻编号，完整映射留在索引。 |
 | IX · 追踪 | Identify the next observation, review schedule and recording rules. | 交代后续观察、复核安排和证据记录方法。 |
 | X · 历史 | Append dated changes and link the fixed prior text. | 追加日期、版本、改动原因和未改判据，链接此前固定原文。 |
 
@@ -100,6 +102,8 @@ legacy_corollary_refs: []
 
 ## 七、证据与研究进展
 
+〔复核日期、来源版本、覆盖及缺项。逐项列正反证据、同源关系、当前判断及尚缺的检验。〕
+
 | 命题与版本 | 事件、首发与收录日期 | 观察与同源标识 | 原始来源与笔记 | 评价与局限 |
 |---|---|---|---|---|
 | | | | | |
@@ -109,6 +113,8 @@ legacy_corollary_refs: []
 ## 九、后续研究与证据记录原则
 
 ## 十、历史修订记录
+
+〔记录全库复核日期、范围和结果，包括无新增合格证据的情形。〕
 
 | 日期与版本 | 修改及理由 | 判据与生效时间 | 固定原文 |
 |---|---|---|---|
@@ -140,6 +146,8 @@ legacy_corollary_refs: []
 
 ## VII. Evidence and Research Progress
 
+[Review date, source revision, coverage and gaps. For each claim give evidence for and against, shared sources, assessment and missing tests.]
+
 | Claim and version | Event, disclosure and entry dates | Observation and shared event ID | Primary source and note | Assessment and limits |
 |---|---|---|---|---|
 | | | | | |
@@ -149,6 +157,8 @@ legacy_corollary_refs: []
 ## IX. Principles for Future Research and Evidence Documentation
 
 ## X. Revision History
+
+[Log the review date, scope and outcome even when no new evidence qualifies.]
 
 | Date and version | Change and reason | Criteria and effective date | Fixed original |
 |---|---|---|---|
