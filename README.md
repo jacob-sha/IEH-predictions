@@ -41,11 +41,11 @@ Start with the index to compare the observation windows and follow a theoretical
 
 索引列出观察安排和理论关联。判断一项预测是否得到支持，请查阅对应的原始档案。例如，基础设施投资、能源与算力耦合、物理自我维持是不同的观察对象，任何一项都不足以单独证明硅基智慧已经实现自治。
 
-**IEH v2.0 · In preparation / 准备中**
+**IEH Predictions Archive v2.0 · 2026-12-31 · DOI 10.5281/zenodo.25716336**
 
-This archive is preparing a companion snapshot for IEH v2.0. The index links both editions of each record. Synchronizing terminology and mappings leaves original dates, time windows, tests, evidence and prediction status intact.
+This archive accompanies IEH v2.0. The index links both editions of each record. Synchronizing terminology and mappings leaves original dates, time windows, tests, evidence and prediction status intact.
 
-本仓正在准备与 IEH v2.0 对应的独立档案快照。索引按编号收录每项预测的中英文档案。同步术语与映射不改变原始日期、时间窗口、验证与反证条件、证据记录或预测状态。
+本仓提供与 IEH v2.0 对应的独立档案快照。索引按编号收录每项预测的中英文档案。同步术语与映射不改变原始日期、时间窗口、验证与反证条件、证据记录或预测状态。
 
 </details>
 

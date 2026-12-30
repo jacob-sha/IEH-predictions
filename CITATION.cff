@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+date-released: 2026-12-31
+type: dataset
+message: "Cite the archive DOI and the individual prediction ID, language and version. ORCID https://orcid.org/0009-0002-0142-2048"
+title: "IEH Predictions Archive"
+version: "2.0"
+authors:
+  - family-names: Sha
+    given-names: Jacob
+    orcid: "https://orcid.org/0009-0002-0142-2048"
+doi: "10.5281/zenodo.25716336"
+license: CC-BY-4.0
+url: "https://github.com/jacob-sha/IEH-predictions"

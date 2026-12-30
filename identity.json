@@ -7,10 +7,18 @@
   },
   "archive": "IEH Predictions Archive",
   "source_commit": "ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6",
-  "doi": null,
+  "doi": "10.5281/zenodo.25716336",
   "license": "CC BY 4.0",
   "theory_url": {
     "zh": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md",
     "en": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md"
-  }
+  },
+  "archive_version": "2.0",
+  "relations": {
+    "IsSupplementTo": [
+      "10.5281/zenodo.25715447"
+    ]
+  },
+  "publication_date": "2026-12-31",
+  "status": "reserved-unpublished"
 }
