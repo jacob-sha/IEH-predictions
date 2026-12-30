@@ -8,6 +8,8 @@
 
 **观察窗口**　2026-10-22 – 2030-12-31
 
+**关键词**　人类控制、控制域、跨域交接、权限委托、人工智能安全
+
 [English](./PA-14-Silicon-Intelligence-and-Human-Control-EN.md) · [核心预测](#a3-core) · [证据](#a3-evidence) · [修订记录](#a3-history)
 
 <details>

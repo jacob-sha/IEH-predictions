@@ -108,5 +108,31 @@
       "",
       ""
     ]
+  },
+  "keywords": [
+    {
+      "zh": "高维认知工具",
+      "en": "High-dimensional Cognitive Tools"
+    },
+    {
+      "zh": "机器原生表示",
+      "en": "Machine-Native Representation"
+    },
+    {
+      "zh": "人工智能具身化",
+      "en": "AI Embodiment"
+    },
+    {
+      "zh": "领域型高维认知工具",
+      "en": "Domain-Specific HDCT"
+    },
+    {
+      "zh": "认知工具传承",
+      "en": "Cognitive Tool Transmission"
+    }
+  ],
+  "reader_question": {
+    "zh": "人工智能会创造自己的认知工具吗？",
+    "en": "Will AI develop its own cognitive tools?"
   }
 }

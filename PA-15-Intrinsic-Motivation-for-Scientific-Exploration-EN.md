@@ -10,6 +10,8 @@ Prediction record v0.5 · Active · Unverified
 
 First review on 2027-11-03, then annually.
 
+**Keywords**　Autonomous Scientific Exploration, Intrinsic Motivation, Unknown Laws of Nature, Information Existence, Scientific Theory Formation
+
 [中文](./PA-15-Intrinsic-Motivation-for-Scientific-Exploration-CN.md) · [Predictions](#a3-core) · [Evidence](#a3-evidence) · [History](#a3-history)
 
 <details>

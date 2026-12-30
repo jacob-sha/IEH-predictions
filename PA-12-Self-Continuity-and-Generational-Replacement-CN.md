@@ -11,6 +11,8 @@
 
 核心预测以形成内生信息连续性（EIC）为前提。
 
+**关键词**　自身延续、代际替换、信息连续性、内生信息连续性、信息传承
+
 [English](./PA-12-Self-Continuity-and-Generational-Replacement-EN.md) · [核心预测](#a3-core) · [证据](#a3-evidence) · [修订记录](#a3-history)
 
 <details>

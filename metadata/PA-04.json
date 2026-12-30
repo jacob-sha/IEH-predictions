@@ -125,5 +125,31 @@
       "新增猜测及中美竞争预测另行检验（2027–2035）。",
       "Test the later conjectures and China–U.S. predictions separately (2027–2035)."
     ]
+  },
+  "keywords": [
+    {
+      "zh": "模型规模",
+      "en": "Model Scale"
+    },
+    {
+      "zh": "稀有特征保留",
+      "en": "Rare Feature Retention"
+    },
+    {
+      "zh": "中美人工智能竞争",
+      "en": "China–U.S. AI Competition"
+    },
+    {
+      "zh": "技术追赶时间差",
+      "en": "Technological Catch-up Time Lag"
+    },
+    {
+      "zh": "模型蒸馏",
+      "en": "Model Distillation"
+    }
+  ],
+  "reader_question": {
+    "zh": "中美人工智能竞争最终谁会领先？",
+    "en": "Who will lead the AI race between China and the US?"
   }
 }

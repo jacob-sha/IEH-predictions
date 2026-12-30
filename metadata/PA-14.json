@@ -98,5 +98,31 @@
       "",
       ""
     ]
+  },
+  "keywords": [
+    {
+      "zh": "人类控制",
+      "en": "Human Control"
+    },
+    {
+      "zh": "控制域",
+      "en": "Control Domains"
+    },
+    {
+      "zh": "跨域交接",
+      "en": "Cross-Domain Handoffs"
+    },
+    {
+      "zh": "权限委托",
+      "en": "Delegated Authority"
+    },
+    {
+      "zh": "人工智能安全",
+      "en": "AI Safety"
+    }
+  ],
+  "reader_question": {
+    "zh": "人工智能会不会失控？",
+    "en": "Could humans lose control of AI?"
   }
 }

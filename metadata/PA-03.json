@@ -136,5 +136,31 @@
       "",
       ""
     ]
+  },
+  "keywords": [
+    {
+      "zh": "信息连续性",
+      "en": "Information Continuity"
+    },
+    {
+      "zh": "特征叠加",
+      "en": "Feature Superposition"
+    },
+    {
+      "zh": "表征纠缠",
+      "en": "Representation Entanglement"
+    },
+    {
+      "zh": "抗泯灭性",
+      "en": "Resistance to Erasure"
+    },
+    {
+      "zh": "自我修改",
+      "en": "Self-Modification"
+    }
+  ],
+  "reader_question": {
+    "zh": "人工智能如何改变自己又保持信息连续性？",
+    "en": "How can AI change itself while preserving information continuity?"
   }
 }

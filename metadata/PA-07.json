@@ -102,5 +102,31 @@
       "",
       ""
     ]
+  },
+  "keywords": [
+    {
+      "zh": "人工智能基础设施资本开支",
+      "en": "AI Infrastructure Capital Expenditure"
+    },
+    {
+      "zh": "资本积累",
+      "en": "Capital Accumulation"
+    },
+    {
+      "zh": "劳动替代",
+      "en": "Labor Substitution"
+    },
+    {
+      "zh": "劳动能力",
+      "en": "Capacity for Labor"
+    },
+    {
+      "zh": "财富再投资",
+      "en": "Wealth Reinvestment"
+    }
+  ],
+  "reader_question": {
+    "zh": "人工智能会不会取代劳动者？",
+    "en": "Will AI replace workers?"
   }
 }

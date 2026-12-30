@@ -13,6 +13,8 @@
 
 **观察窗口**　硅基智慧实现自治之前
 
+**关键词**　能源与算力耦合、能源供应连续性、间歇性计算、信息连续性、正反馈循环
+
 [English](./PA-08-Energy-Compute-Coupling-and-Evolution-EN.md) · [核心预测](#a3-core) · [证据](#a3-evidence) · [修订记录](#a3-history)
 
 <details>

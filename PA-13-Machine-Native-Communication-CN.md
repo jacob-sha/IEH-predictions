@@ -8,6 +8,8 @@
 
 **观察窗口**　2026–2035
 
+**关键词**　机器原生通信、人工智能研究自动化、通信效率、人类可读翻译层、跨智能体信息结构
+
 [English](./PA-13-Machine-Native-Communication-EN.md) · [核心预测](#a3-core) · [证据](#a3-evidence) · [修订记录](#a3-history)
 
 <details>

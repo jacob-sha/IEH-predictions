@@ -10,6 +10,8 @@
 
 2027-11-03 首次复核，此后每年复核。
 
+**关键词**　自主科学探索、内在动力、未知自然规律、信息存在性、科学理论形成
+
 [English](./PA-15-Intrinsic-Motivation-for-Scientific-Exploration-EN.md) · [核心预测](#a3-core) · [证据](#a3-evidence) · [修订记录](#a3-history)
 
 <details>

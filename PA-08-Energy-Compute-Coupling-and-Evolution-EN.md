@@ -11,6 +11,8 @@ Prediction record v0.2 · Active · Unverified
 
 **Window**　Before the Autonomy of Silicon-based Intelligence (ASI)
 
+**Keywords**　Energy–Compute Coupling, Energy Supply Continuity, Intermittent Computing, Information Continuity, Positive Feedback Loops
+
 [中文](./PA-08-Energy-Compute-Coupling-and-Evolution-CN.md) · [Predictions](#a3-core) · [Evidence](#a3-evidence) · [History](#a3-history)
 
 <details>

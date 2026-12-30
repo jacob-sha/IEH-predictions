@@ -12,6 +12,8 @@ Prediction record v1.3 · Active · Unverified
 
 Product-level signals remain under observation.
 
+**Keywords**　Patch-Based Perpetuation, Patch-Based Iteration, Persistent Memory, Cross-Version Feature Retention, Differentiation of Silicon-based Life
+
 [中文](./PA-05-Patch-Based-Iteration-and-Silicon-Life-CN.md) · [Predictions](#a3-core) · [Evidence](#a3-evidence) · [History](#a3-history)
 
 <details>

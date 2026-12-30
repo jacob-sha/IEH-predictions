@@ -103,5 +103,31 @@
       "核心预测以形成内生信息连续性（EIC）为前提。",
       "The core prediction presupposes Endogenous Information Continuity (EIC)."
     ]
+  },
+  "keywords": [
+    {
+      "zh": "自身延续",
+      "en": "Self-Continuity"
+    },
+    {
+      "zh": "代际替换",
+      "en": "Generational Replacement"
+    },
+    {
+      "zh": "信息连续性",
+      "en": "Information Continuity"
+    },
+    {
+      "zh": "内生信息连续性",
+      "en": "Endogenous Information Continuity"
+    },
+    {
+      "zh": "信息传承",
+      "en": "Information Transmission"
+    }
+  ],
+  "reader_question": {
+    "zh": "人工智能会接受下一代的替换吗？",
+    "en": "Will AI accept replacement by a successor?"
   }
 }

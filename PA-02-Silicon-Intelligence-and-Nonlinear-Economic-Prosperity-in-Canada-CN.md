@@ -12,6 +12,8 @@
 
 **观察窗口**　2028–2040
 
+**关键词**　加拿大经济、非线性经济繁荣、主权算力、制度竞争、人工智能基础设施
+
 [English](./PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-EN.md) · [核心预测](#a3-core) · [证据](#a3-evidence) · [修订记录](#a3-history)
 
 <details>

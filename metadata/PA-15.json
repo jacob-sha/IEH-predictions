@@ -91,5 +91,31 @@
       "2027-11-03 首次复核，此后每年复核。",
       "First review on 2027-11-03, then annually."
     ]
+  },
+  "keywords": [
+    {
+      "zh": "自主科学探索",
+      "en": "Autonomous Scientific Exploration"
+    },
+    {
+      "zh": "内在动力",
+      "en": "Intrinsic Motivation"
+    },
+    {
+      "zh": "未知自然规律",
+      "en": "Unknown Laws of Nature"
+    },
+    {
+      "zh": "信息存在性",
+      "en": "Information Existence"
+    },
+    {
+      "zh": "科学理论形成",
+      "en": "Scientific Theory Formation"
+    }
+  ],
+  "reader_question": {
+    "zh": "人工智能为什么会主动探索宇宙？",
+    "en": "Why might AI explore the universe on its own?"
   }
 }

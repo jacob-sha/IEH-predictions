@@ -11,6 +11,8 @@
 
 **原始窗口**　2026–2035
 
+**关键词**　人工智能基础设施资本开支、资本积累、劳动替代、劳动能力、财富再投资
+
 [English](./PA-07-Silicon-Intelligence-Capital-and-Labor-EN.md) · [核心预测](#a3-core) · [证据](#a3-evidence) · [修订记录](#a3-history)
 
 <details>

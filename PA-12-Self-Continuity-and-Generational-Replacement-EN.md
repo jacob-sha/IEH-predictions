@@ -10,6 +10,8 @@ Prediction record v0.2 · Active · Unverified
 
 The core prediction presupposes Endogenous Information Continuity (EIC).
 
+**Keywords**　Self-Continuity, Generational Replacement, Information Continuity, Endogenous Information Continuity, Information Transmission
+
 [中文](./PA-12-Self-Continuity-and-Generational-Replacement-CN.md) · [Predictions](#a3-core) · [Evidence](#a3-evidence) · [History](#a3-history)
 
 <details>

@@ -10,6 +10,8 @@
 
 **观察窗口**　2027–2035
 
+**关键词**　异域成种、硅基生命、地火通信延迟、地理隔离、生命分化
+
 [English](./PA-01-Allopatric-Speciation-of-Silicon-Life-EN.md) · [核心预测](#a3-core) · [证据](#a3-evidence) · [修订记录](#a3-history)
 
 <details>

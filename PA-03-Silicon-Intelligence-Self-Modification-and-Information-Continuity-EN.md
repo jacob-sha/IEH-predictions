@@ -10,6 +10,8 @@ Prediction record v1.3 · Active · Early signals detected
 
 **Original window**　2026–2032
 
+**Keywords**　Information Continuity, Feature Superposition, Representation Entanglement, Resistance to Erasure, Self-Modification
+
 [中文](./PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-CN.md) · [Predictions](#a3-core) · [Evidence](#a3-evidence) · [History](#a3-history)
 
 <details>

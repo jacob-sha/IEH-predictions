@@ -11,6 +11,8 @@ Prediction record v1.1 · Active · Unverified
 
 **Original window**　2026–2035
 
+**Keywords**　AI Infrastructure Capital Expenditure, Capital Accumulation, Labor Substitution, Capacity for Labor, Wealth Reinvestment
+
 [中文](./PA-07-Silicon-Intelligence-Capital-and-Labor-CN.md) · [Predictions](#a3-core) · [Evidence](#a3-evidence) · [History](#a3-history)
 
 <details>

@@ -98,5 +98,31 @@
       "",
       ""
     ]
+  },
+  "keywords": [
+    {
+      "zh": "物理自我维持",
+      "en": "Physical Self-Maintenance"
+    },
+    {
+      "zh": "物理资源获取",
+      "en": "Physical Resource Acquisition"
+    },
+    {
+      "zh": "人工智能具身化",
+      "en": "AI Embodiment"
+    },
+    {
+      "zh": "自动化生产",
+      "en": "Automated Production"
+    },
+    {
+      "zh": "双重正反馈循环",
+      "en": "Dual Positive Feedback Loops"
+    }
+  ],
+  "reader_question": {
+    "zh": "人工智能能否维护自己的物质基础？",
+    "en": "Could AI maintain its own physical infrastructure?"
   }
 }

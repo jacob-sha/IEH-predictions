@@ -10,6 +10,8 @@ Prediction record v1.3 · Active · Not rated
 
 **Window**　2028–2040
 
+**Keywords**　Canadian Economy, Nonlinear Economic Prosperity, Sovereign Compute, Institutional Competition, AI Infrastructure
+
 [中文](./PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-CN.md) · [Predictions](#a3-core) · [Evidence](#a3-evidence) · [History](#a3-history)
 
 <details>

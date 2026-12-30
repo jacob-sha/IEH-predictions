@@ -121,5 +121,31 @@
       "产品层面信号仍在观察。",
       "Product-level signals remain under observation."
     ]
+  },
+  "keywords": [
+    {
+      "zh": "补丁式延续",
+      "en": "Patch-Based Perpetuation"
+    },
+    {
+      "zh": "补丁式迭代",
+      "en": "Patch-Based Iteration"
+    },
+    {
+      "zh": "持久化记忆",
+      "en": "Persistent Memory"
+    },
+    {
+      "zh": "跨版本特征保留",
+      "en": "Cross-Version Feature Retention"
+    },
+    {
+      "zh": "硅基生命分化",
+      "en": "Differentiation of Silicon-based Life"
+    }
+  ],
+  "reader_question": {
+    "zh": "人工智能升级后还能保留原来的记忆吗？",
+    "en": "Can AI retain its memories across upgrades?"
   }
 }

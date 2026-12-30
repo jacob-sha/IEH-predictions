@@ -8,6 +8,8 @@ Prediction record v0.2 · Active · Unverified
 
 **Window**　2026–2035
 
+**Keywords**　Machine-Native Communication, AI Research Automation, Communication Efficiency, Human-Readable Translation Layer, Cross-Agent Information Structures
+
 [中文](./PA-13-Machine-Native-Communication-CN.md) · [Predictions](#a3-core) · [Evidence](#a3-evidence) · [History](#a3-history)
 
 <details>

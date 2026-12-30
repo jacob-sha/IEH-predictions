@@ -8,6 +8,8 @@
 
 **每篇必查，不分语种。** 初审、续接或新增时主动按[全库证据复核](./PREDICTION_MAPPING_POLICY.md#evidence-review)执行，首份全文前扫完当前全部证据笔记和双语矩阵。初审报告覆盖范围、反证及逐项判断，第七节写进展，第十节记复核。缺项明示，未查完不得标为完成。本轮只改预测仓，主仓、术语表和证据默认只读。主仓同步留待统一审查时另行授权。
 
+Check [discovery / 主题检索](./PREDICTION_MAPPING_POLICY.md#discovery) for each new or revised pair. 新增或重审时同时复核双语关键词、导读与检索。
+
 Read [workflow](./PREDICTION_MAPPING_POLICY.md#workflow), [Section VIII](./PREDICTION_MAPPING_POLICY.md#section-viii), [template](./PREDICTION_TEMPLATE.md#structure) and [maintenance](./PREDICTION_MAPPING_POLICY.md#maintenance). One ID and one shared JSON per bilingual pair. Preserve dates, claims, tests, historical links, ratings and original authorship. Keep later conjectures separate. Run `python -B scripts/maintain_predictions.py` before delivery and follow [acceptance](./PREDICTION_MAPPING_POLICY.md#acceptance). Use write mode only for authorized changes.
 
 先读上述流程、第八节、模板和维护规则。每项双语预测共用一个编号和一份 JSON。保留日期、判据、历史链接、评级及原创署名，新增猜测独立跟踪。交付前运行只读检查并按验收规则复核。仅在授权范围内写入。交接说明两仓提交、证据覆盖、待审事项及同步状态。

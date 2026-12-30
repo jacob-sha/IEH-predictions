@@ -9,6 +9,8 @@
 
 **观察窗口**　2026–2040
 
+**关键词**　高维认知工具、机器原生表示、人工智能具身化、领域型高维认知工具、认知工具传承
+
 [English](./PA-10-HDCT-Formation-and-Evolution-EN.md) · [核心预测](#a3-core) · [证据](#a3-evidence) · [修订记录](#a3-history)
 
 <details>

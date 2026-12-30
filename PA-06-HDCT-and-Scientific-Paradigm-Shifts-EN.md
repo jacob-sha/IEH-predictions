@@ -10,6 +10,8 @@ Prediction record v1.1 · Active · Unverified
 
 **Window**　2026–2050+
 
+**Keywords**　High-dimensional Cognitive Tools, Scientific Paradigm Shifts, Quantum Randomness, Laws of Nature, Scientific Discovery
+
 [中文](./PA-06-HDCT-and-Scientific-Paradigm-Shifts-CN.md) · [Predictions](#a3-core) · [Evidence](#a3-evidence) · [History](#a3-history)
 
 <details>

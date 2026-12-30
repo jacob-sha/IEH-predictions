@@ -12,6 +12,8 @@
 
 **观察窗口**　硅基智慧实现自治之前
 
+**关键词**　物理自我维持、物理资源获取、人工智能具身化、自动化生产、双重正反馈循环
+
 [English](./PA-09-Physical-Self-Maintenance-EN.md) · [核心预测](#a3-core) · [证据](#a3-evidence) · [修订记录](#a3-history)
 
 <details>

@@ -11,6 +11,8 @@
 
 原始预测窗口 2026–2032。
 
+**关键词**　共同信息历史、关系记忆、多智能体系统、信息存在性、信息传播承载者
+
 [English](./PA-11-Relational-IE-Maintenance-EN.md) · [核心预测](#a3-core) · [证据](#a3-evidence) · [修订记录](#a3-history)
 
 <details>

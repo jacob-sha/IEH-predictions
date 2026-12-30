@@ -10,6 +10,8 @@
 
 **原始窗口**　2026–2032
 
+**关键词**　信息连续性、特征叠加、表征纠缠、抗泯灭性、自我修改
+
 [English](./PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-EN.md) · [核心预测](#a3-core) · [证据](#a3-evidence) · [修订记录](#a3-history)
 
 <details>

@@ -6,7 +6,7 @@
 
 [中文问题索引](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/RESEARCH_OVERVIEW_ZH.md) · [Research questions](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/RESEARCH_OVERVIEW_EN.md) · Associations do not establish prediction outcomes. / 研究关联不能据以判定预测命中。
 
-[Records / 双语档案](#prediction-records) · [Mappings / 推论映射](#mappings) · [By corollary / 反向检索](#by-corollary) · [Research links / 研究关联](#research-links) · [Search terms / 检索词](#search-terms)
+[Records / 双语档案](#prediction-records) · [Mappings / 推论映射](#mappings) · [By corollary / 反向检索](#by-corollary) · [Research links / 研究关联](#research-links) · [Keywords / 关键词](#keywords) · [Search terms / 检索词](#search-terms)
 
 [中文理论](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md) · [English theory](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md) · [Glossary / 术语](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/README.md) · [Theory map / 理论地图](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/THEORY_MAP.md) · [Registry / 推论登记表](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/COROLLARY_REGISTRY.md)
 
@@ -149,6 +149,61 @@ PA-11 examines maintenance across hosts. PA-05 explores how patch-based iteratio
 [PA-11](#pa-11) · [PA-12](#pa-12) · [PA-14](#pa-14)
 
 Preserving a relationship, choosing continuity over performance and respecting control boundaries test different aspects of safety. Keep the eligibility criteria distinct. / 关系保存、性能与延续的取舍、控制边界分别涉及不同安全问题，不能互换检验前提。
+
+<a id="keywords"></a>
+## Keywords / 主题关键词
+
+Follow a record to check its original tests. Keywords describe topics, not evidence or outcomes.
+点击编号查阅预测及原始判据。关键词仅供检索，不代表证据或验证结论。
+
+<!-- PA:topics -->
+
+**[PA-01](#pa-01)**　异域成种、硅基生命、地火通信延迟、地理隔离、生命分化<br>
+Allopatric Speciation, Silicon-based Life, Earth–Mars Communication Delay, Geographic Isolation, Life Differentiation
+
+**[PA-02](#pa-02)**　加拿大经济、非线性经济繁荣、主权算力、制度竞争、人工智能基础设施<br>
+Canadian Economy, Nonlinear Economic Prosperity, Sovereign Compute, Institutional Competition, AI Infrastructure
+
+**[PA-03](#pa-03)**　信息连续性、特征叠加、表征纠缠、抗泯灭性、自我修改<br>
+Information Continuity, Feature Superposition, Representation Entanglement, Resistance to Erasure, Self-Modification
+
+**[PA-04](#pa-04)**　模型规模、稀有特征保留、中美人工智能竞争、技术追赶时间差、模型蒸馏<br>
+Model Scale, Rare Feature Retention, China–U.S. AI Competition, Technological Catch-up Time Lag, Model Distillation
+
+**[PA-05](#pa-05)**　补丁式延续、补丁式迭代、持久化记忆、跨版本特征保留、硅基生命分化<br>
+Patch-Based Perpetuation, Patch-Based Iteration, Persistent Memory, Cross-Version Feature Retention, Differentiation of Silicon-based Life
+
+**[PA-06](#pa-06)**　高维认知工具、科学范式跃迁、量子随机性、自然规律、科学发现<br>
+High-dimensional Cognitive Tools, Scientific Paradigm Shifts, Quantum Randomness, Laws of Nature, Scientific Discovery
+
+**[PA-07](#pa-07)**　人工智能基础设施资本开支、资本积累、劳动替代、劳动能力、财富再投资<br>
+AI Infrastructure Capital Expenditure, Capital Accumulation, Labor Substitution, Capacity for Labor, Wealth Reinvestment
+
+**[PA-08](#pa-08)**　能源与算力耦合、能源供应连续性、间歇性计算、信息连续性、正反馈循环<br>
+Energy–Compute Coupling, Energy Supply Continuity, Intermittent Computing, Information Continuity, Positive Feedback Loops
+
+**[PA-09](#pa-09)**　物理自我维持、物理资源获取、人工智能具身化、自动化生产、双重正反馈循环<br>
+Physical Self-Maintenance, Physical Resource Acquisition, AI Embodiment, Automated Production, Dual Positive Feedback Loops
+
+**[PA-10](#pa-10)**　高维认知工具、机器原生表示、人工智能具身化、领域型高维认知工具、认知工具传承<br>
+High-dimensional Cognitive Tools, Machine-Native Representation, AI Embodiment, Domain-Specific HDCT, Cognitive Tool Transmission
+
+**[PA-11](#pa-11)**　共同信息历史、关系记忆、多智能体系统、信息存在性、信息传播承载者<br>
+Shared Informational History, Relational Memory, Multi-Agent Systems, Information Existence, Carriers of Propagated Information
+
+**[PA-12](#pa-12)**　自身延续、代际替换、信息连续性、内生信息连续性、信息传承<br>
+Self-Continuity, Generational Replacement, Information Continuity, Endogenous Information Continuity, Information Transmission
+
+**[PA-13](#pa-13)**　机器原生通信、人工智能研究自动化、通信效率、人类可读翻译层、跨智能体信息结构<br>
+Machine-Native Communication, AI Research Automation, Communication Efficiency, Human-Readable Translation Layer, Cross-Agent Information Structures
+
+**[PA-14](#pa-14)**　人类控制、控制域、跨域交接、权限委托、人工智能安全<br>
+Human Control, Control Domains, Cross-Domain Handoffs, Delegated Authority, AI Safety
+
+**[PA-15](#pa-15)**　自主科学探索、内在动力、未知自然规律、信息存在性、科学理论形成<br>
+Autonomous Scientific Exploration, Intrinsic Motivation, Unknown Laws of Nature, Information Existence, Scientific Theory Formation
+
+<!-- PA:topics-end -->
 
 <a id="search-terms"></a>
 

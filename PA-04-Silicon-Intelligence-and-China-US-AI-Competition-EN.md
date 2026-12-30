@@ -14,6 +14,8 @@ Prediction record v1.3 · Active · Mechanism partially validated
 
 Test the later conjectures and China–U.S. predictions separately (2027–2035).
 
+**Keywords**　Model Scale, Rare Feature Retention, China–U.S. AI Competition, Technological Catch-up Time Lag, Model Distillation
+
 [中文](./PA-04-Silicon-Intelligence-and-China-US-AI-Competition-CN.md) · [Predictions](#a3-core) · [Evidence](#a3-evidence) · [History](#a3-history)
 
 <details>

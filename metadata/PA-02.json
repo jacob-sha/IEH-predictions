@@ -132,5 +132,31 @@
       "",
       ""
     ]
+  },
+  "keywords": [
+    {
+      "zh": "加拿大经济",
+      "en": "Canadian Economy"
+    },
+    {
+      "zh": "非线性经济繁荣",
+      "en": "Nonlinear Economic Prosperity"
+    },
+    {
+      "zh": "主权算力",
+      "en": "Sovereign Compute"
+    },
+    {
+      "zh": "制度竞争",
+      "en": "Institutional Competition"
+    },
+    {
+      "zh": "人工智能基础设施",
+      "en": "AI Infrastructure"
+    }
+  ],
+  "reader_question": {
+    "zh": "人工智能会给加拿大带来经济繁荣吗？",
+    "en": "Could AI bring economic prosperity to Canada?"
   }
 }

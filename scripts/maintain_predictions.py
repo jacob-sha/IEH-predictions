@@ -82,6 +82,7 @@ def edition(r, lang, cfg, text):
              tr("预测档案 ", "Prediction record ") + version + " · " + status + " · " + rating[j],
              "**" + display["window_label"][j] + "**　" + window,
              display["notice"][j],
+             tr("**关键词**　", "**Keywords**　") + tr("、", ", ").join(t[lang] for t in r["keywords"]),
              tr(f"[English](./{other}) · [核心预测](#a3-core) · [证据](#a3-evidence) · [修订记录](#a3-history)",
                 f"[中文](./{other}) · [Predictions](#a3-core) · [Evidence](#a3-evidence) · [History](#a3-history)"),
              "<details>\n<summary>" + tr("档案详情与引用", "Record details and citation") + "</summary>",
@@ -161,6 +162,15 @@ def index(text, records):
                 if "Title: " + alias not in labels:
                     labels.append("Title: " + alias)
         terms.append(f"| {link} | " + "; ".join(filter(None,labels)) + " |")
+    start, stop = "<!-- PA:topics -->", "<!-- PA:topics-end -->"
+    require(text.count(start) == text.count(stop) == 1, "Keyword markers")
+    topics = []
+    for record in records:
+        key = record["id"]
+        line = f"**[{key}](#{key.lower()})**　"
+        line += "、".join(w["zh"] for w in record["keywords"]) + "<br>\n"
+        topics.append(line + ", ".join(w["en"] for w in record["keywords"]))
+    text = text.split(start)[0] + start + "\n\n" + "\n\n".join(topics) + "\n\n" + stop + text.split(stop)[1]
     text = replace_rows(text, r'^\| <a id="pa-', titles)
     reviews = []
     for record in records:
@@ -190,6 +200,17 @@ def outputs(root):
         i = path.stem
         require(r["id"] == i and re.fullmatch("PA-[0-9]{2,}", i), i)
         require(set(r["languages"]) == {"zh","en"}, "Incomplete pair " + i)
+        words = r["keywords"]
+        require(isinstance(words, list) and 4 <= len(words) <= 6, "Keyword count " + i)
+        for pair in [*words, r["reader_question"]]:
+            require(isinstance(pair, dict) and set(pair) == {"zh", "en"}, "Incomplete discovery pair " + i)
+            for language, value in pair.items():
+                require(isinstance(value, str) and value == value.strip() and
+                        not re.search(r"[\r\n|<>\[\]*`]", value) and
+                        re.search(r"[一-龥]" if language == "zh" else r"[a-zA-Z]", value)
+                        and (language != "en" or not re.search(r"[一-龥]", value)), "Invalid discovery text " + i)
+        for lang in ("zh", "en"):
+            require(len({w[lang].casefold() for w in words}) == len(words), "Duplicate keyword " + i)
         records.append(r)
         for lang, suffix in (("zh","CN"),("en","EN")):
             v = r["languages"][lang]
@@ -212,7 +233,9 @@ def outputs(root):
     for r in records:
         zh, en = (r["languages"][lang] for lang in ("zh", "en"))
         anchor = r["id"].lower()
+        question = r["reader_question"]
         mobile.append(f"**[{r['id']}](./Prediction%20Archive%20Index.md#{anchor})** · {r['version']}<br>\n"
+                      f"{question['zh']}<br>\n{question['en']}<br>\n"
                       f"[{zh['title']}](./{zh['file']})<br>\n[{en['title']}](./{en['file']})")
     begin, end = "<!-- PA:list -->", "<!-- PA:end -->"
     source = read(root/"README.md")

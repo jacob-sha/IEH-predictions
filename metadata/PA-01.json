@@ -117,5 +117,31 @@
       "",
       ""
     ]
+  },
+  "keywords": [
+    {
+      "zh": "异域成种",
+      "en": "Allopatric Speciation"
+    },
+    {
+      "zh": "硅基生命",
+      "en": "Silicon-based Life"
+    },
+    {
+      "zh": "地火通信延迟",
+      "en": "Earth–Mars Communication Delay"
+    },
+    {
+      "zh": "地理隔离",
+      "en": "Geographic Isolation"
+    },
+    {
+      "zh": "生命分化",
+      "en": "Life Differentiation"
+    }
+  ],
+  "reader_question": {
+    "zh": "火星上的人工智能会不会演化成新的生命？",
+    "en": "Could AI on Mars evolve into a new form of life?"
   }
 }

@@ -59,6 +59,8 @@ Use the two bodies below and one shared record in `metadata/PA-XX.json`. Start f
 | languages.zh, languages.en | title without ID, file, aliases, url, body_sha256 / 无编号的完整题名、路径、旧名、已核原文链接和正文哈希。首发前 url 可为空值 |
 | display | window_label and notice, each [中文, English] / 两语窗口标签及必要提示 |
 | roles, relations, history | Primary, supporting and related codes, cross-links and history / 各类推论、预测关系、历史旧称 |
+| keywords | 4–6 paired objects with zh and en strings in display order. Use Glossary forms for IEH terms. / 按展示顺序填写 4～6 组中英文关键词，正式术语遵循 Glossary。 |
+| reader_question | One short zh/en question for navigation. / 一组双语选读问题，不增设预测。 |
 | review, index_labels, source_fields | Review entries, search labels, original fields / 复核记录、旧题名检索词与兼容字段。无复核日则 review 用空数组 |
 
 Use `python -B scripts/maintain_predictions.py --digests` to inspect normalized body hashes after approval. Preserve old titles in aliases and old IDs as HTML anchors. 核准后只读列出哈希，核对后填入元数据。保留旧名和旧标题锚点。动态目录、引用和文件头由程序生成。

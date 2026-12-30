@@ -14,6 +14,8 @@
 
 新增猜测及中美竞争预测另行检验（2027–2035）。
 
+**关键词**　模型规模、稀有特征保留、中美人工智能竞争、技术追赶时间差、模型蒸馏
+
 [English](./PA-04-Silicon-Intelligence-and-China-US-AI-Competition-EN.md) · [核心预测](#a3-core) · [证据](#a3-evidence) · [修订记录](#a3-history)
 
 <details>

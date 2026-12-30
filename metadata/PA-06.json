@@ -114,5 +114,31 @@
       "",
       ""
     ]
+  },
+  "keywords": [
+    {
+      "zh": "高维认知工具",
+      "en": "High-dimensional Cognitive Tools"
+    },
+    {
+      "zh": "科学范式跃迁",
+      "en": "Scientific Paradigm Shifts"
+    },
+    {
+      "zh": "量子随机性",
+      "en": "Quantum Randomness"
+    },
+    {
+      "zh": "自然规律",
+      "en": "Laws of Nature"
+    },
+    {
+      "zh": "科学发现",
+      "en": "Scientific Discovery"
+    }
+  ],
+  "reader_question": {
+    "zh": "人工智能会引发科学范式跃迁吗？",
+    "en": "Could AI trigger a scientific paradigm shift?"
   }
 }

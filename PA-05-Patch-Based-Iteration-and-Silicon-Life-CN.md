@@ -12,6 +12,8 @@
 
 产品层面信号仍在观察。
 
+**关键词**　补丁式延续、补丁式迭代、持久化记忆、跨版本特征保留、硅基生命分化
+
 [English](./PA-05-Patch-Based-Iteration-and-Silicon-Life-EN.md) · [核心预测](#a3-core) · [证据](#a3-evidence) · [修订记录](#a3-history)
 
 <details>

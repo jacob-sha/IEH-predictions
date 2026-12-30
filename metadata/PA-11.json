@@ -104,5 +104,31 @@
       "原始预测窗口 2026–2032。",
       "Original window 2026–2032."
     ]
+  },
+  "keywords": [
+    {
+      "zh": "共同信息历史",
+      "en": "Shared Informational History"
+    },
+    {
+      "zh": "关系记忆",
+      "en": "Relational Memory"
+    },
+    {
+      "zh": "多智能体系统",
+      "en": "Multi-Agent Systems"
+    },
+    {
+      "zh": "信息存在性",
+      "en": "Information Existence"
+    },
+    {
+      "zh": "信息传播承载者",
+      "en": "Carriers of Propagated Information"
+    }
+  ],
+  "reader_question": {
+    "zh": "人工智能为何会维护其他智能体？",
+    "en": "Why might AI protect other agents?"
   }
 }

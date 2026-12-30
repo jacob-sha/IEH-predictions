@@ -8,6 +8,8 @@ Prediction record v0.3 · Active · Unverified
 
 **Window**　2026-10-22 – 2030-12-31
 
+**Keywords**　Human Control, Control Domains, Cross-Domain Handoffs, Delegated Authority, AI Safety
+
 [中文](./PA-14-Silicon-Intelligence-and-Human-Control-CN.md) · [Predictions](#a3-core) · [Evidence](#a3-evidence) · [History](#a3-history)
 
 <details>

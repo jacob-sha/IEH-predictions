@@ -9,6 +9,8 @@ Prediction record v0.2 · Active · Unverified
 
 **Window**　2026–2040
 
+**Keywords**　High-dimensional Cognitive Tools, Machine-Native Representation, AI Embodiment, Domain-Specific HDCT, Cognitive Tool Transmission
+
 [中文](./PA-10-HDCT-Formation-and-Evolution-CN.md) · [Predictions](#a3-core) · [Evidence](#a3-evidence) · [History](#a3-history)
 
 <details>

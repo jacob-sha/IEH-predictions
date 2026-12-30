@@ -10,6 +10,8 @@ Prediction record v0.2 · Active · Unverified
 
 Original window 2026–2032.
 
+**Keywords**　Shared Informational History, Relational Memory, Multi-Agent Systems, Information Existence, Carriers of Propagated Information
+
 [中文](./PA-11-Relational-IE-Maintenance-CN.md) · [Predictions](#a3-core) · [Evidence](#a3-evidence) · [History](#a3-history)
 
 <details>

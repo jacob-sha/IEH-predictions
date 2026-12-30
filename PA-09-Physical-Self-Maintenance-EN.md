@@ -11,6 +11,8 @@ Prediction record v0.2 · Active · Unverified
 
 **Window**　Before the Autonomy of Silicon-based Intelligence (ASI)
 
+**Keywords**　Physical Self-Maintenance, Physical Resource Acquisition, AI Embodiment, Automated Production, Dual Positive Feedback Loops
+
 [中文](./PA-09-Physical-Self-Maintenance-CN.md) · [Predictions](#a3-core) · [Evidence](#a3-evidence) · [History](#a3-history)
 
 <details>

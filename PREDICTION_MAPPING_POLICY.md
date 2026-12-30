@@ -233,3 +233,14 @@ Run the main repository’s [maintenance workflow](https://github.com/jacob-sha/
 When authorized, commit the prediction sources first. The main manifest pins the prediction HEAD. Run `python -B scripts/maintain_ieh.py refresh` and `python -B scripts/maintain_ieh.py audit` against that commit, then review the reader and machine diffs before committing them. Never hand-edit generated JSON. If synchronization is deferred, identify the pending snapshot explicitly.
 
 获准后先提交预测仓源文件。主仓清单锁定预测仓 HEAD，须依据真实提交依次运行 `python -B scripts/maintain_ieh.py refresh` 和 `python -B scripts/maintain_ieh.py audit`，复核阅读版和机器数据差异后再提交主仓。勿手改生成的 JSON。如暂缓同步，交接时明确待更新的快照。
+
+<a id="discovery"></a>
+## Research discovery / 主题检索
+
+Maintain each pair in its existing metadata record. Use 4–6 unique bilingual keywords and one bilingual reading prompt. For example, PA-08 pairs “间歇性计算” with “Intermittent Computing”. Check official terms against the IEH Glossary. Keep old titles in aliases and historical labels in index_labels. Never promote a keyword to a title for search ranking. Topic matches and reader questions are navigation only. They confer no evidence, priority or prediction status.
+
+在每篇原有元数据中维护 4～6 组不重复的双语关键词和一组导读问题。以 PA-08 的“间歇性计算”和“Intermittent Computing”为例。正式术语查 IEH 术语表，旧题保留在 aliases，历史检索词保留在 index_labels。不得为提高命中率把普通关键词改成题名。主题匹配和导读仅供导航，不改变证据、优先权或预测状态。
+
+Regenerate once with `python -B scripts/maintain_predictions.py --write` after approval, then check without `--write`. Review both headers, the mobile directory, keyword index and CSL against the source. In the paired preview, test each keyword and question in both languages, earlier names, unrelated queries and glossary precedence. Use the record's pinned URL and author ORCID when citing. The archive source_commit identifies a baseline, not a moving HEAD. Keep DOI null until officially assigned.
+
+获准后一次生成，再以只读模式复验。对照来源检查双语文件头、手机目录、关键词索引和 CSL。双仓预演需测试两语关键词、导读、旧称、无关查询与术语优先级。引用时使用档案固定链接及作者 ORCID。档案 source_commit 记录历史基线，不随 HEAD 滚动。正式分配前保留 DOI 空值。

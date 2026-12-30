@@ -96,5 +96,31 @@
       "",
       ""
     ]
+  },
+  "keywords": [
+    {
+      "zh": "机器原生通信",
+      "en": "Machine-Native Communication"
+    },
+    {
+      "zh": "人工智能研究自动化",
+      "en": "AI Research Automation"
+    },
+    {
+      "zh": "通信效率",
+      "en": "Communication Efficiency"
+    },
+    {
+      "zh": "人类可读翻译层",
+      "en": "Human-Readable Translation Layer"
+    },
+    {
+      "zh": "跨智能体信息结构",
+      "en": "Cross-Agent Information Structures"
+    }
+  ],
+  "reader_question": {
+    "zh": "人工智能会不会产生自己的语言？",
+    "en": "Will AI develop its own language?"
   }
 }

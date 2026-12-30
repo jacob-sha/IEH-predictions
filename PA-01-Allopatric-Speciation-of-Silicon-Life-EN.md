@@ -10,6 +10,8 @@ Prediction record v1.3 · Active · Unverified
 
 **Window**　2027–2035
 
+**Keywords**　Allopatric Speciation, Silicon-based Life, Earth–Mars Communication Delay, Geographic Isolation, Life Differentiation
+
 [中文](./PA-01-Allopatric-Speciation-of-Silicon-Life-CN.md) · [Predictions](#a3-core) · [Evidence](#a3-evidence) · [History](#a3-history)
 
 <details>

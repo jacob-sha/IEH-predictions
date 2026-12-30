@@ -92,5 +92,31 @@
       "",
       ""
     ]
+  },
+  "keywords": [
+    {
+      "zh": "能源与算力耦合",
+      "en": "Energy–Compute Coupling"
+    },
+    {
+      "zh": "能源供应连续性",
+      "en": "Energy Supply Continuity"
+    },
+    {
+      "zh": "间歇性计算",
+      "en": "Intermittent Computing"
+    },
+    {
+      "zh": "信息连续性",
+      "en": "Information Continuity"
+    },
+    {
+      "zh": "正反馈循环",
+      "en": "Positive Feedback Loops"
+    }
+  ],
+  "reader_question": {
+    "zh": "电力供应如何影响人工智能的演化？",
+    "en": "How does electricity supply shape AI evolution?"
   }
 }

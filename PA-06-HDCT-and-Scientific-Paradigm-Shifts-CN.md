@@ -10,6 +10,8 @@
 
 **观察窗口**　2026–2050+
 
+**关键词**　高维认知工具、科学范式跃迁、量子随机性、自然规律、科学发现
+
 [English](./PA-06-HDCT-and-Scientific-Paradigm-Shifts-EN.md) · [核心预测](#a3-core) · [证据](#a3-evidence) · [修订记录](#a3-history)
 
 <details>
