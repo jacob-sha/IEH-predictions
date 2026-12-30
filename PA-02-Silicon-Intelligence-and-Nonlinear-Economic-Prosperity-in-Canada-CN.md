@@ -308,7 +308,7 @@ Jacob Sha. PA-02：硅基智慧的演化会给加拿大带来非线性经济繁�
 <a id="10-current-assessment"></a>
 ### 7.3 证据笔记复核及当前评价
 
-本次修订复核了IEH证据笔记001—056及中英文实证支持矩阵。证据笔记024、031为硅基智慧提高认知劳动生产能力的判断提供了部分研究基础，019、038所涉及的计算系统及分布式计算路径，则提示未来算力设施的物质结构和地理分布仍可能发生变化。
+本次修订复核了IEH证据笔记001—056及中英文实证支持矩阵。证据笔记[024](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/b9129533f3dac61ef4dfb8c4990199dd8c6f21d8/evidence-notes/024-openai-research-acceleration-ai-r-and-d-participation-and-hdct-pathway.md)、[031](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/b9129533f3dac61ef4dfb8c4990199dd8c6f21d8/evidence-notes/031-anthropic-r-and-d-automation-successor-building-and-pbp-prerequisite.md)为硅基智慧提高认知劳动生产能力的判断提供了部分研究基础，[019](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/b9129533f3dac61ef4dfb8c4990199dd8c6f21d8/evidence-notes/019-anthropic-model-hardware-standard-generalized-embodiment-and-world-model-pathway.md)、[038](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/b9129533f3dac61ef4dfb8c4990199dd8c6f21d8/evidence-notes/038-anthropic-iot-replication-and-cross-carrier-continuity-boundary.md)所涉及的计算系统及分布式计算路径，则提示未来算力设施的物质结构和地理分布仍可能发生变化。
 
 目前，全球算力基础设施扩张、加拿大吸引大型人工智能投资，以及能源和制度条件对项目落地的制约，均已出现可持续跟踪的现实案例。加拿大能否由此获得非线性经济繁荣，尚未得到直接验证。
 

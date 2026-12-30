@@ -597,11 +597,11 @@ JEPA 系列研究为从观测数据中学习预测结构提供了重要材料。
 
 | 相关笔记 | 研究进展及局限 |
 |---|---|
-| 005、007 | 数学构造与部分计算获得核查，相关研究先于现行路径版本 |
-| 023 | 候选证明与形式化内容的对应关系存在争议 |
-| 040、042 | 部分正式陈述获得外部检查，结论限于实际核验范围 |
-| 043 | 部分研究线索获得旁证，仍需区分人类先行提示与 AI 的独立贡献 |
-| 024、031 | AI 参与研发活动的程度提高，尚需控制工具采用、任务选择及人员变化等因素 |
+| [005](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/b9129533f3dac61ef4dfb8c4990199dd8c6f21d8/evidence-notes/005-openai-erdos-unit-distance-disproof-and-hdct.md)、[007](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/b9129533f3dac61ef4dfb8c4990199dd8c6f21d8/evidence-notes/007-jacobian-counterexample-ai-assisted-verification-and-hdct.md) | 数学构造与部分计算获得核查，相关研究先于现行路径版本 |
+| [023](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/b9129533f3dac61ef4dfb8c4990199dd8c6f21d8/evidence-notes/023-openai-navier-stokes-candidate-solution-and-hdct-evolution-pathway.md) | 候选证明与形式化内容的对应关系存在争议 |
+| [040](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/b9129533f3dac61ef4dfb8c4990199dd8c6f21d8/evidence-notes/040-ai-generated-eth-refutation-formal-verification-and-hdct.md)、[042](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/b9129533f3dac61ef4dfb8c4990199dd8c6f21d8/evidence-notes/042-alpoge-claude-riemann-hypothesis-and-hdct.md) | 部分正式陈述获得外部检查，结论限于实际核验范围 |
+| [043](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/b9129533f3dac61ef4dfb8c4990199dd8c6f21d8/evidence-notes/043-humphries-chabot-sketchbook-archival-corroboration-and-hdct.md) | 部分研究线索获得旁证，仍需区分人类先行提示与 AI 的独立贡献 |
+| [024](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/b9129533f3dac61ef4dfb8c4990199dd8c6f21d8/evidence-notes/024-openai-research-acceleration-ai-r-and-d-participation-and-hdct-pathway.md)、[031](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/b9129533f3dac61ef4dfb8c4990199dd8c6f21d8/evidence-notes/031-anthropic-r-and-d-automation-successor-building-and-pbp-prerequisite.md) | AI 参与研发活动的程度提高，尚需控制工具采用、任务选择及人员变化等因素 |
 
 **当前评价为部分支持 AI 提出可外部核查的候选成果，领域型 HDCT 尚未验证。** 目前仍缺少充分证据表明，相关成果来自能够持续迁移、改进并解决一类问题的机器原生认知工具。
 

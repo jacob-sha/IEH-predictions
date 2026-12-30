@@ -597,11 +597,11 @@ Subsequent work involved computer-assisted verification, proposed proofs, and fo
 
 | Notes | Findings and limitations |
 |---|---|
-| 005, 007 | Mathematical constructions and selected computations underwent checks. The relevant work predates this version of the pathway prediction. |
-| 023 | The correspondence between the proposed proof and its formalization remains disputed. |
-| 040, 042 | Some formal statements passed external checks. Conclusions extend only to what was checked. |
-| 043 | Some leads received corroboration. Prior human guidance and the independent contribution of AI still need to be distinguished. |
-| 024, 031 | AI participation in R&D increased. Tool adoption, task selection, and staffing changes still require controls. |
+| [005](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/b9129533f3dac61ef4dfb8c4990199dd8c6f21d8/evidence-notes/005-openai-erdos-unit-distance-disproof-and-hdct.md), [007](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/b9129533f3dac61ef4dfb8c4990199dd8c6f21d8/evidence-notes/007-jacobian-counterexample-ai-assisted-verification-and-hdct.md) | Mathematical constructions and selected computations underwent checks. The relevant work predates this version of the pathway prediction. |
+| [023](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/b9129533f3dac61ef4dfb8c4990199dd8c6f21d8/evidence-notes/023-openai-navier-stokes-candidate-solution-and-hdct-evolution-pathway.md) | The correspondence between the proposed proof and its formalization remains disputed. |
+| [040](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/b9129533f3dac61ef4dfb8c4990199dd8c6f21d8/evidence-notes/040-ai-generated-eth-refutation-formal-verification-and-hdct.md), [042](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/b9129533f3dac61ef4dfb8c4990199dd8c6f21d8/evidence-notes/042-alpoge-claude-riemann-hypothesis-and-hdct.md) | Some formal statements passed external checks. Conclusions extend only to what was checked. |
+| [043](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/b9129533f3dac61ef4dfb8c4990199dd8c6f21d8/evidence-notes/043-humphries-chabot-sketchbook-archival-corroboration-and-hdct.md) | Some leads received corroboration. Prior human guidance and the independent contribution of AI still need to be distinguished. |
+| [024](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/b9129533f3dac61ef4dfb8c4990199dd8c6f21d8/evidence-notes/024-openai-research-acceleration-ai-r-and-d-participation-and-hdct-pathway.md), [031](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/b9129533f3dac61ef4dfb8c4990199dd8c6f21d8/evidence-notes/031-anthropic-r-and-d-automation-successor-building-and-pbp-prerequisite.md) | AI participation in R&D increased. Tool adoption, task selection, and staffing changes still require controls. |
 
 **Assessment — Partially Supports the ability of AI to propose externally checkable results. Domain-specific HDCT remain unverified.** Evidence is still insufficient to attribute these results to machine-native cognitive tools that can undergo continued transfer and refinement and solve a class of problems.
 
