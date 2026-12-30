@@ -244,3 +244,15 @@ Maintain each pair in its existing metadata record. Use 4–6 unique bilingual k
 Regenerate once with `python -B scripts/maintain_predictions.py --write` after approval, then check without `--write`. Review both headers, the mobile directory, keyword index and CSL against the source. In the paired preview, test each keyword and question in both languages, earlier names, unrelated queries and glossary precedence. Use the record's pinned URL and author ORCID when citing. The archive source_commit identifies a baseline, not a moving HEAD. Keep DOI null until officially assigned.
 
 获准后一次生成，再以只读模式复验。对照来源检查双语文件头、手机目录、关键词索引和 CSL。双仓预演需测试两语关键词、导读、旧称、无关查询与术语优先级。引用时使用档案固定链接及作者 ORCID。档案 source_commit 记录历史基线，不随 HEAD 滚动。正式分配前保留 DOI 空值。
+
+## 季度复核与进展摘要 / Quarterly review and progress summaries
+
+[进展 / Progress](./Prediction%20Archive%20Index.md#progress) · [跨仓流程 / Cross-repository workflow](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/WORKFLOW.md#three-repo-review)
+
+新增或修订时在索引末尾按现有格式维护一组双语原始预测摘要（标题末尾标 A、C、AC 或 —，与主仓核对表一致），写明观察与限制。标题、修订日、窗口、状态和第七节链接由脚本生成。尚未复核时明示待核，不得填入推测性结论。原始、追加和猜测分开记账，按第四节等实际位置识别，不能只按章节编号判断。日期区分首次登记、判据生效、观察发生、首次公开及本次复核。保留修订记录。
+
+Maintain one bilingual original-progress pair per ID at the end of the index, including observations and limits. The script derives headings, revision dates, windows, status and Section VII links. Mark pending reviews explicitly. Classify original tests, later predictions and conjectures by content, not section number alone. Distinguish registration, effective criteria, observation, first public disclosure and review dates. Retain revision history.
+
+每季度或有重要反例、更正、撤稿时复核。先核对笔记及双语矩阵，再查原档外部来源、独立复现、反向结果及替代解释。按事件、数据集和重叠部分去重，外部链接只是核查入口。未经作者确认不改评级。
+
+Review quarterly or on significant contrary findings, corrections or retractions. Check all notes and both matrices, then external sources, independent replication, contrary results and alternatives. Deduplicate by event, dataset and overlapping scope. External URLs are review leads only. Rating changes require author approval.

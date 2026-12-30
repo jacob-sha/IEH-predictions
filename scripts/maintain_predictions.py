@@ -191,6 +191,44 @@ def index(text, records):
     return left + "## Search terms /" + right
 
 
+def progress(text, records, articles):
+    marker = '<a id="progress"></a>'
+    require(text.count(marker)==1,"Missing progress index")
+    head, body = text.split(marker)
+    blocks = re.split(r'(?m)^<a id="progress-(pa-\d+)"></a>$',body)
+    require(blocks[1::2]==[r["id"].lower() for r in records],"Check progress IDs and order")
+    out = head+marker+blocks[0]
+    for r,block in zip(records,blocks[2::2]):
+        key = r["id"]
+        pair = re.fullmatch(r'\n### [^\n]+(?:\n[^\n]+)?\n\n\*\*原始预测\*\* ([^\n]+)\n\n\*\*Original\*\* ([^\n]+)\n+',block)
+        require(pair and re.search("[一-龥]",pair[1]) and re.search("[a-zA-Z]",pair[2])
+                and not re.search("[一-龥]",pair[2]),"Review bilingual progress "+key)
+        targets = [f"[{label}](./{r['languages'][lang]['file']}#a3-evidence)" for lang,label in (("zh","中文"),("en","English"))]
+        timing = r["window"] or r["stage"] or "—"
+        if r.get("original_window") and r["original_window"] != timing:
+            timing = "原始 / Original "+r["original_window"]+" · 总体 / Overall "+timing
+        code = re.search(r" · (AC|A|C|—)\n",block)
+        require(code,"Missing review class "+key)
+        matrix = "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_"
+        refs = " / ".join(f"[{label}]({matrix}{lang}.md#review-{key.lower()})" for label,lang in (("分类","ZH"),("Scope","EN")))
+        if timing.endswith("→"):
+            timing += " 开放 / open"
+        channels=[]
+        for lang in ("zh","en"):
+            doc=articles[r["languages"][lang]["file"]]
+            tail=doc.split('<a id="a3-evidence"></a>')[-1]
+            section=re.split(r"(?m)^## ",tail)
+            require(len(section)>=3 and section[1].startswith(("七、","VII. ","7. ")),key+" evidence section")
+            notes=set(re.findall(r"evidence-notes/(\d{3})-[^)\s]+\.md",doc))
+            urls=set(re.findall(r"\]\((https?://(?!github\.com/jacob-sha/)[^\s)]+)",section[1]))
+            channels.append((notes,urls))
+        require(channels[0]==channels[1],"Review paired source channels "+key)
+        state = r["evidence"] or r["status"]
+        out += (f'<a id="progress-{key.lower()}"></a>\n### [{key}](#{key.lower()}) · {code[1]}\n{r["updated"]} · {state} · {timing} · '
+                + " / ".join(targets) + f' · {refs} · 笔记 / Notes {len(notes)} · 外链 / URLs {len(urls)}\n\n**原始预测** {pair[1]}\n\n**Original** {pair[2]}\n\n')
+    return out.rstrip()+"\n"
+
+
 def outputs(root):
     cfg = json.loads(read(root/"identity.json"))
     require(cfg["author"] == "Jacob Sha" and cfg["orcid"] == "https://orcid.org/0009-0002-0142-2048", "Identity drift")
@@ -228,7 +266,7 @@ def outputs(root):
                 if re.fullmatch(r"PA-\d+", item):
                     require(item != r["id"] and (root/"metadata"/(item+".json")).is_file(), item)
     require(records and set(out) == {q.name for q in root.glob("PA-*.md")}, "Incomplete archive")
-    out[INDEX] = index(read(root/INDEX), records)
+    out[INDEX] = progress(index(read(root/INDEX), records), records, out)
     mobile = []
     for r in records:
         zh, en = (r["languages"][lang] for lang in ("zh", "en"))

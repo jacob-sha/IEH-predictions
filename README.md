@@ -12,7 +12,7 @@ This archive tracks testable predictions derived from Jacob Sha’s Information 
 
 [Read predictions](#mobile) · [Explore IEH](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md) · [Review evidence](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_EN.md) · [Cite](./citations.csl.json)
 
-[主题关键词 / Keywords](./Prediction%20Archive%20Index.md#keywords) · [双语索引 / Bilingual index](./Prediction%20Archive%20Index.md#prediction-records)
+[验证进展 / Progress](./Prediction%20Archive%20Index.md#progress) · [主题关键词 / Keywords](./Prediction%20Archive%20Index.md#keywords) · [双语索引 / Bilingual index](./Prediction%20Archive%20Index.md#prediction-records)
 
 <details>
 <summary>研究资源与维护说明 / Research resources and maintenance</summary>

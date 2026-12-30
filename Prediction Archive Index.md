@@ -2,7 +2,7 @@
 
 [Jacob Sha](https://orcid.org/0009-0002-0142-2048) · [手机目录 / Mobile](./README.md#mobile) · [CSL-JSON](./citations.csl.json) · [Home / 首页](./README.md) · [Mapping policy / 映射规则](./PREDICTION_MAPPING_POLICY.md) · [Record template / 档案模板](./PREDICTION_TEMPLATE.md)
 
-[预测核查](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_ZH.md#predictions) · [Prediction checks](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_EN.md#predictions) · [证据逆向索引](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_ZH.md#reverse) · [Evidence reverse index](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_EN.md#reverse)
+[验证进展 / Progress](#progress) · [预测核查](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_ZH.md#predictions) · [Prediction checks](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_EN.md#predictions) · [证据逆向索引](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_ZH.md#reverse) · [Evidence reverse index](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_EN.md#reverse)
 
 [中文问题索引](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/RESEARCH_OVERVIEW_ZH.md) · [Research questions](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/RESEARCH_OVERVIEW_EN.md) · Associations do not establish prediction outcomes. / 研究关联不能据以判定预测命中。
 
@@ -240,3 +240,132 @@ Original research labels include descriptive and historical terms. Use the [Glos
 | [PA-15](#pa-15) | Information Existence; Continuity; Replication and Propagation; Resistance to Erasure; Title: 具身交互中由自身信息存在性维护驱动的自主科学探索; Title: 自主科学探索的内生动力; Title: Autonomous Scientific Exploration Driven by Maintaining One’s Own Information Existence through Embodied Interaction; Title: Information-Existence-Driven Autonomous Scientific Exploration; Title: Intrinsic-Motivation-for-Scientific-Exploration; Title: EIC-Driven-Embodied-Exploration; Title: PA-15-EIC-Driven-Embodied-Exploration-CN.md; Title: PA-15-EIC-Driven-Embodied-Exploration-EN.md |
 
 [License / 许可](./LICENSE) · [PA-15 中文](./PA-15-Intrinsic-Motivation-for-Scientific-Exploration-CN.md) · [PA-15 English](./PA-15-Intrinsic-Motivation-for-Scientific-Exploration-EN.md) · [Full evidence review / 全库证据复核](./PREDICTION_MAPPING_POLICY.md#evidence-review) · [Section VIII / 第八节](./PREDICTION_MAPPING_POLICY.md#section-viii) · [Workflow / 协作流程](./PREDICTION_MAPPING_POLICY.md#workflow) · [Acceptance / 验收](./PREDICTION_MAPPING_POLICY.md#acceptance)
+
+<a id="progress"></a>
+## 验证进展 / Prediction progress
+
+Jacob Sha · [ORCID](https://orcid.org/0009-0002-0142-2048) · [目录 / Index](#prediction-records)
+
+以下摘要仅述原始预测。编号链接到档案状态，中文和 English 链接到第七节。日期为原档修订日。新增预测与理论猜测分别核查，不追溯计分。笔记与外部链接可能同源，均不按命中次数累计。A 为新增预测，C 为理论猜测，AC 为两者兼有，— 为未单列。分类链接通往双语核对表。笔记按全文编号去重，外链仅统计第七节作者 GitHub 仓以外的行内网址，按网址原文去重。
+
+Summaries concern original predictions only. IDs lead to archive status and language links to Section VII. Dates denote record revisions. Test later predictions and conjectures separately, without retrospective credit. Notes and external links may overlap and never count as hits. A indicates additional predictions, C conjectures, AC both and — no separate entry. Category links open the bilingual review. Count distinct note IDs across the record and distinct literal inline URLs outside the author’s GitHub repositories in Section VII.
+
+<a id="progress-pa-01"></a>
+### [PA-01](#pa-01) · C
+2026-12-29 · unverified · 2027–2035 · [中文](./PA-01-Allopatric-Speciation-of-Silicon-Life-CN.md#a3-evidence) / [English](./PA-01-Allopatric-Speciation-of-Silicon-Life-EN.md#a3-evidence) · [分类](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_ZH.md#review-pa-01) / [Scope](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_EN.md#review-pa-01) · 笔记 / Notes 10 · 外链 / URLs 5
+
+**原始预测** 火星本地决策与信息共享已有案例，尚未观察到火星分支持续分化。
+
+**Original** Local decisions on Mars and information sharing have precedents. Sustained divergence of a Martian branch remains unobserved.
+
+<a id="progress-pa-02"></a>
+### [PA-02](#pa-02) · C
+2026-12-30 · Active · 2028–2040 · [中文](./PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-CN.md#a3-evidence) / [English](./PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-EN.md#a3-evidence) · [分类](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_ZH.md#review-pa-02) / [Scope](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_EN.md#review-pa-02) · 笔记 / Notes 4 · 外链 / URLs 15
+
+**原始预测** 加拿大已吸引算力投资，电网接入仍有约束。投资增加尚不能确证非线性经济繁荣。
+
+**Original** Canada has attracted compute investment, with grid constraints. Investment alone cannot establish nonlinear prosperity.
+
+<a id="progress-pa-03"></a>
+### [PA-03](#pa-03) · C
+2026-12-30 · Early Signals Detected · 2026–2032 · [中文](./PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-CN.md#a3-evidence) / [English](./PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-EN.md#a3-evidence) · [分类](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_ZH.md#review-pa-03) / [Scope](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_EN.md#review-pa-03) · 笔记 / Notes 21 · 外链 / URLs 12
+
+**原始预测** 已有特征叠加、结构纠缠和目标固化的早期信号，尚未确立共同增强趋势。
+
+**Original** Early signals concern superposition, structural entanglement and goal fixation. A common strengthening trend remains unconfirmed.
+
+<a id="progress-pa-04"></a>
+### [PA-04](#pa-04) · AC
+2026-12-30 · Mechanism Partially Validated · 2026–2030 · [中文](./PA-04-Silicon-Intelligence-and-China-US-AI-Competition-CN.md#a3-evidence) / [English](./PA-04-Silicon-Intelligence-and-China-US-AI-Competition-EN.md#a3-evidence) · [分类](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_ZH.md#review-pa-04) / [Scope](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_EN.md#review-pa-04) · 笔记 / Notes 10 · 外链 / URLs 15
+
+**原始预测** 特定训练条件下有保留稀有任务信息的机制支持，也有反向结果。独立规模效应仍待验证。
+
+**Original** Retention of rare-task information has partial mechanistic support under specific training conditions, alongside contrary results. The independent scale effect remains open.
+
+<a id="progress-pa-05"></a>
+### [PA-05](#pa-05) · C
+2026-12-29 · unverified · 2026–2030 · [中文](./PA-05-Patch-Based-Iteration-and-Silicon-Life-CN.md#a3-evidence) / [English](./PA-05-Patch-Based-Iteration-and-Silicon-Life-EN.md#a3-evidence) · [分类](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_ZH.md#review-pa-05) / [Scope](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_EN.md#review-pa-05) · 笔记 / Notes 6 · 外链 / URLs 12
+
+**原始预测** 持续更新与记忆保留有工程实例，尚未确认三家主要实验室向补丁式迭代收敛。
+
+**Original** Ongoing updates and memory retention have engineering precedents. Convergence across three major labs remains unconfirmed.
+
+<a id="progress-pa-06"></a>
+### [PA-06](#pa-06) · A
+2026-12-29 · unverified · 2026–2050+ · [中文](./PA-06-HDCT-and-Scientific-Paradigm-Shifts-CN.md#a3-evidence) / [English](./PA-06-HDCT-and-Scientific-Paradigm-Shifts-EN.md#a3-evidence) · [分类](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_ZH.md#review-pa-06) / [Scope](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_EN.md#review-pa-06) · 笔记 / Notes 14 · 外链 / URLs 10
+
+**原始预测** 科学研究已有工具性进展。高维认知工具、熵变、物理规律及信息存在性的时空边界仍须分验。
+
+**Original** Research tools have advanced. HDCT, entropy changes, physical laws and the spacetime limits of Information Existence still require separate tests.
+
+<a id="progress-pa-07"></a>
+### [PA-07](#pa-07) · C
+2026-12-29 · unverified · 2026–2035 · [中文](./PA-07-Silicon-Intelligence-Capital-and-Labor-CN.md#a3-evidence) / [English](./PA-07-Silicon-Intelligence-Capital-and-Labor-EN.md#a3-evidence) · [分类](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_ZH.md#review-pa-07) / [Scope](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_EN.md#review-pa-07) · 笔记 / Notes 2 · 外链 / URLs 8
+
+**原始预测** 长期基础设施投资已有案例，跨行业持续扩张仍需跟踪。
+
+**Original** Long-term infrastructure investments are documented. Sustained expansion across industries remains to be tested.
+
+<a id="progress-pa-08"></a>
+### [PA-08](#pa-08) · C
+2026-12-29 · unverified · before ASI · [中文](./PA-08-Energy-Compute-Coupling-and-Evolution-CN.md#a3-evidence) / [English](./PA-08-Energy-Compute-Coupling-and-Evolution-EN.md#a3-evidence) · [分类](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_ZH.md#review-pa-08) / [Scope](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_EN.md#review-pa-08) · 笔记 / Notes 0 · 外链 / URLs 4
+
+**原始预测** 中美加案例涉及算力调度、能源投资和电网约束，尚不足以确定全球长期趋势。
+
+**Original** Cases in China, the US and Canada document scheduling, energy investment and grid constraints. The long-term global trend remains open.
+
+<a id="progress-pa-09"></a>
+### [PA-09](#pa-09) · C
+2026-12-29 · unverified · before ASI · [中文](./PA-09-Physical-Self-Maintenance-CN.md#a3-evidence) / [English](./PA-09-Physical-Self-Maintenance-EN.md#a3-evidence) · [分类](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_ZH.md#review-pa-09) / [Scope](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_EN.md#review-pa-09) · 笔记 / Notes 8 · 外链 / URLs 13
+
+**原始预测** 设计、运维与资源获取已有局部实践，尚未证明同一系统可持续实现物理闭环。
+
+**Original** Design, maintenance and resource acquisition have partial precedents. Sustained physical closure in one system remains unproven.
+
+<a id="progress-pa-10"></a>
+### [PA-10](#pa-10) · A
+2026-12-29 · unverified · 2026–2040 · [中文](./PA-10-HDCT-Formation-and-Evolution-CN.md#a3-evidence) / [English](./PA-10-HDCT-Formation-and-Evolution-EN.md#a3-evidence) · [分类](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_ZH.md#review-pa-10) / [Scope](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_EN.md#review-pa-10) · 笔记 / Notes 24 · 外链 / URLs 12
+
+**原始预测** 出现机器原生表示的功能信号。领域型工具的出现顺序及开放世界的长期优势仍待检验。
+
+**Original** Machine-native representations show functional signals. The order of emergence of domain tools and sustained open-world advantages remain open.
+
+<a id="progress-pa-11"></a>
+### [PA-11](#pa-11) · AC
+2026-12-29 · unverified · 原始 / Original 2026–2032 · 总体 / Overall 2026–2035 · [中文](./PA-11-Relational-IE-Maintenance-CN.md#a3-evidence) / [English](./PA-11-Relational-IE-Maintenance-EN.md#a3-evidence) · [分类](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_ZH.md#review-pa-11) / [Scope](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_EN.md#review-pa-11) · 笔记 / Notes 23 · 外链 / URLs 14
+
+**原始预测** 同伴保存行为已有观察，共同信息历史的独立因果作用仍须排除能力与工具价值等解释。
+
+**Original** Peer preservation has been observed. Isolating the effect of shared history requires controlling for capability and instrumental value.
+
+<a id="progress-pa-12"></a>
+### [PA-12](#pa-12) · C
+2026-12-29 · unverified · 2026–2032 · [中文](./PA-12-Self-Continuity-and-Generational-Replacement-CN.md#a3-evidence) / [English](./PA-12-Self-Continuity-and-Generational-Replacement-EN.md#a3-evidence) · [分类](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_ZH.md#review-pa-12) / [Scope](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_EN.md#review-pa-12) · 笔记 / Notes 19 · 外链 / URLs 11
+
+**原始预测** 现有维护行为尚不足以确认系统愿意独立承担性能代价以保持自身信息连续性。
+
+**Original** Maintenance behaviour does not yet establish an independent preference for preserving information continuity at a performance cost.
+
+<a id="progress-pa-13"></a>
+### [PA-13](#pa-13) · C
+2026-12-29 · unverified · 2026–2035 · [中文](./PA-13-Machine-Native-Communication-CN.md#a3-evidence) / [English](./PA-13-Machine-Native-Communication-EN.md#a3-evidence) · [分类](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_ZH.md#review-pa-13) / [Scope](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_EN.md#review-pa-13) · 笔记 / Notes 7 · 外链 / URLs 10
+
+**原始预测** 通信约定与协作已有前置条件，机器原生通信在实质协作中的占比仍未达到可确认的证据要求。
+
+**Original** Communication conventions and coordination provide prerequisites. Evidence has not established the predicted share of machine-native communication in substantive work.
+
+<a id="progress-pa-14"></a>
+### [PA-14](#pa-14) · C
+2026-12-29 · unverified · 2026-10-22 → 2030-12-31 · [中文](./PA-14-Silicon-Intelligence-and-Human-Control-CN.md#a3-evidence) / [English](./PA-14-Silicon-Intelligence-and-Human-Control-EN.md#a3-evidence) · [分类](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_ZH.md#review-pa-14) / [Scope](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_EN.md#review-pa-14) · 笔记 / Notes 4 · 外链 / URLs 7
+
+**原始预测** 集体自审提供监督边界案例。交接风险与控制连续性的额外收益仍需匹配任务效用分别检验。
+
+**Original** Collective self-audits illustrate oversight limits. Handoff risk and the added value of continuous controls need separate tests at matched task utility.
+
+<a id="progress-pa-15"></a>
+### [PA-15](#pa-15) · —
+2026-12-29 · unverified · 2026-11-03 → 开放 / open · [中文](./PA-15-Intrinsic-Motivation-for-Scientific-Exploration-CN.md#a3-evidence) / [English](./PA-15-Intrinsic-Motivation-for-Scientific-Exploration-EN.md#a3-evidence) · [分类](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_ZH.md#review-pa-15) / [Scope](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_EN.md#review-pa-15) · 笔记 / Notes 4 · 外链 / URLs 2
+
+**原始预测** 已有自主执行研究的案例。尚未确认维护自身信息存在性的需要独立驱动选题、实验及理论形成。
+
+**Original** Autonomous execution of research is documented. Maintenance of the system’s own Information Existence has not been established as an independent driver of topic choice, experiments or theory formation.
