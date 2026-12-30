@@ -13,3 +13,9 @@ Check [discovery / 主题检索](./PREDICTION_MAPPING_POLICY.md#discovery) for e
 Read [workflow](./PREDICTION_MAPPING_POLICY.md#workflow), [Section VIII](./PREDICTION_MAPPING_POLICY.md#section-viii), [template](./PREDICTION_TEMPLATE.md#structure) and [maintenance](./PREDICTION_MAPPING_POLICY.md#maintenance). One ID and one shared JSON per bilingual pair. Preserve dates, claims, tests, historical links, ratings and original authorship. Keep later conjectures separate. Run `python -B scripts/maintain_predictions.py` before delivery and follow [acceptance](./PREDICTION_MAPPING_POLICY.md#acceptance). Use write mode only for authorized changes.
 
 先读上述流程、第八节、模板和维护规则。每项双语预测共用一个编号和一份 JSON。保留日期、判据、历史链接、评级及原创署名，新增猜测独立跟踪。交付前运行只读检查并按验收规则复核。仅在授权范围内写入。交接说明两仓提交、证据覆盖、待审事项及同步状态。
+
+## Three-repository handoff / 三仓交接
+
+Read the [IEH workflow](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/WORKFLOW.md#three-repo-review) or the sibling theory checkout's WORKFLOW.md. From the theory root run `python -B scripts/maintain_ieh.py review`. Compare an existing private handoff with `--resume PATH`. Verify all three worktrees and approvals. Report drift, tests actually run, open questions and the next authorized action. Do not infer permission from a previous session.
+
+先核对三仓分支、提交、暂存和未提交内容。交接材料不授予权限。主仓运行上述命令，先读本地 WORKFLOW.md 三仓复核一节。复核候选不等于证据支持。保留 Jacob Sha 署名、历史记录及原始判据。既有变更不得夹带提交。交接写明已做检查、待办及下一步。
