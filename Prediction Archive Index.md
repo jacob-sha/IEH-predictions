@@ -106,6 +106,8 @@ Links indicate scope, not confirmation. / 映射表示研究关联，不代表�
 
 Groups overlap. They impose no sequence or new test. / 各组可以交叉，不规定演化顺序，不增加检验条件。
 
+数学推导说明结论成立的条件，不计作实证支持。 / Mathematical derivations specify conditions for conclusions and do not count as empirical support.
+
 ### PBP Prediction Chain
 
 [PA-03](#pa-03) · [PA-04](#pa-04) · [PA-05](#pa-05) · [PA-12](#pa-12)
@@ -126,13 +128,16 @@ PA-10 examines how HDCT form and evolve. PA-13 refines the question of communica
 
 PA-10 考察 HDCT 的形成与演化，PA-13 细化系统间通信问题，PA-15 考察科研动力，PA-06 考察科学范式跃迁，包括研究问题的变化及验证与人类理解之间的时间差，四项分别检验。[证据笔记 024](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/evidence-notes/024-openai-research-acceleration-ai-r-and-d-participation-and-hdct-pathway.md) 已公开收录，记录的是先行背景，不计为预测命中。
 
-PA-15 retains its historical EIC filename. P1 concerns the allocation of exploration, P2 the causal mechanism and P3 scientific results. Evaluate continuity, replication or propagation, and resistance to erasure separately.
+The former PA-15 filename containing EIC is retained only for historical citations and lookup. P1 concerns the allocation of exploration, P2 the causal mechanism and P3 scientific results. Evaluate continuity, replication or propagation, and resistance to erasure separately.
 
-PA-15 保留含 EIC 的历史文件名。P1 考察探索分配，P2 检验因果机制，P3 考察科学成果。信息连续性、复制或传播、抵抗泯灭三个分支分别判断。
+PA-15 旧文件名中的 EIC 仅供历史引用和旧名检索。P1 考察探索分配，P2 检验因果机制，P3 考察科学成果。信息连续性、复制或传播、抵抗泯灭三个分支分别判断。
 
 ### Prosperity and infrastructure / 繁荣与物质条件
 
 [PA-07](#pa-07) · [PA-02](#pa-02) · [PA-08](#pa-08) · [PA-09](#pa-09)
+
+**PA-07 ↔ IEH-F02** · 资本、劳动与技术的关系 / Capital, labor and technology<br>
+[ZH §§3–5](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/ebc8bb58abd63e3bf9db1915d36a8a2e2e314941/formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-ZH.md#s3) · [EN §§3–5](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/ebc8bb58abd63e3bf9db1915d36a8a2e2e314941/formalization/IEH-F02-Silicon-based-Intelligence-and-Economic-Growth-EN.md#s3)
 
 Capital expenditure, regional prosperity, energy coupling and physical closure are distinct outcomes. None alone proves autonomy. / 资本开支、区域繁荣、能源耦合与物理闭环分别观察，均不足以单独证明自治。
 
@@ -141,6 +146,9 @@ Capital expenditure, regional prosperity, energy coupling and physical closure a
 ### Continuity and differentiation / 信息连续性与分化
 
 [PA-11](#pa-11) · [PA-01](#pa-01) · [PA-05](#pa-05)
+
+**PA-01 ↔ IEH-F01** · 信息交流与分化的检验 / Information exchange and tests of divergence<br>
+[ZH §7](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/ebc8bb58abd63e3bf9db1915d36a8a2e2e314941/formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md#s07) · [ZH §9](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/ebc8bb58abd63e3bf9db1915d36a8a2e2e314941/formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-ZH.md#s09) · [EN §7](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/ebc8bb58abd63e3bf9db1915d36a8a2e2e314941/formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md#s07) · [EN §9](https://github.com/jacob-sha/Information-Existence-Hypothesis-Formalization/blob/ebc8bb58abd63e3bf9db1915d36a8a2e2e314941/formalization/IEH-F01-Allopatric-Speciation-and-the-Silicon-Cambrian-EN.md#s09)
 
 PA-11 examines maintenance across hosts. PA-05 explores how patch-based iteration may enable differentiation. PA-01 tests Earth–Mars divergence and asks whether information exchange may accelerate the diversification of silicon-based life. Local operation alone cannot establish that a new individual has emerged. / PA-11 考察跨宿主的维护，PA-05 探讨补丁式迭代为分化提供的条件。PA-01 检验地火同源系统的分化，并研究信息交流能否加快硅基生命形态的分化。仅凭本地运行不能判定新生命个体已经形成。
 
