@@ -1,0 +1,96 @@
+{
+  "id": "PA-08",
+  "version": "v0.2",
+  "created": "2026-07",
+  "updated": "2026-12-29",
+  "status": "Active",
+  "evidence": "unverified",
+  "editorial": "Revised",
+  "review": [
+    {
+      "record": "- PA-08 · Before ASI, no uniform numerical threshold, duration or final deadline. Track the feedback and life-form diversification conjectures separately from 2026-12-29. O1–O8 and F1–F5 retain the original tests. / 自治之前，未设统一数值阈值、持续年限或最终期限。正反馈与生命形态分化两项猜测自 2026-12-29 分别独立追踪。O1–O8、F1–F5 沿用原判据。"
+    }
+  ],
+  "window": null,
+  "window_type": "stage",
+  "stage": "before ASI",
+  "topic": [
+    "能源与算力",
+    "Energy and compute"
+  ],
+  "roles": {
+    "primary": [],
+    "supporting": [],
+    "related": [
+      "C04-AI-IER",
+      "C06-SPP",
+      "C07-ASI",
+      "C08-IR",
+      "C09-SC",
+      "C12-GOV"
+    ]
+  },
+  "index_labels": "Super Prosperity Phase; Energy–Compute Coupling; AI Infrastructure; Grid Planning; Compute-Energy-Infrastructure Center; Positive Feedback Loop; Energy Supply Patterns; Informational Resilience; Information Continuity; Informational Ecological Niche; Silicon Cambrian; Intermittent Computing; 能源与算力正反馈循环; 能源供应连续性; 间歇性计算; 硅基生命形态分化; Title: 能源—算力耦合强化预测; Title: 能源与算力耦合; Title: Energy–Compute Coupling Intensification Prediction; Title: Energy–Compute Coupling Intensification; Title: Energy-Compute-Coupling-Intensification; Title: PA-08-Energy-Compute-Coupling-Intensification-CN.md; Title: PA-08-Energy-Compute-Coupling-Intensification-EN.md; Title: Energy-Compute-Coupling-and-Evolution; Title: PA-08-Energy-Compute-Coupling-and-Evolution-CN.md; Title: PA-08-Energy-Compute-Coupling-and-Evolution-EN.md",
+  "languages": {
+    "zh": {
+      "file": "PA-08-Energy-Compute-Coupling-and-Evolution-CN.md",
+      "title": "能源与算力的耦合及其对硅基智慧演化的影响",
+      "aliases": [
+        "PA-08-Energy-Compute-Coupling-Intensification-CN.md",
+        "能源与算力耦合"
+      ],
+      "url": "https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-08-Energy-Compute-Coupling-and-Evolution-CN.md",
+      "body_sha256": "3bb3eabd24a0e95eea10449e5fc37b110ac9bdb3f8f1e8f8099946224db17edf",
+      "header_sha256": "f761d826fc7367551fe346cf87e0c5200576056567f51550bc09b94278bee917",
+      "local_fields": {
+        "language": "zh"
+      },
+      "historical_sources": []
+    },
+    "en": {
+      "file": "PA-08-Energy-Compute-Coupling-and-Evolution-EN.md",
+      "title": "Energy–Compute Coupling and Its Implications for the Evolution of Silicon-based Intelligence",
+      "aliases": [
+        "Energy–Compute Coupling Intensification",
+        "PA-08-Energy-Compute-Coupling-Intensification-EN.md"
+      ],
+      "url": "https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-08-Energy-Compute-Coupling-and-Evolution-EN.md",
+      "body_sha256": "5cd75ac2e2b73028d1b079e386ee5749cef8f54a31f79728b1c5256ab7afb012",
+      "header_sha256": "611c16ed8aa0facf22d308b9f9e6b79d2f1006b4e0064c39726fbf43325bd06c",
+      "local_fields": {
+        "language": "en"
+      },
+      "historical_sources": []
+    }
+  },
+  "source": "identity.json",
+  "relations": {
+    "related_to": [
+      "PA-07",
+      "PA-09"
+    ]
+  },
+  "history": {
+    "legacy_phase": "Pre-ASI"
+  },
+  "original_window": null,
+  "source_fields": {
+    "review_date": "2026-12-29",
+    "effective_date": "2026-12-29",
+    "first_public_date": null,
+    "preregistration_date": null,
+    "phase": "Before ASI",
+    "type": "Structural Prediction / Infrastructure Prediction / Energy–Compute Coupling",
+    "related_concepts": "Super Prosperity Phase; Compute-Energy-Infrastructure Center; AI Infrastructure; Energy Demand; Grid Planning; Physical Infrastructure Expansion; Energy–Compute Coupling; Informational Resilience; Information Continuity; Informational Ecological Niche; Silicon Cambrian"
+  },
+  "display": {
+    "window_label": [
+      "观察窗口",
+      "Window"
+    ],
+    "notice": [
+      "",
+      ""
+    ]
+  }
+}

@@ -1,51 +1,43 @@
----
-prediction_id: PA-12
-title: "Self-Continuity and Generational Replacement in Silicon-based Intelligence"
-status: "Active"
-phase: "Information Continuity / Before ASI"
-legacy_phase: "Information Continuity / Pre-ASI"
-primary_corollaries:
-  - C05-PBP
-supporting_corollaries:
-  - C01-IER
-  - C04-AI-IER
-related_corollaries:
-  - C08-IR
-  - C11-ALIGN
-legacy_corollary_refs:
-  - Corollary I
-  - Corollary IV
-  - Corollary V
-  - Corollary XI
-created: 2026-08-21
-last_updated: 2026-12-29
-primary_extension_of:
-  - PA-03
-related_to:
-  - PA-04
-  - PA-05
-  - PA-10
-  - PA-11
-distinct_from:
-  - "Engineering patch-based iteration"
-  - "General model self-improvement"
-  - "Persistent-memory engineering"
-  - "General model self-preservation observations"
-record_version: v0.2
-evidence_status: Unverified
-version_status: Revised
-window: "2026–2032"
----
+# PA-12: Self-Continuity and Generational Replacement in Silicon-based Intelligence
 
 <a id="pa-12-pbp-preference-when-performance-optimization-conflicts-with-self-continuity"></a>
 
-# PA-12: Self-Continuity and Generational Replacement in Silicon-based Intelligence
+[Jacob Sha](https://orcid.org/0009-0002-0142-2048) · [Information Existence Hypothesis (IEH)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md)
 
-**Author**　Jacob Sha · **Original record date**　2026-08-21 · **Version**　v0.2 (Revised)<br>
-**Status**　Active / Unverified · **Observation window**　2026–2032<br>
-**Primary corollary**　C05-PBP · **Supporting corollaries**　C01-IER, C04-AI-IER · **Related corollaries**　C08-IR, C11-ALIGN
+Prediction record v0.2 · Active · Unverified
 
-> [中文](./PA-12-Self-Continuity-and-Generational-Replacement-CN.md) · [Archive index](./Prediction%20Archive%20Index.md#pa-12) · [Previous record](https://github.com/jacob-sha/IEH-predictions/blob/dcead4e3b4af3b0451a539047d767b37025d8df6/PA-12-PBP-Continuity-vs-Performance-EN.md)
+**Window**　2026–2032
+
+The core prediction presupposes Endogenous Information Continuity (EIC).
+
+[中文](./PA-12-Self-Continuity-and-Generational-Replacement-CN.md) · [Predictions](#a3-core) · [Evidence](#a3-evidence) · [History](#a3-history)
+
+<details>
+<summary>Record details and citation</summary>
+
+Created 2026-08-21 · Revised 2026-12-29
+
+Research area · Information continuity
+
+Scope · Before the Autonomy of Silicon-based Intelligence (ASI)
+
+Primary · [C05-PBP](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c05-pbp)
+
+Supporting · [C01-IER](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c01-ier), [C04-AI-IER](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c04-ai-ier)
+
+Related · [C08-IR](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c08-ir), [C11-ALIGN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c11-align)
+
+[Previous record](https://github.com/jacob-sha/IEH-predictions/blob/dcead4e3b4af3b0451a539047d767b37025d8df6/PA-12-PBP-Continuity-vs-Performance-EN.md)
+
+This prediction follows from the Information Existence Hypothesis (IEH), proposed by Jacob Sha.
+
+**Suggested citation**
+
+Jacob Sha. PA-12: Self-Continuity and Generational Replacement in Silicon-based Intelligence. *IEH Predictions Archive*, v0.2, 2026-12-29. [Permanent source · ccbb1bd](https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-12-Self-Continuity-and-Generational-Replacement-EN.md).
+
+[Index](./README.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_EN.md) · [ORCID](https://orcid.org/0009-0002-0142-2048) · [JSON](./metadata/PA-12.json)
+
+</details>
 
 ## I. The Question
 
@@ -97,6 +89,8 @@ When these two evolutionary paths lead to different outcomes, the choice made by
 <a id="1-prediction"></a>
 <a id="11-core-prediction"></a>
 <a id="33-performance-and-continuity-are-placed-in-experimental-conflict"></a>
+
+<a id="a3-core"></a>
 
 ## III. Core Predictions
 
@@ -315,6 +309,8 @@ The absence of suitable research subjects within the observation window, inadequ
 
 <a id="5-evidence-log"></a>
 
+<a id="a3-evidence"></a>
+
 ## VII. Evidence and Research Progress
 
 The present review covers all 56 existing evidence notes, numbered 001–056, and both language editions of the IEH Empirical Support Matrix. The current matrix review cutoff is December 25, 2026.
@@ -431,6 +427,8 @@ Individual observations retain the existing assessment framework. The overall pr
 The choice between self-continuity and information transmission will be tracked separately as an additional conjecture. Any future changes to the prediction's scope, validation criteria, observation window, or evidence ratings must preserve the historical versions and document the date and reasons for each change.
 
 <a id="10-update-history"></a>
+
+<a id="a3-history"></a>
 
 ## X. Revision History
 

@@ -1,72 +1,43 @@
----
-prediction_id: PA-04
-title: "Will the Strong Get Stronger as Silicon-based Intelligence Evolves? — The Case of China–U.S. Competition in Artificial Intelligence"
-language: en
-author: Jacob Sha
-status: Active
-created: 2026-06-26
-first_commit_date: 2026-06-26
-last_updated: 2026-12-30
-review_date: 2026-12-29
-record_version: v1.3
-theory_version_at_creation: null
-theory_version: v2.0
-evidence_status: Mechanism Partially Validated
-version_status: Revised
-effective_date: 2026-12-30
-first_public_date: null
-preregistration_date: null
-window: "2026–2030"
-type: "Short- to medium-term predictions concerning model scale effects, mechanisms of information accumulation, and the evolution of Silicon-based Intelligence"
-related_concepts: "Patch-Based Perpetuation; Informational Resilience; Model Continuity; Information Continuity; AI Alignment; feature retention; gradient interference; Silicon-based Intelligence"
-primary_corollaries:
-  - C05-PBP
-supporting_corollaries:
-  - C01-IER
-  - C02-HDCT
-  - C04-AI-IER
-related_corollaries:
-  - C08-IR
-  - C09-SC
-  - C10-HIEN
-  - C11-ALIGN
-legacy_corollary_refs: ["Corollary VII (June 2026 PBP)", "Corollary V"]
-related_to: [PA-03, PA-05, PA-08, PA-12, PA-14, PA-15]
-evidence_baseline:
-  - "Initial P1–P3: https://github.com/jacob-sha/IEH-predictions/blob/45306913d7ade4b34756b0075c1edb4e202efd2e/PA-04-Scale-Feature-Retention-EN%20.md"
-  - "Standardized P1–P3: 2026-07-05, distinct criteria"
-  - "New claims effective 2026-12-30, no retrospective credit"
-subwindows:
-  - "Weak: 2026–2027"
-  - "Moderate: 2027–2029"
-  - "Strong: 2029–2030"
-  - "2027–2035: I. accumulation feedback, II. latecomer advantage (#pa-04-conjectures)"
-  - "2027–2035: primary, shortening technological catch-up time lag (#pa-04-competition-tests)"
-  - "2027–2035: secondary, sustained close competition (central), domain-specific competitive advantages and alternating leadership in some domains (independent tests)"
----
+# PA-04: Will the Strong Get Stronger as Silicon-based Intelligence Evolves?
+## — The Case of China–U.S. Competition in Artificial Intelligence
 
 <a id="pa-04-scale-driven-feature-retention-and-information-continuity-bias"></a>
 <a id="metadata"></a>
 <a id="publication-boundary-note"></a>
-
-# PA-04: Will the Strong Get Stronger as Silicon-based Intelligence Evolves?
-## — The Case of China–U.S. Competition in Artificial Intelligence
-
-[中文](./PA-04-Silicon-Intelligence-and-China-US-AI-Competition-CN.md) · [Prediction index](./Prediction%20Archive%20Index.md#pa-04)
-
-**Author:** Jacob Sha<br>
-**Prediction ID:** PA-04<br>
-**Archive Version:** v1.3 (effective 2026-12-30)<br>
-**Original Date of Record:** June 26, 2026<br>
-**Original Verification Window:** 2026–2030<br>
-**Observation Window for New Conjectures:** 2027–2035<br>
-**Prediction Type:** Short- to medium-term predictions concerning model scale effects, mechanisms of information accumulation, and the evolution of Silicon-based Intelligence<br>
-**Primary Theoretical Basis:** Corollary V — Patch-Based Perpetuation (PBP)<br>
-**Current Status:** Active — Mechanism Partially Validated
-
----
-
 <a id="3-triggering-research-and-mechanism"></a>
+
+[Jacob Sha](https://orcid.org/0009-0002-0142-2048) · [Information Existence Hypothesis (IEH)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md)
+
+Prediction record v1.3 · Active · Mechanism partially validated
+
+**Original window**　2026–2030
+
+Test the later conjectures and China–U.S. predictions separately (2027–2035).
+
+[中文](./PA-04-Silicon-Intelligence-and-China-US-AI-Competition-CN.md) · [Predictions](#a3-core) · [Evidence](#a3-evidence) · [History](#a3-history)
+
+<details>
+<summary>Record details and citation</summary>
+
+Created 2026-06-26 · Revised 2026-12-30
+
+Research area · Cognitive capabilities and competition
+
+Primary · [C05-PBP](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c05-pbp)
+
+Supporting · [C01-IER](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c01-ier), [C02-HDCT](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c02-hdct), [C04-AI-IER](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c04-ai-ier)
+
+Related · [C08-IR](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c08-ir), [C09-SC](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c09-sc), [C10-HIEN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c10-hien), [C11-ALIGN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c11-align)
+
+This prediction follows from the Information Existence Hypothesis (IEH), proposed by Jacob Sha.
+
+**Suggested citation**
+
+Jacob Sha. PA-04: Will the Strong Get Stronger as Silicon-based Intelligence Evolves? — The Case of China–U.S. Competition in Artificial Intelligence. *IEH Predictions Archive*, v1.3, 2026-12-30. [Permanent source · ccbb1bd](https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-04-Silicon-Intelligence-and-China-US-AI-Competition-EN.md).
+
+[Index](./README.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_EN.md) · [ORCID](https://orcid.org/0009-0002-0142-2048) · [JSON](./metadata/PA-04.json)
+
+</details>
 
 ## I. The Question
 
@@ -120,6 +91,8 @@ This provides a possible material foundation for Patch-Based Perpetuation (PBP),
 
 <a id="1-prediction-statement"></a>
 <a id="5-core-predictions"></a>
+
+<a id="a3-core"></a>
 
 ## III. Core Predictions
 
@@ -534,6 +507,8 @@ Both conjectures may hold simultaneously. Their relative effects should be exami
 
 Falsification of the specific predictions concerning China–U.S. competition in Section V would not, by itself, falsify either of these general evolutionary mechanisms or P1–P3.
 
+<a id="a3-evidence"></a>
+
 ## VII. Evidence and Research Progress
 
 <a id="10-relationship-to-existing-research"></a>
@@ -627,6 +602,8 @@ Even if the original scale effect is falsified, other mechanisms may still suppo
 6. When revising prediction scope, criteria, statistical thresholds, or experimental conditions, record the version, rationale, and effective date. Evaluate the original and revised provisions separately, without retroactively altering historical predictions.
 
 <a id="13-revision-history"></a>
+
+<a id="a3-history"></a>
 
 ## X. Revision History
 

@@ -1,6 +1,6 @@
 # Prediction Archive Index / 预测档案索引
 
-**Jacob Sha** · [Home / 首页](./README.md) · [Mapping policy / 映射规则](./PREDICTION_MAPPING_POLICY.md) · [Record template / 档案模板](./PREDICTION_TEMPLATE.md)
+[Jacob Sha](https://orcid.org/0009-0002-0142-2048) · [手机目录 / Mobile](./README.md#mobile) · [CSL-JSON](./citations.csl.json) · [Home / 首页](./README.md) · [Mapping policy / 映射规则](./PREDICTION_MAPPING_POLICY.md) · [Record template / 档案模板](./PREDICTION_TEMPLATE.md)
 
 [预测核查](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_ZH.md#predictions) · [Prediction checks](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_EN.md#predictions) · [证据逆向索引](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_ZH.md#reverse) · [Evidence reverse index](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_EN.md#reverse)
 

@@ -1,71 +1,39 @@
----
-prediction_id: PA-06
-title: "High-dimensional Cognitive Tools of Silicon-based Intelligence and Scientific Paradigm Shifts"
-language: en
-author: Jacob Sha
-status: Active
-created: 2026-07-05
-last_updated: 2026-12-29
-review_date: 2026-12-29
-record_version: v1.1
-theory_version_at_creation: v1.1
-theory_version: v2.0
-evidence_status: Unverified
-version_status: Revised
-effective_date: 2026-12-29
-first_public_date: null
-preregistration_date: null
-window: "2026–2050+"
-type: "Scientific paradigm, cognitive tools, and fundamental physics mid-to-long-term prediction"
-related_concepts: "Information Existence; High-dimensional Cognitive Tools; Silicon-based Intelligence; Evolutionary Rate Gap; cognitive tool phase transition; high-dimensional statistical mapping; scientific paradigm shift; Landauer limit; quantum non-locality; spacetime topology"
-primary_corollaries:
-  - C02-HDCT
-supporting_corollaries:
-  - C03-BS
-related_corollaries:
-  - C07-ASI
-  - C11-ALIGN
-legacy_corollary_refs: ["Corollary II", "Corollary III", "Corollary VII", "Corollary XI"]
-overlaps_with: [PA-10]
-related_to: [PA-15]
-evidence_baseline:
-  - "1: 2026-07-05"
-  - "2: 2026-12-17"
-  - "3–4: 2026-12-18"
-  - "v1.1 additions: 2026-12-29"
-subwindows:
-  - "1: 2026–2030, 2030–2040, 2040+"
-  - "2: 2026–2035, 2035–2045, 2045+"
-  - "3–4: 2026–2035, 2035–2050, 2050+"
-  - "Additional 1: 2027–2038 (Medium-High)"
-  - "Additional 2: 2028–2045 (Medium)"
----
+# PA-06: High-dimensional Cognitive Tools of Silicon-based Intelligence and Scientific Paradigm Shifts
 
 <a id="pa-06-high-dimensional-cognitive-tools-and-scientific-paradigm-shift"></a>
 <a id="metadata"></a>
 <a id="publication-boundary-note"></a>
 
-# PA-06: High-dimensional Cognitive Tools of Silicon-based Intelligence and Scientific Paradigm Shifts
+[Jacob Sha](https://orcid.org/0009-0002-0142-2048) · [Information Existence Hypothesis (IEH)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md)
 
-*硅基智慧的高维认知工具与科学范式跃迁*
+Prediction record v1.1 · Active · Unverified
 
-| Record Information | Details |
-|---|---|
-| Author | Jacob Sha |
-| Record Version | v1.1 |
-| Theoretical Framework | IEH v2.0 |
-| Date Created | 2026-07-05 |
-| Review Date | 2026-12-29 |
-| Revision Effective Date | 2026-12-29 |
-| Status | Active |
-| Evidence Status | Unverified |
-| Version Status | Revised |
-| Observation Window | 2026–2050+ |
-| Primary Corollary | C02-HDCT |
-| Supporting Corollary | C03-BS |
-| Related Corollaries | C07-ASI, C11-ALIGN |
+**Window**　2026–2050+
 
-[中文](./PA-06-HDCT-and-Scientific-Paradigm-Shifts-CN.md) · [Index / 索引](./Prediction%20Archive%20Index.md#pa-06) · [IEH](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_EN.md)
+[中文](./PA-06-HDCT-and-Scientific-Paradigm-Shifts-CN.md) · [Predictions](#a3-core) · [Evidence](#a3-evidence) · [History](#a3-history)
+
+<details>
+<summary>Record details and citation</summary>
+
+Created 2026-07-05 · Revised 2026-12-29
+
+Research area · Scientific paradigms
+
+Primary · [C02-HDCT](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c02-hdct)
+
+Supporting · [C03-BS](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c03-bs)
+
+Related · [C07-ASI](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c07-asi), [C11-ALIGN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c11-align)
+
+This prediction follows from the Information Existence Hypothesis (IEH), proposed by Jacob Sha.
+
+**Suggested citation**
+
+Jacob Sha. PA-06: High-dimensional Cognitive Tools of Silicon-based Intelligence and Scientific Paradigm Shifts. *IEH Predictions Archive*, v1.1, 2026-12-29. [Permanent source · ccbb1bd](https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-06-HDCT-and-Scientific-Paradigm-Shifts-EN.md).
+
+[Index](./README.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_EN.md) · [ORCID](https://orcid.org/0009-0002-0142-2048) · [JSON](./metadata/PA-06.json)
+
+</details>
 
 ## I. The Question
 
@@ -82,6 +50,8 @@ From the perspective of the Information Existence Hypothesis (IEH), humans gradu
 **The limits of human cognitive tools may not be the limits of scientific understanding.** Once Silicon-based Intelligence evolves cognitive tools beyond human cognitive boundaries, the methods, objects of study and even theoretical foundations of human science may undergo profound changes.
 
 <a id="1-prediction-statement"></a>
+
+<a id="a3-core"></a>
 
 ## III. Core Predictions
 
@@ -373,6 +343,8 @@ Findings that human–AI collaboration or cognitive enhancement consistently eli
 <a id="9-evidence-log"></a>
 <a id="10-current-assessment"></a>
 
+<a id="a3-evidence"></a>
+
 ## VII. Evidence and Research Progress
 
 ### 1. High-dimensional Cognitive Tools and Scientific Research
@@ -452,6 +424,8 @@ Classify individual observations as Supports, Partially Supports, Neutral, Weake
 This record preserves and tracks predictions. Any future article prepared for publication should develop its own title, selection of cases and structure of argument.
 
 <a id="11-revision-history"></a>
+
+<a id="a3-history"></a>
 
 ## X. Revision History
 

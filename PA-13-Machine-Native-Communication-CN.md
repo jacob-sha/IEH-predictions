@@ -1,35 +1,39 @@
----
-prediction_id: PA-13
-title: "硅基智慧之间的机器原生通信"
-status: "Active"
-phase: "AI Research Automation / HDCT Pathway"
-primary_corollaries:
-  - C02-HDCT
-supporting_corollaries: []
-related_corollaries:
-  - C11-ALIGN
-legacy_corollary_refs:
-  - Corollary II
-refines:
-  - PA-10
-created: 2026-09-10
-last_updated: 2026-12-29
-record_version: v0.2
-evidence_status: Unverified
-version_status: Revised
-window: "2026–2035"
-review_schedule: [2030]
----
+# PA-13：硅基智慧之间的机器原生通信
 
 <a id="pa-13agent-主导-ai-研发中的机器原生通信"></a>
 
-# PA-13：硅基智慧之间的机器原生通信
+[Jacob Sha](https://orcid.org/0009-0002-0142-2048) · [信息存在性假说（IEH）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md)
 
-**作者**　Jacob Sha · **首次建档**　2026-09-10 · **预测版本**　v0.2（修订版）<br>
-**预测状态**　Active / 尚未验证 · **预测窗口**　2026—2035年，2030年中期审查<br>
-**主要关联推论**　C02-HDCT · **相关推论**　C11-ALIGN
+预测档案 v0.2 · 持续追踪 · 尚未验证
 
-> [English](./PA-13-Machine-Native-Communication-EN.md) · [预测档案索引](./Prediction%20Archive%20Index.md#pa-13) · [修订前原文 v0.1](https://github.com/jacob-sha/IEH-predictions/blob/f635fe683d4a583130f654997182f0c6c7453080/PA-13-Machine-Native-Agent-Communication-CN.md)
+**观察窗口**　2026–2035
+
+[English](./PA-13-Machine-Native-Communication-EN.md) · [核心预测](#a3-core) · [证据](#a3-evidence) · [修订记录](#a3-history)
+
+<details>
+<summary>档案详情与引用</summary>
+
+首次建档 2026-09-10 · 修订 2026-12-29
+
+研究领域 · 人工智能研究自动化
+
+2030 年中期复核。
+
+主要推论 · [C02-HDCT](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c02-hdct)
+
+相关推论 · [C11-ALIGN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c11-align)
+
+[修订前原文 v0.1](https://github.com/jacob-sha/IEH-predictions/blob/f635fe683d4a583130f654997182f0c6c7453080/PA-13-Machine-Native-Agent-Communication-CN.md)
+
+本预测依据 Jacob Sha 提出的信息存在性假说（IEH）推演。
+
+**推荐引用**
+
+Jacob Sha. PA-13：硅基智慧之间的机器原生通信. *IEH Predictions Archive*, v0.2, 2026-12-29. [原文固定链接 · ccbb1bd](https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-13-Machine-Native-Communication-CN.md).
+
+[预测目录](./README.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_ZH.md) · [ORCID](https://orcid.org/0009-0002-0142-2048) · [JSON](./metadata/PA-13.json)
+
+</details>
 
 ## 一、问题的提出
 
@@ -61,6 +65,8 @@ review_schedule: [2030]
 
 <a id="1-预测"></a>
 <a id="11-核心预测"></a>
+
+<a id="a3-core"></a>
 
 ## 三、核心预测
 
@@ -212,6 +218,8 @@ Agent 数量增加、运行时间延长、陌生缩写、加密信息、乱码�
 
 <a id="5-证据日志"></a>
 
+<a id="a3-evidence"></a>
+
 ## 七、证据与研究进展
 
 本次复核覆盖第001—056号全部证据笔记及中英文实证支持矩阵，矩阵现有审查截止日期为2026年12月25日。
@@ -279,6 +287,8 @@ C11-ALIGN 与本项预测的关联主要体现在通信内容的可理解性、�
 新增理论猜测单独追踪，任何判据或评级调整均应保留原有记录及调整理由。
 
 <a id="10-更新记录"></a>
+
+<a id="a3-history"></a>
 
 ## 十、历史修订记录
 

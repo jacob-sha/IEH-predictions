@@ -1,63 +1,42 @@
----
-prediction_id: PA-07
-title: "The Evolution of Silicon-based Intelligence and the Restructuring of the Relationship Between Capital and Labor"
-language: en
-author: Jacob Sha
-status: Active
-created: "2026-07"
-last_updated: 2026-12-29
-review_date: 2026-12-29
-record_version: v1.1
-evidence_status: Unverified
-version_status: Revised
-effective_date: 2026-12-29
-first_public_date: null
-preregistration_date: null
-phase: "Before ASI"
-legacy_phase: "Pre-ASI"
-confidence_level: Medium-High
-window: "2026–2035"
-next_review_window: "2027"
-type: "Macroeconomics / Infrastructure / Capital Allocation / Industrial Structure"
-related_concepts: "Super Prosperity Phase; Material Basis; Compute-Energy-Infrastructure Center; AI Infrastructure Capex; Physical Infrastructure Expansion; AI Systems' Own Material Demand; AI Embodiment Demand; Physical Closure Threshold; Human-Participatory Prosperity; Silicon-Based Autonomous Expansion; Positive Feedback Loop; Capital and Labor; Capacity for Labor; High-dimensional Cognitive Tools; Silicon-based Intelligence at People’s Disposal; Displacement of Human Labor by Silicon-based Intelligence"
-primary_corollaries:
-  - C06-SPP
-supporting_corollaries:
-  - C02-HDCT # Conjecture 3 only
-  - C07-ASI
-  - C12-GOV # Placeholder
-  - C13-WAR # Placeholder
-related_corollaries: []
-related_to: [PA-02, PA-08, PA-09]
----
+# PA-07: The Evolution of Silicon-based Intelligence and the Restructuring of the Relationship Between Capital and Labor
 
 <a id="pa-07-ai-infrastructure-capex-structural-expansion-prediction"></a>
 <a id="ai-infrastructure-capex-structural-expansion-prediction"></a>
 <a id="metadata"></a>
 <a id="publication-boundary-note"></a>
 
-# PA-07: The Evolution of Silicon-based Intelligence and the Restructuring of the Relationship Between Capital and Labor
+[Jacob Sha](https://orcid.org/0009-0002-0142-2048) · [Information Existence Hypothesis (IEH)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md)
 
-*硅基智慧的演化与资本和劳动关系的重构*
+Prediction record v1.1 · Active · Unverified
 
-| Record Information | Details |
-| --- | --- |
-| Prediction ID | PA-07 |
-| Version | v1.1 |
-| Revision effective date | 2026-12-29 |
-| Version status | Revised |
-| Author | Jacob Sha |
-| First Recorded | July 2026 |
-| Tracking Status | Active |
-| Evidence Status | Unverified |
-| Original Confidence Level | Medium-High |
-| Original Verification Window | 2026–2035 |
-| Next Review Window | 2027 |
-| Primary Corollary | C06-SPP |
-| Supporting Corollaries | C02-HDCT (Conjecture 3 only), C07-ASI, C12-GOV (Placeholder), C13-WAR (Placeholder) |
-| Related Predictions | PA-02, PA-08, PA-09 |
+**Original window**　2026–2035
 
-[中文](./PA-07-Silicon-Intelligence-Capital-and-Labor-CN.md) · [Index / 索引](./Prediction%20Archive%20Index.md#pa-07) · [IEH](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_EN.md)
+[中文](./PA-07-Silicon-Intelligence-Capital-and-Labor-CN.md) · [Predictions](#a3-core) · [Evidence](#a3-evidence) · [History](#a3-history)
+
+<details>
+<summary>Record details and citation</summary>
+
+Created 2026-07 · Revised 2026-12-29
+
+Research area · Capital and labor
+
+Scope · Before the Autonomy of Silicon-based Intelligence (ASI)
+
+Next review in 2027.
+
+Primary · [C06-SPP](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c06-spp)
+
+Supporting · [C02-HDCT](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c02-hdct), [C07-ASI](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c07-asi), C12-GOV (placeholder), C13-WAR (placeholder)
+
+This prediction follows from the Information Existence Hypothesis (IEH), proposed by Jacob Sha.
+
+**Suggested citation**
+
+Jacob Sha. PA-07: The Evolution of Silicon-based Intelligence and the Restructuring of the Relationship Between Capital and Labor. *IEH Predictions Archive*, v1.1, 2026-12-29. [Permanent source · ccbb1bd](https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-07-Silicon-Intelligence-Capital-and-Labor-EN.md).
+
+[Index](./README.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_EN.md) · [ORCID](https://orcid.org/0009-0002-0142-2048) · [JSON](./metadata/PA-07.json)
+
+</details>
 
 ## I. The Question
 
@@ -82,6 +61,8 @@ People can even use existing Silicon-based Intelligence to design more advanced 
 Silicon-based Intelligence may perform some of the functions of capital, supply labor directly, and advance technology. Capital accumulation, the expansion of the capacity for labor, and the evolution of Silicon-based Intelligence may thus form a positive feedback loop of unprecedented speed.
 
 <a id="1-prediction-statement"></a>
+
+<a id="a3-core"></a>
 
 ## III. Core Predictions
 
@@ -282,6 +263,8 @@ These circumstances do not directly falsify the original prediction. If long-ter
 <a id="9-evidence-log"></a>
 <a id="10-current-assessment"></a>
 
+<a id="a3-evidence"></a>
+
 ## VII. Evidence and Research Progress
 
 The review through December 29, 2026 covered IEH Evidence Notes 001–056, both language editions of the IEH Evidence Matrix, and relevant public research and disclosures.
@@ -390,6 +373,8 @@ Track the original prediction and the additional conjectures independently. Dist
 
 <a id="11-revision-history"></a>
 <a id="12-notes"></a>
+
+<a id="a3-history"></a>
 
 ## X. Revision History
 

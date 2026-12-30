@@ -1,31 +1,4 @@
----
-prediction_id: PA-08
-title: "能源与算力的耦合及其对硅基智慧演化的影响"
-language: zh
-author: Jacob Sha
-status: Active
-created: "2026-07"
-last_updated: 2026-12-29
-review_date: 2026-12-29
-record_version: v0.2
-evidence_status: Unverified
-version_status: Revised
-effective_date: 2026-12-29
-first_public_date: null
-preregistration_date: null
-phase: "Before ASI"
-legacy_phase: "Pre-ASI"
-type: "Structural Prediction / Infrastructure Prediction / Energy–Compute Coupling"
-related_concepts: "Super Prosperity Phase; Compute-Energy-Infrastructure Center; AI Infrastructure; Energy Demand; Grid Planning; Physical Infrastructure Expansion; Energy–Compute Coupling; Informational Resilience; Information Continuity; Informational Ecological Niche; Silicon Cambrian"
-related_corollaries:
-  - C04-AI-IER
-  - C06-SPP
-  - C07-ASI
-  - C08-IR
-  - C09-SC
-  - C12-GOV # Placeholder
-related_to: [PA-07, PA-09]
----
+# PA-08：能源与算力的耦合及其对硅基智慧演化的影响
 
 <a id="pa-08能源—算力耦合强化预测"></a>
 <a id="energy–compute-coupling-intensification-prediction"></a>
@@ -34,25 +7,32 @@ related_to: [PA-07, PA-09]
 <a id="pa-08能源算力耦合强化预测"></a>
 <a id="energycompute-coupling-intensification-prediction"></a>
 
-# PA-08：能源与算力的耦合及其对硅基智慧演化的影响
+[Jacob Sha](https://orcid.org/0009-0002-0142-2048) · [信息存在性假说（IEH）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md)
 
-*Energy–Compute Coupling and Its Implications for the Evolution of Silicon-based Intelligence*
+预测档案 v0.2 · 持续追踪 · 尚未验证
 
-| 档案信息 | 内容 |
-|---|---|
-| 预测编号 | PA-08 |
-| 版本 | v0.2 |
-| 修订生效 | 2026-12-29 |
-| 版本状态 | 修订版（Revised） |
-| 作者 | Jacob Sha |
-| 首次建档 | 2026年7月 |
-| 原始预测观察时段 | 硅基智慧实现自治之前（before ASI） |
-| 追踪状态 | Active |
-| 验证状态 | 尚未验证（Unverified） |
-| 预测类型 | 结构性预测、基础设施预测 |
-| 相关推论 | C04-AI-IER、C06-SPP、C07-ASI、C08-IR、C09-SC、C12-GOV（占位） |
+**观察窗口**　硅基智慧实现自治之前
 
-[English](./PA-08-Energy-Compute-Coupling-and-Evolution-EN.md) · [Index / 索引](./Prediction%20Archive%20Index.md#pa-08) · [IEH](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_ZH.md)
+[English](./PA-08-Energy-Compute-Coupling-and-Evolution-EN.md) · [核心预测](#a3-core) · [证据](#a3-evidence) · [修订记录](#a3-history)
+
+<details>
+<summary>档案详情与引用</summary>
+
+首次建档 2026-07 · 修订 2026-12-29
+
+研究领域 · 能源与算力
+
+相关推论 · [C04-AI-IER](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c04-ai-ier), [C06-SPP](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c06-spp), [C07-ASI](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c07-asi), [C08-IR](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c08-ir), [C09-SC](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c09-sc), C12-GOV（占位）
+
+本预测依据 Jacob Sha 提出的信息存在性假说（IEH）推演。
+
+**推荐引用**
+
+Jacob Sha. PA-08：能源与算力的耦合及其对硅基智慧演化的影响. *IEH Predictions Archive*, v0.2, 2026-12-29. [原文固定链接 · ccbb1bd](https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-08-Energy-Compute-Coupling-and-Evolution-CN.md).
+
+[预测目录](./README.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_ZH.md) · [ORCID](https://orcid.org/0009-0002-0142-2048) · [JSON](./metadata/PA-08.json)
+
+</details>
 
 ## 一、问题的提出
 
@@ -67,6 +47,8 @@ related_to: [PA-07, PA-09]
 当现有能源供应能力难以满足新增算力需求时，能源条件将越来越多地影响算力设施的投资规模和地理布局。与此同时，建设多大规模的发电设施、如何布局电网及储能系统，也将越来越多地取决于未来算力需求的增长。
 
 <a id="1-prediction-statement--预测陈述"></a>
+
+<a id="a3-core"></a>
 
 ## 三、核心预测
 
@@ -142,6 +124,8 @@ related_to: [PA-07, PA-09]
 <a id="8-evidence-log--证据日志"></a>
 <a id="2026-07"></a>
 
+<a id="a3-evidence"></a>
+
 ## 七、证据与研究进展
 
 ### 1. 中国：算力活动开始适应能源供应的时空分布
@@ -198,6 +182,8 @@ related_to: [PA-07, PA-09]
 原始预测与新增猜测分别追踪。同一项目的公告、审批、建设和投运按同一事件的不同阶段记录，区分事件发生时间、资料公开时间及核验时间。
 
 <a id="9-revision-history--修订记录"></a>
+
+<a id="a3-history"></a>
 
 ## 十、历史修订记录
 

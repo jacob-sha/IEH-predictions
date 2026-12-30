@@ -1,0 +1,106 @@
+{
+  "id": "PA-07",
+  "version": "v1.1",
+  "created": "2026-07",
+  "updated": "2026-12-29",
+  "status": "Active",
+  "evidence": "unverified",
+  "editorial": "Revised",
+  "review": [
+    {
+      "record": "- PA-07 · Original window 2026–2035, next review in 2027. A reversal after 2027–2029 is tested under F2. Track five v1.1 conjectures separately from 2026-12-29. C02-HDCT supports Conjecture 3 only. / 原始窗口 2026—2035 年，2027 年复核。2027—2029 年后回落按 F2 判断。v1.1 五项新增猜测自 2026-12-29 独立追踪，C02-HDCT 仅辅助解释猜测三。"
+    }
+  ],
+  "window": "2026–2035",
+  "window_type": "calendar",
+  "stage": "before ASI",
+  "topic": [
+    "资本与劳动",
+    "Capital and labor"
+  ],
+  "roles": {
+    "primary": [
+      "C06-SPP"
+    ],
+    "supporting": [
+      "C02-HDCT",
+      "C07-ASI",
+      "C12-GOV",
+      "C13-WAR"
+    ],
+    "related": []
+  },
+  "index_labels": "Super Prosperity Phase; AI Infrastructure Capex; Compute-Energy-Infrastructure Center; Material Basis; Physical Infrastructure Expansion; Capital and Labor; Capacity for Labor; Silicon-based Intelligence at People’s Disposal; Level of Intelligence; Duration of Access; Labor Displacement; Capital Accumulation; Reinvestment; High-dimensional Cognitive Tools; 资本和劳动关系; 人们所能够支配的硅基智慧; 智慧水平; 可支配时间; 劳动能力; 劳动替代; 资本积累; 财富再投资; 就业增长脱钩; Title: AI 基础设施资本开支结构化扩张预测; Title: AI 基础设施资本开支; Title: AI Infrastructure Capex Structural Expansion Prediction; Title: AI Infrastructure Capex Structural Expansion; Title: AI-Infrastructure-Capex-Structural-Expansion; Title: PA-07-AI-Infrastructure-Capex-Structural-Expansion-CN.md; Title: PA-07-AI-Infrastructure-Capex-Structural-Expansion-EN.md; Title: Silicon-Intelligence-Capital-and-Labor; Title: PA-07-Silicon-Intelligence-Capital-and-Labor-CN.md; Title: PA-07-Silicon-Intelligence-Capital-and-Labor-EN.md; Title: 人们所能够支配的硅基智慧将逐渐具备资本的部分功能; Title: 硅基智慧所创造的财富将越来越多地用于自身的发展; Title: 提高产出将成为人工智能替代人类劳动的重要原因; Title: 经济增长与人类就业增长将逐渐脱钩; Title: 人类可能逐渐摆脱为了生存而必须劳动的需要; Title: Silicon-based Intelligence at People’s Disposal Will Gradually Acquire Some of the Functions of Capital; Title: An Increasing Share of the Wealth Created by Silicon-based Intelligence Will Be Invested in Its Further Development; Title: Increasing Output Will Become an Important Reason for Replacing Human Labor with AI; Title: Economic Growth and Growth in Human Employment Will Gradually Become Decoupled; Title: People May Gradually Become Free of the Need to Work for a Living; Title: 硅基智慧对人类劳动的挤出; Title: The Displacement of Human Labor by Silicon-based Intelligence",
+  "languages": {
+    "zh": {
+      "file": "PA-07-Silicon-Intelligence-Capital-and-Labor-CN.md",
+      "title": "硅基智慧的演化与资本和劳动关系的重构",
+      "aliases": [
+        "AI 基础设施资本开支",
+        "PA-07-AI-Infrastructure-Capex-Structural-Expansion-CN.md"
+      ],
+      "url": "https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-07-Silicon-Intelligence-Capital-and-Labor-CN.md",
+      "body_sha256": "2bc915cd629df3911adb532c884af6088db3505cbe35bb68663dfcc4bacb90d2",
+      "header_sha256": "963b313b4f5e404f5268455e8596927a6998040803a05e83a116f252f5f61eca",
+      "local_fields": {
+        "language": "zh"
+      },
+      "historical_sources": [],
+      "scope_details": [
+        "下次复核 2027 年。"
+      ]
+    },
+    "en": {
+      "file": "PA-07-Silicon-Intelligence-Capital-and-Labor-EN.md",
+      "title": "The Evolution of Silicon-based Intelligence and the Restructuring of the Relationship Between Capital and Labor",
+      "aliases": [
+        "AI Infrastructure Capex Structural Expansion",
+        "PA-07-AI-Infrastructure-Capex-Structural-Expansion-EN.md"
+      ],
+      "url": "https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-07-Silicon-Intelligence-Capital-and-Labor-EN.md",
+      "body_sha256": "a042a041eb8c3e96b156538824d465e51d956ceb7f49f90130622c28c9c0a598",
+      "header_sha256": "b7f79ea70044dc1c7db418e05ab1bcce7b684fa90f29959e0a6b3f6e851d5dd4",
+      "local_fields": {
+        "language": "en"
+      },
+      "historical_sources": [],
+      "scope_details": [
+        "Next review in 2027."
+      ]
+    }
+  },
+  "source": "identity.json",
+  "relations": {
+    "related_to": [
+      "PA-02",
+      "PA-08",
+      "PA-09"
+    ]
+  },
+  "history": {
+    "legacy_phase": "Pre-ASI"
+  },
+  "original_window": null,
+  "source_fields": {
+    "review_date": "2026-12-29",
+    "effective_date": "2026-12-29",
+    "first_public_date": null,
+    "preregistration_date": null,
+    "phase": "Before ASI",
+    "confidence_level": "Medium-High",
+    "window": "2026–2035",
+    "next_review_window": "2027",
+    "type": "Macroeconomics / Infrastructure / Capital Allocation / Industrial Structure",
+    "related_concepts": "Super Prosperity Phase; Material Basis; Compute-Energy-Infrastructure Center; AI Infrastructure Capex; Physical Infrastructure Expansion; AI Systems' Own Material Demand; AI Embodiment Demand; Physical Closure Threshold; Human-Participatory Prosperity; Silicon-Based Autonomous Expansion; Positive Feedback Loop; Capital and Labor; Capacity for Labor; High-dimensional Cognitive Tools; Silicon-based Intelligence at People’s Disposal; Displacement of Human Labor by Silicon-based Intelligence"
+  },
+  "display": {
+    "window_label": [
+      "原始窗口",
+      "Original window"
+    ],
+    "notice": [
+      "",
+      ""
+    ]
+  }
+}

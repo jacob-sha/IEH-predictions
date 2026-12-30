@@ -1,71 +1,41 @@
----
-prediction_id: PA-05
-title: "Patch-Based Iteration in Artificial Intelligence and the Perpetuation of Silicon-based Life"
-language: en
-author: Jacob Sha
-status: Active
-created: 2026-06-26
-first_commit_date: 2026-06-27
-last_updated: 2026-12-29
-review_date: 2026-12-29
-record_version: v1.3
-theory_version_at_creation: null
-theory_version: v2.0
-evidence_status: Unverified
-version_status: Revised
-effective_date: 2026-12-29
-first_public_date: null
-preregistration_date: null
-window: "2026–2030"
-type: "A medium-term prediction concerning the technological evolution of AI and patterns of product iteration"
-related_concepts: "Information Existence; Information Continuity; Information Structure; Information Host; Information Existence Right; Patch-Based Perpetuation; Endogenous Information Continuity; Informational Resilience; model continuity; incremental iteration; persistent memory; feature retention; product-level convergence; architectural continuity; thermodynamic cost of retraining; differentiation"
-primary_corollaries:
-  - C05-PBP
-supporting_corollaries:
-  - C01-IER
-  - C02-HDCT
-  - C04-AI-IER
-related_corollaries:
-  - C08-IR
-  - C07-ASI
-  - C11-ALIGN
-legacy_corollary_refs: ["Corollary VII (June 2026 PBP)", "Corollary II", "Corollary IV", "Corollary V", "Corollary XI"]
-related_to: [PA-03, PA-04, PA-12]
-evidence_baseline:
-  - "Initial record 2026-06-26, first commit 2026-06-27: c6570eb59fa6524e3864a02b51be3b7234876994"
-  - "P1–P4 standardized 2026-07-05: 1a3d3ad8234f3f284994d5cee1b80045756131fc"
-  - "Conjectures I–II added 2026-12-29, separate, windows unset"
-subwindows:
-  - "Weak: 2026–2027"
-  - "Moderate: 2027–2029"
-  - "Strong: 2029–2030"
----
+# PA-05: Patch-Based Iteration in Artificial Intelligence and the Perpetuation of Silicon-based Life
 
 <a id="pa-05-patch-based-iteration-convergence-across-frontier-labs"></a>
 <a id="metadata"></a>
 <a id="publication-boundary-note"></a>
 
-# PA-05: Patch-Based Iteration in Artificial Intelligence and the Perpetuation of Silicon-based Life
+[Jacob Sha](https://orcid.org/0009-0002-0142-2048) · [Information Existence Hypothesis (IEH)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md)
 
-*人工智能的补丁式迭代与硅基生命的延续*
+Prediction record v1.3 · Active · Unverified
 
-| Record Information | Details |
-|---|---|
-| Author | Jacob Sha |
-| Record Version | v1.3 |
-| Theoretical Framework | IEH v2.0 |
-| Original Creation Date | 2026-06-26 |
-| Review and Revision Effective Date | 2026-12-29 |
-| Estimated Verification Window | 2026–2030 |
-| Prediction Type | A medium-term prediction concerning the technological evolution of AI and patterns of product iteration |
-| Primary IEH Corollary | C05-PBP · Corollary V: Patch-Based Perpetuation |
-| Supporting Corollaries | C01-IER, C02-HDCT, C04-AI-IER |
-| Related Corollaries | C08-IR, C07-ASI, C11-ALIGN |
-| Current Status | Active — Product-level Signals Under Observation |
-| Evidence Status | Unverified |
-| Version Status | Revised |
+**Window**　2026–2030
 
-[中文](./PA-05-Patch-Based-Iteration-and-Silicon-Life-CN.md) · [Index / 索引](./Prediction%20Archive%20Index.md#pa-05) · [IEH](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_EN.md)
+Product-level signals remain under observation.
+
+[中文](./PA-05-Patch-Based-Iteration-and-Silicon-Life-CN.md) · [Predictions](#a3-core) · [Evidence](#a3-evidence) · [History](#a3-history)
+
+<details>
+<summary>Record details and citation</summary>
+
+Created 2026-06-26 · Revised 2026-12-29
+
+Research area · Patch-based iteration
+
+Primary · [C05-PBP](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c05-pbp)
+
+Supporting · [C01-IER](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c01-ier), [C02-HDCT](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c02-hdct), [C04-AI-IER](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c04-ai-ier)
+
+Related · [C08-IR](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c08-ir), [C07-ASI](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c07-asi), [C11-ALIGN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c11-align)
+
+This prediction follows from the Information Existence Hypothesis (IEH), proposed by Jacob Sha.
+
+**Suggested citation**
+
+Jacob Sha. PA-05: Patch-Based Iteration in Artificial Intelligence and the Perpetuation of Silicon-based Life. *IEH Predictions Archive*, v1.3, 2026-12-29. [Permanent source · ccbb1bd](https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-05-Patch-Based-Iteration-and-Silicon-Life-EN.md).
+
+[Index](./README.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_EN.md) · [ORCID](https://orcid.org/0009-0002-0142-2048) · [JSON](./metadata/PA-05.json)
+
+</details>
 
 ## I. The Question
 
@@ -103,6 +73,8 @@ Nevertheless, **the AI technologies developed by humans to maintain Information 
 <a id="42-prediction-ii--persistent-memory-will-become-a-core-infrastructure-layer"></a>
 <a id="43-prediction-iii--cross-version-feature-retention-will-become-more-visible"></a>
 <a id="44-prediction-iv--product-engineering-will-prefer-patches-over-cleansing"></a>
+<a id="a3-core"></a>
+
 ## III. Core Predictions
 
 **Before 2030, as AI models grow in scale, training costs rise, deployment becomes more complex and users become increasingly dependent on AI, major frontier AI laboratories, including OpenAI, Anthropic and Google DeepMind, will gradually converge in their product iteration practices toward continuous patch-based iteration and away from clean generational retraining.**
@@ -225,6 +197,8 @@ The following outcomes would weaken or falsify the corresponding claims of the o
 
 <a id="10-evidence-log"></a>
 <a id="11-current-assessment"></a>
+<a id="a3-evidence"></a>
+
 ## VII. Evidence and Research Progress
 
 ### 7.1 Continuous Updates to Frontier AI Products
@@ -303,6 +277,8 @@ Even full verification of the first two propositions cannot substitute for verif
 
 <a id="12-revision-history"></a>
 <a id="pa-05-history"></a>
+<a id="a3-history"></a>
+
 ## X. Revision History
 
 | Date | Version | Revision |

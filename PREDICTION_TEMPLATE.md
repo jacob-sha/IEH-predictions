@@ -1,6 +1,6 @@
 # Prediction Record Template / 预测档案模板
 
-[Filename review / 文件名复核](./PREDICTION_MAPPING_POLICY.md#filenames) · Check both actual filenames against the final titles for PA-13 through PA-01 and every new or revised record. / PA-13 至 PA-01 及今后新增、重审时逐篇核对双语实际文件名与定稿题意，获准更名后同步现行链接并验证旧名检索。
+[Filename review / 文件名复核](./PREDICTION_MAPPING_POLICY.md#filenames) · Check both actual filenames against the final titles for every new or revised record. / 新增或重审时逐篇核对双语实际文件名与定稿题意，获准更名后同步现行链接并验证旧名检索。
 
 [Home / 首页](./README.md) · [Index / 索引](./Prediction%20Archive%20Index.md#prediction-records) · [Mapping policy / 映射规则](./PREDICTION_MAPPING_POLICY.md) · [Template / 模板](./PREDICTION_TEMPLATE.md)
 
@@ -47,39 +47,21 @@ For individual observations, retain Supports（支持）, Partially Supports（�
 
 ## Blank template / 空白模板
 
-For a new pair, start each file with this metadata and append the matching body. Use one available ID, actual filenames, matching title and language, verified dates and documented corollary IDs. Keep unknowns null. Preserve existing fields and history when revising.
+Use the two bodies below and one shared record in `metadata/PA-XX.json`. Start from the structure of [PA-10](./metadata/PA-10.json), replacing all example values. Do not copy its dates, assessments, source hashes or prior claims. No YAML header is required. Follow [maintenance](./PREDICTION_MAPPING_POLICY.md#maintenance).
 
-新建时将下列元信息放在两份文件首行起始处，再分别接上对应正文。两语共用一个可用编号，填入实际文件名、各自题名和语种，核对日期与推论编号。未知值留空。修订旧档时保留原有字段及历史。
+同一编号使用下列两份正文和一份共享记录。以 PA-10 的字段结构为例，逐项填写本篇事实。不要继承示例的日期、评级、哈希值或历史命题。文件首行用题名，不叠加 YAML。按维护规则生成档案信息。
 
-~~~markdown
----
-prediction_id: PA-XX
-title: ""
-language: null
-author: null
-record_version: null
-theory_version_at_creation: null
-created: null
-first_public_date: null
-git_commit: null
-preregistration_date: null
-last_updated: null
-revision_effective_date: null
-status: "Active"
-evidence_status: null
-version_status: null
-phase: null
-prerequisites: []
-observation_window: null
-subwindows: []
-review_schedule: []
-evidence_baseline: []
-primary_corollaries: []
-supporting_corollaries: []
-related_corollaries: []
-legacy_corollary_refs: []
----
-~~~
+| Field / 字段 | Rule / 规则 |
+|---|---|
+| id, version, created, updated | Stable ID, individual version, original precision / 稳定编号、独立版本、保留日期精度 |
+| status, editorial, evidence | Tracking, editorial and evidence states separately / 分列管理、修订及证据状态，未评级用 null |
+| stage, topic, window, original_window, window_type | Preserve stage, bilingual topic, dates and original conditions / 主题两语对应，阶段限定、开放终期和原始条件分别保留 |
+| languages.zh, languages.en | title without ID, file, aliases, url, body_sha256 / 无编号的完整题名、路径、旧名、已核原文链接和正文哈希。首发前 url 可为空值 |
+| display | window_label and notice, each [中文, English] / 两语窗口标签及必要提示 |
+| roles, relations, history | Primary, supporting and related codes, cross-links and history / 各类推论、预测关系、历史旧称 |
+| review, index_labels, source_fields | Review entries, search labels, original fields / 复核记录、旧题名检索词与兼容字段。无复核日则 review 用空数组 |
+
+Use `python -B scripts/maintain_predictions.py --digests` to inspect normalized body hashes after approval. Preserve old titles in aliases and old IDs as HTML anchors. 核准后只读列出哈希，核对后填入元数据。保留旧名和旧标题锚点。动态目录、引用和文件头由程序生成。
 
 ### 中文
 

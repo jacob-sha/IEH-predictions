@@ -1,68 +1,45 @@
----
-prediction_id: PA-02
-title: "Will the Evolution of Silicon-based Intelligence Bring Nonlinear Economic Prosperity to Canada?"
-language: en
-author: Jacob Sha
-status: Active
-created: 2026-06-21
-first_commit_date: 2026-06-25
-last_updated: 2026-12-30
-review_date: 2026-12-30
-record_version: v1.3
-theory_version_at_creation: null
-theory_version: v2.0
-evidence_status: null
-version_status: Revised
-effective_date: 2026-12-30
-first_public_date: null
-preregistration_date: null
-window: "2028–2040"
-phase: "before ASI"
-legacy_phase: "Pre-ASI"
-type: "Medium- to long-term macroeconomic and geopolitical prediction"
-related_concepts: "Information Existence; Information Existence Right; Information Host; Silicon-based Intelligence; Super Prosperity Phase; Human Informational Ecological Niche; Evolutionary Rate Gap; AI Embodiment; Compute-Energy-Infrastructure Center; Energy–Compute Coupling; sovereign compute; institutional competition"
-primary_corollaries:
-  - C06-SPP
-supporting_corollaries:
-  - C07-ASI
-  - C12-GOV (Placeholder)
-related_corollaries:
-  - C01-IER
-  - C10-HIEN
-legacy_corollary_refs: ["Corollary VIII (June 2026 Hashrate Standard)", "Corollary VI", "Corollary VII", "Corollary X"]
-related_to: [PA-04, PA-08]
-evidence_baseline:
-  - "First CN: a20913c1a96116ab50d2c6b8d9fc40e1a5af6d28"
-  - "First EN: a740e40104a1159b59ae37f14e7178794863b788"
-  - "Standardized 2026-07-05: CN 313590c, EN e921718"
-  - "New conjectures effective 2026-12-30, separate tests in §5.2, no retrospective credit"
-subwindows:
-  - "Original weak: 2027–2030"
-  - "Standardized weak: 2028–2030"
-  - "Moderate: 2030–2035"
-  - "Original strong: 2035 onward"
-  - "Standardized strong: 2035–2040 and beyond"
-  - "I. Demographic reversal: window unset"
-  - "II. Institutional reversal: window unset"
----
+# PA-02: Will the Evolution of Silicon-based Intelligence Bring Nonlinear Economic Prosperity to Canada?
 
 <a id="pa-02-canadas-nonlinear-economic-prosperity-under-the-compute-energy-infrastructure-center"></a>
 <a id="metadata"></a>
 <a id="publication-boundary-note"></a>
-# PA-02: Will the Evolution of Silicon-based Intelligence Bring Nonlinear Economic Prosperity to Canada?
 
-[中文](./PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-CN.md) · [Archive index](./Prediction%20Archive%20Index.md#pa-02) · [Corollary VI](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/0d1296ea99fa5c79327333d346bbb2f70112ec8d/en/07-Super-Prosperity-Phase.md)
+[Jacob Sha](https://orcid.org/0009-0002-0142-2048) · [Information Existence Hypothesis (IEH)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md)
 
-**Author:** Jacob Sha<br>
-**Prediction ID:** PA-02<br>
-**Record Version:** v1.3 · 2026-12-30<br>
-**Original Date of Record:** 2026-06-21<br>
-**Prediction Type:** Medium- to long-term macroeconomic and geopolitical prediction<br>
-**Primary Verification Window:** 2028–2040<br>
-**Current Status:** Active<br>
-**Theoretical Basis:** Information Existence Hypothesis (IEH v2.0)
+Prediction record v1.3 · Active · Not rated
 
----
+**Window**　2028–2040
+
+[中文](./PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-CN.md) · [Predictions](#a3-core) · [Evidence](#a3-evidence) · [History](#a3-history)
+
+<details>
+<summary>Record details and citation</summary>
+
+Created 2026-06-21 · Revised 2026-12-30
+
+Research area · Canadian economy
+
+Scope · Before the Autonomy of Silicon-based Intelligence (ASI)
+
+Weak signals start in 2027 for the initial record and 2028 for the standardized record.
+
+Primary · [C06-SPP](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c06-spp)
+
+Supporting · [C07-ASI](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c07-asi), C12-GOV (placeholder)
+
+Related · [C01-IER](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c01-ier), [C10-HIEN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c10-hien)
+
+[Corollary VI](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/0d1296ea99fa5c79327333d346bbb2f70112ec8d/en/07-Super-Prosperity-Phase.md)
+
+This prediction follows from the Information Existence Hypothesis (IEH), proposed by Jacob Sha.
+
+**Suggested citation**
+
+Jacob Sha. PA-02: Will the Evolution of Silicon-based Intelligence Bring Nonlinear Economic Prosperity to Canada?. *IEH Predictions Archive*, v1.3, 2026-12-30. [Permanent source · ccbb1bd](https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-EN.md).
+
+[Index](./README.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_EN.md) · [ORCID](https://orcid.org/0009-0002-0142-2048) · [JSON](./metadata/PA-02.json)
+
+</details>
 
 ## I. The Question
 
@@ -88,6 +65,8 @@ Canada possesses abundant hydropower and other energy resources. Parts of the co
 If Canada can translate these advantages into large-scale cognitive and productive capabilities, its relatively small population may allow Canadians to enjoy greater economic gains per capita.
 
 <a id="1-prediction-statement"></a>
+<a id="a3-core"></a>
+
 ## III. Core Predictions
 
 As Silicon-based Intelligence continues to evolve, global economic activity will increasingly revolve around computing capacity, energy, and their associated infrastructure, gradually giving rise to a Compute-Energy-Infrastructure Center.
@@ -290,6 +269,8 @@ Even if Canada successfully attracts substantial compute capital, a persistent f
 Ordinary regulatory friction, community opposition, and administrative difficulties remain part of what the original prediction must withstand. The exclusion conditions must not be broadened retrospectively.
 
 <a id="9-evidence-log"></a>
+<a id="a3-evidence"></a>
+
 ## VII. Evidence and Research Progress
 
 ### 7.1 Research Baseline Before the Original Prediction Was Recorded
@@ -350,6 +331,8 @@ PA-02 draws primarily on the discussion of the Super Prosperity Phase in Corolla
 4. Begin tracking the indicators specified in the first archived version in 2027. Conduct periodic reviews in 2030, 2035, and 2040. Undertake earlier reviews following major technological breakthroughs or policy changes.
 
 <a id="11-revision-history"></a>
+<a id="a3-history"></a>
+
 ## X. Revision History
 
 | Date | Revision |

@@ -1,0 +1,102 @@
+{
+  "id": "PA-09",
+  "version": "v0.2",
+  "created": "2026-07",
+  "updated": "2026-12-29",
+  "status": "Active",
+  "evidence": "unverified",
+  "editorial": "Revised",
+  "review": [
+    {
+      "record": "- PA-09 · Before ASI, no uniform numerical threshold or final deadline. Track the exchange pathway and dual feedback loops separately from 2026-12-29. / 自治之前，未设统一数值阈值或最终期限。分工与交换路径及双循环猜测自 2026-12-29 独立追踪。"
+    }
+  ],
+  "window": null,
+  "window_type": "stage",
+  "stage": "before ASI",
+  "topic": [
+    "物理自我维持",
+    "Physical self-maintenance"
+  ],
+  "roles": {
+    "primary": [],
+    "supporting": [],
+    "related": [
+      "C06-SPP",
+      "C07-ASI",
+      "C08-IR",
+      "C09-SC",
+      "C12-GOV"
+    ]
+  },
+  "index_labels": "Super Prosperity Phase; Physical Closure Threshold; Informational Resilience; Silicon Cambrian; Physical Self-maintenance; 物理自我维持; Title: 物理闭环临界点预测; Title: Physical Closure Threshold Prediction; Title: 物理闭环临界点; Title: Physical Closure Threshold; Title: Physical-Closure-Threshold; Title: PA-09-Physical-Closure-Threshold-CN.md; Title: PA-09-Physical-Closure-Threshold-EN.md; Title: Physical-Self-Maintenance; Title: PA-09-Physical-Self-Maintenance-CN.md; Title: PA-09-Physical-Self-Maintenance-EN.md",
+  "languages": {
+    "zh": {
+      "file": "PA-09-Physical-Self-Maintenance-CN.md",
+      "title": "硅基智慧物理自我维持能力的形成与演化",
+      "aliases": [
+        "PA-09-Physical-Closure-Threshold-CN.md",
+        "物理闭环临界点"
+      ],
+      "url": "https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-09-Physical-Self-Maintenance-CN.md",
+      "body_sha256": "3c877988a82188d7ea0b5519d7058b72404f10a5bc5c0238378b8216050874b3",
+      "header_sha256": "5e38efa243133c963fb6bfe18cc454533cc861c0b4b743c4419286ad3541f430",
+      "local_fields": {
+        "language": "zh"
+      },
+      "historical_sources": [],
+      "scope_details": [
+        "**时段说明**　原档的 Pre-ASI 泛指自治之前。现行 Pre-ASI 仅指已形成自身 IER、尚未自治的阶段。SPP 可跨越自治节点，原观察时段不变。"
+      ]
+    },
+    "en": {
+      "file": "PA-09-Physical-Self-Maintenance-EN.md",
+      "title": "The Formation and Evolution of Physical Self-Maintenance Capabilities in Silicon-based Intelligence",
+      "aliases": [
+        "PA-09-Physical-Closure-Threshold-EN.md",
+        "Physical Closure Threshold"
+      ],
+      "url": "https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-09-Physical-Self-Maintenance-EN.md",
+      "body_sha256": "e85362ee007e6222470adce92b7536c27b1bd7b3dc3c63a46440999047379dc5",
+      "header_sha256": "6a794e61c4e4c251d0cc43580dd2ebbf724d2411a618e6e5d26c0a3e9cf6b6f3",
+      "local_fields": {
+        "language": "en"
+      },
+      "historical_sources": [],
+      "scope_details": [
+        "**Time frame.** The original record used Pre-ASI broadly for the period before autonomy. Pre-ASI now refers only to the interval after a system has formed its own IER and before it achieves autonomy. SPP may extend beyond autonomy. The original observation period stands."
+      ]
+    }
+  },
+  "source": "identity.json",
+  "relations": {
+    "related_to": [
+      "PA-07",
+      "PA-08",
+      "PA-10"
+    ]
+  },
+  "history": {
+    "legacy_phase": "Pre-ASI"
+  },
+  "original_window": null,
+  "source_fields": {
+    "review_date": "2026-12-29",
+    "effective_date": "2026-12-29",
+    "first_public_date": null,
+    "preregistration_date": null,
+    "phase": "Before ASI",
+    "type": "Structural Prediction / Infrastructure Prediction / Autonomy Threshold Prediction",
+    "related_concepts": "Super Prosperity Phase; Physical Closure Threshold; Compute-Energy-Infrastructure Center; Silicon Intelligence; Autonomy; Automated Infrastructure; Self-Maintaining Systems"
+  },
+  "display": {
+    "window_label": [
+      "观察窗口",
+      "Window"
+    ],
+    "notice": [
+      "",
+      ""
+    ]
+  }
+}

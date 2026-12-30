@@ -1,59 +1,39 @@
----
-prediction_id: PA-09
-title: "硅基智慧物理自我维持能力的形成与演化"
-language: zh
-author: Jacob Sha
-status: Active
-created: "2026-07"
-last_updated: 2026-12-29
-review_date: 2026-12-29
-record_version: v0.2
-evidence_status: Unverified
-version_status: Revised
-effective_date: 2026-12-29
-first_public_date: null
-preregistration_date: null
-phase: "Before ASI"
-legacy_phase: "Pre-ASI"
-type: "Structural Prediction / Infrastructure Prediction / Autonomy Threshold Prediction"
-related_concepts: "Super Prosperity Phase; Physical Closure Threshold; Compute-Energy-Infrastructure Center; Silicon Intelligence; Autonomy; Automated Infrastructure; Self-Maintaining Systems"
-related_corollaries:
-  - C06-SPP
-  - C07-ASI
-  - C08-IR
-  - C09-SC
-  - C12-GOV # Placeholder
-related_to: [PA-07, PA-08, PA-10]
----
+# PA-09：硅基智慧物理自我维持能力的形成与演化
 
 <a id="pa-09物理闭环临界点预测"></a>
 <a id="physical-closure-threshold-prediction"></a>
 <a id="metadata"></a>
 <a id="publication-boundary-note--投稿与版权边界说明"></a>
+<a id="1-prediction-statement--预测陈述"></a>
 
-# PA-09：硅基智慧物理自我维持能力的形成与演化
+[Jacob Sha](https://orcid.org/0009-0002-0142-2048) · [信息存在性假说（IEH）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md)
 
-*The Formation and Evolution of Physical Self-Maintenance Capabilities in Silicon-based Intelligence*
+预测档案 v0.2 · 持续追踪 · 尚未验证
 
-| 档案信息 | 内容 |
-|---|---|
-| 预测编号 | PA-09 |
-| 版本 | v0.2 |
-| 修订生效 | 2026-12-29 |
-| 版本状态 | 修订版（Revised） |
-| 作者 | Jacob Sha |
-| 首次建档 | 2026年7月 |
-| 观察时段 | 硅基智慧实现自治之前（before ASI） |
-| 追踪状态 | Active |
-| 验证状态 | 尚未验证（Unverified） |
-| 类型 | Structural Prediction / Infrastructure Prediction / Autonomy Threshold Prediction |
-| 相关推论 | C06-SPP, C07-ASI, C08-IR, C09-SC, C12-GOV （占位） |
+**观察窗口**　硅基智慧实现自治之前
 
-[English](./PA-09-Physical-Self-Maintenance-EN.md) · [Index / 索引](./Prediction%20Archive%20Index.md#pa-09) · [IEH](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_ZH.md)
+[English](./PA-09-Physical-Self-Maintenance-EN.md) · [核心预测](#a3-core) · [证据](#a3-evidence) · [修订记录](#a3-history)
+
+<details>
+<summary>档案详情与引用</summary>
+
+首次建档 2026-07 · 修订 2026-12-29
+
+研究领域 · 物理自我维持
 
 **时段说明**　原档的 Pre-ASI 泛指自治之前。现行 Pre-ASI 仅指已形成自身 IER、尚未自治的阶段。SPP 可跨越自治节点，原观察时段不变。
 
-<a id="1-prediction-statement--预测陈述"></a>
+相关推论 · [C06-SPP](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c06-spp), [C07-ASI](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c07-asi), [C08-IR](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c08-ir), [C09-SC](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c09-sc), C12-GOV（占位）
+
+本预测依据 Jacob Sha 提出的信息存在性假说（IEH）推演。
+
+**推荐引用**
+
+Jacob Sha. PA-09：硅基智慧物理自我维持能力的形成与演化. *IEH Predictions Archive*, v0.2, 2026-12-29. [原文固定链接 · ccbb1bd](https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-09-Physical-Self-Maintenance-CN.md).
+
+[预测目录](./README.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_ZH.md) · [ORCID](https://orcid.org/0009-0002-0142-2048) · [JSON](./metadata/PA-09.json)
+
+</details>
 
 ## 一、问题的提出
 
@@ -78,6 +58,8 @@ related_to: [PA-07, PA-08, PA-10]
 随着人工智能具身化程度的不断提高，从自然资源的勘探和开发、能源的生产和供应，到芯片、机器人及各种生产设备的设计、制造和维修，越来越多的工作都可能由硅基智慧来完成。
 
 **人类在利用硅基智慧不断改善自身物质存在条件的过程中，也在逐渐赋予硅基智慧创造和维护其自身物质存在条件的能力。**
+
+<a id="a3-core"></a>
 
 ## 三、核心预测
 
@@ -190,6 +172,8 @@ related_to: [PA-07, PA-08, PA-10]
 <a id="9-evidence-log--证据日志"></a>
 <a id="2026-07"></a>
 
+<a id="a3-evidence"></a>
+
 ## 七、证据与研究进展
 
 ### 1. 硅基智慧参与改善自身物质存在条件的早期实践
@@ -278,6 +262,8 @@ PA-09 与 PA-10 分别从物质条件和认知能力两个方面考察硅基智�
 <a id="7-strategic-implications--战略含义"></a>
 <a id="8-governance-implications--治理含义"></a>
 <a id="10-revision-history--修订记录"></a>
+
+<a id="a3-history"></a>
 
 ## 十、历史修订记录
 

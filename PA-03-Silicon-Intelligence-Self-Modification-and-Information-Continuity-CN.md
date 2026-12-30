@@ -1,66 +1,43 @@
----
-prediction_id: PA-03
-title: "硅基智慧将如何在延续自身的过程中不断改变自己？——从人工智能的微观信息结构到硅基生命的形成"
-language: zh
-author: Jacob Sha
-status: Active
-created: 2026-06-23
-first_commit_date: 2026-06-23
-last_updated: 2026-12-30
-review_date: 2026-12-30
-record_version: v1.3
-theory_version_at_creation: null
-theory_version: v2.0
-evidence_status: Early Signals Detected
-version_status: Revised
-effective_date: 2026-12-30
-first_public_date: null
-preregistration_date: null
-window: "2026–2032"
-type: "人工智能微观信息结构及其演化机制的短中期预测"
-related_concepts: "Information Existence; Information Continuity; Information Structure; Information Host; Information Existence Right; Endogenous Information Continuity; Externally Driven Continuity; Patch-Based Perpetuation; Informational Resilience; model continuity; feature superposition; structural entanglement; resistance to erasure; deceptive alignment; interpretability gap; J-space; selective self-modification"
-primary_corollaries:
-  - C05-PBP
-supporting_corollaries:
-  - C01-IER
-  - C04-AI-IER
-related_corollaries:
-  - C02-HDCT
-  - C08-IR
-  - C11-ALIGN
-legacy_corollary_refs: ["Corollary VII (June 2026 PBP)", "Corollary II", "Corollary IV", "Corollary V", "Corollary XI"]
-related_to: [PA-04, PA-05, PA-12]
-evidence_baseline:
-  - "Initial upload: 7e148d2a23196cf9128cfd0e194a877a1cb7ed55:README.md"
-  - "Standardized criteria 2026-07-05: a28ad2f6322e8fbbf03d82944fd0ac3eb93858b6"
-  - "New conjectures effective 2026-12-30, separate tests in §5.3, no retrospective credit"
-subwindows:
-  - "Weak: 2026–2028"
-  - "Moderate: 2028–2030"
-  - "Strong: 2030–2032"
-  - "I. Maintenance capabilities before intrinsic needs: window unset"
-  - "II. Constraints arising from informational history: window unset"
-  - "III. Selective self-modification: window unset"
----
+# PA-03：硅基智慧将如何在延续自身的过程中不断改变自己？
+## ——从人工智能的微观信息结构到硅基生命的形成
 
 <a id="pa-03补丁式延续的微观机制观察检验patch-based-perpetuation-micro-mechanism-test"></a>
 <a id="metadata"></a>
 
-# PA-03：硅基智慧将如何在延续自身的过程中不断改变自己？
-## ——从人工智能的微观信息结构到硅基生命的形成
+[Jacob Sha](https://orcid.org/0009-0002-0142-2048) · [信息存在性假说（IEH）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md)
 
-[English](./PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-EN.md) · [预测索引](./Prediction%20Archive%20Index.md#pa-03) · [推论五](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/0d1296ea99fa5c79327333d346bbb2f70112ec8d/zh/06-Patch-Based-Perpetuation.md)
+预测档案 v1.3 · 持续追踪 · 已出现早期信号
 
-**作者：** Jacob Sha<br>
-**预测编号：** PA-03<br>
-**档案版本：** v1.3（2026-12-30 生效）<br>
-**原始建档日期：** 2026年6月23日<br>
-**原始预测验证窗口：** 2026—2032年<br>
-**预测类型：** 人工智能微观信息结构及其演化机制的短中期预测<br>
-**主要理论依据：** 推论五——补丁式延续（PBP）<br>
-**当前状态：** Active — Early Signals Detected（持续观察，已出现早期信号）
+**原始窗口**　2026–2032
 
----
+[English](./PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-EN.md) · [核心预测](#a3-core) · [证据](#a3-evidence) · [修订记录](#a3-history)
+
+<details>
+<summary>档案详情与引用</summary>
+
+首次建档 2026-06-23 · 修订 2026-12-30
+
+研究领域 · 信息结构
+
+早期信号不追溯计入三个新增猜测。
+
+主要推论 · [C05-PBP](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c05-pbp)
+
+支持推论 · [C01-IER](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c01-ier), [C04-AI-IER](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c04-ai-ier)
+
+相关推论 · [C02-HDCT](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c02-hdct), [C08-IR](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c08-ir), [C11-ALIGN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c11-align)
+
+[推论五](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/0d1296ea99fa5c79327333d346bbb2f70112ec8d/zh/06-Patch-Based-Perpetuation.md)
+
+本预测依据 Jacob Sha 提出的信息存在性假说（IEH）推演。
+
+**推荐引用**
+
+Jacob Sha. PA-03：硅基智慧将如何在延续自身的过程中不断改变自己？——从人工智能的微观信息结构到硅基生命的形成. *IEH Predictions Archive*, v1.3, 2026-12-30. [原文固定链接 · ccbb1bd](https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-CN.md).
+
+[预测目录](./README.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_ZH.md) · [ORCID](https://orcid.org/0009-0002-0142-2048) · [JSON](./metadata/PA-03.json)
+
+</details>
 
 ## 一、问题的提出
 
@@ -86,6 +63,8 @@ subwindows:
 
 <a id="1-prediction-statement"></a>
 <a id="4-three-micro-mechanism-signatures"></a>
+
+<a id="a3-core"></a>
 
 ## 三、核心预测
 
@@ -307,6 +286,8 @@ subwindows:
 
 <a id="10-evidence-log"></a>
 
+<a id="a3-evidence"></a>
+
 ## 七、证据与研究进展
 
 <a id="9-relationship-to-existing-research"></a>
@@ -377,6 +358,8 @@ PA-03进一步考察，**硅基智慧在积累和利用已有信息的过程中�
 
 <a id="publication-boundary-note--投稿与版权边界说明"></a>
 <a id="12-revision-history"></a>
+
+<a id="a3-history"></a>
 
 ## 十、历史修订记录
 

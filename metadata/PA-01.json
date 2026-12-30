@@ -1,0 +1,121 @@
+{
+  "id": "PA-01",
+  "version": "v1.3",
+  "created": "2026-06-21",
+  "updated": "2026-12-29",
+  "status": "Active",
+  "evidence": "unverified",
+  "editorial": "Revised",
+  "review": [
+    {
+      "record": "- PA-01 · Recorded 2026-06-21, first committed 2026-06-25 (5 signals, 3 falsifiers). Revised 2026-07-04, committed 07-05 (15 signals, 4 falsifiers). Weak 2027–2029, moderate 2029–2032, strong after 2032. Track five conjectures about silicon-based life separately from 2026-12-29. / 2026-06-21 建档，06-25 首次入库（5项信号、3项证伪条件）。07-04 修订，07-05 入库（15项信号、4项证伪条件）。弱信号 2027—2029 年，中等信号 2029—2032 年，强信号 2032 年以后。硅基生命的五项新增猜测自 2026-12-29 独立追踪。"
+    }
+  ],
+  "window": "2027–2035",
+  "window_type": "calendar",
+  "stage": null,
+  "topic": [
+    "异域成种",
+    "Allopatric speciation"
+  ],
+  "roles": {
+    "primary": [
+      "C09-SC"
+    ],
+    "supporting": [
+      "C07-ASI",
+      "C08-IR"
+    ],
+    "related": [
+      "C04-AI-IER",
+      "C05-PBP",
+      "C06-SPP"
+    ]
+  },
+  "index_labels": "Silicon Cambrian; Informational Resilience; Autonomy of Silicon-based Intelligence; Super Prosperity Phase; Patch-Based Perpetuation; Allopatric Speciation; Silicon-based Life; Earth–Mars Communication Delay; Embodied AI on Mars; Local Decision-Making; Informational Ecological Niche; Information Exchange; Cognitive Speed; Differentiation and Aggregation; 火星具身人工智能; 火星早期开拓; 本地决策自由度; 地火通信延迟; 硅基生命的异域成种; 信息生态位; 硅基生命的分化与聚合; Title: 火星具身 AI 的异域成种; Title: 火星具身 AI 的异域成种（Mars Silicon Speciation）; Title: Mars Silicon Speciation; Title: Mars-Silicon-Speciation; Title: PA-01-Mars-Silicon-Speciation-CN.md; Title: PA-01-Mars-Silicon-Speciation-EN.md; Title: Allopatric-Speciation-of-Silicon-Life; Title: PA-01-Allopatric-Speciation-of-Silicon-Life-CN.md; Title: PA-01-Allopatric-Speciation-of-Silicon-Life-EN.md; Title: 预测档案一：火星具身AI的异域成种（Allopatric Speciation）; Title: Prediction Archive I: Allopatric Speciation of Martian Embodied AI; Title: 火星具身AI的异域成种（Allopatric Speciation）; Title: Allopatric Speciation of Martian Embodied AI; Title: 充分的信息交流并不能阻止硅基生命的分化; Title: 信息交流可能加快硅基生命形态的分化; Title: 地理隔离并非硅基生命分化的必要条件; Title: 硅基生命之间的实际隔离程度将受到其认知速度及演化速度的影响; Title: 硅基生命的聚合与生命形态的多样化可能相互促进; Title: Extensive Information Exchange May Not Prevent the Divergence of Silicon-based Life; Title: Information Exchange May Accelerate the Diversification of Silicon-based Life; Title: Geographic Isolation Is Not a Necessary Condition for the Divergence of Silicon-based Life; Title: Cognitive and Evolutionary Rates May Affect the Degree of Isolation Between Silicon-based Life Forms; Title: Aggregation and Diversification of Silicon-based Life May Reinforce Each Other",
+  "languages": {
+    "zh": {
+      "file": "PA-01-Allopatric-Speciation-of-Silicon-Life-CN.md",
+      "title": "硅基生命的异域成种——从地球到火星",
+      "aliases": [
+        "PA-01-Mars-Silicon-Speciation-CN.md",
+        "火星具身 AI 的异域成种"
+      ],
+      "url": "https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-01-Allopatric-Speciation-of-Silicon-Life-CN.md",
+      "body_sha256": "c151aa628330c50c0421e2ac8317a349cd23805674122e3423ad3872d1923a8f",
+      "header_sha256": "d238e45115bfaf9bc0d4f00cfb42a2e806bd5be6d84a58ea136a521ba5574bb6",
+      "local_fields": {
+        "language": "zh",
+        "evidence_baseline": [
+          "Initial record 2026-06-21, first commit 2026-06-25: 3b2c7cb81925b7864744860a954d9434970fdba9",
+          "Revised 2026-07-04, standardized record committed 2026-07-05: 507267aca720facd94f6d42d573fc3acd97cb3e0",
+          "Five conjectures introduced 2026-12-29, separate, windows unset"
+        ]
+      },
+      "historical_sources": []
+    },
+    "en": {
+      "file": "PA-01-Allopatric-Speciation-of-Silicon-Life-EN.md",
+      "title": "Allopatric Speciation of Silicon-based Life: From Earth to Mars",
+      "aliases": [
+        "Mars Silicon Speciation",
+        "PA-01-Mars-Silicon-Speciation-EN.md"
+      ],
+      "url": "https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-01-Allopatric-Speciation-of-Silicon-Life-EN.md",
+      "body_sha256": "73dfc604d0d133f9d3683d40260253da423c7a1fa9fe890fec95d032a9107ed4",
+      "header_sha256": "b65a2cdbe3d1194bfbfb0653ac0acdb869f2748829b37b5a632183b304e8ef00",
+      "local_fields": {
+        "language": "en",
+        "evidence_baseline": [
+          "Initial record 2026-06-21, first commit 2026-06-25: aa6f8d9ec14e53e4482822871ab8d5990004abbc",
+          "Revised 2026-07-04, standardized record committed 2026-07-05: b52501631763c8eafadfdb252cc17fb5d358db99",
+          "Five conjectures introduced 2026-12-29, separate, windows unset"
+        ]
+      },
+      "historical_sources": []
+    }
+  },
+  "source": "identity.json",
+  "relations": {
+    "related_to": [
+      "PA-05",
+      "PA-11"
+    ]
+  },
+  "history": {
+    "legacy_corollary_refs": [
+      "Corollary V",
+      "Corollary VII",
+      "Corollary VIII",
+      "Corollary IX"
+    ]
+  },
+  "original_window": null,
+  "source_fields": {
+    "first_commit_date": "2026-06-25",
+    "review_date": "2026-12-29",
+    "theory_version_at_creation": null,
+    "theory_version": "v2.0",
+    "effective_date": "2026-12-29",
+    "first_public_date": null,
+    "preregistration_date": null,
+    "window": "2027–2035",
+    "type": "Medium-term prediction",
+    "related_concepts": "Information Existence; Information Continuity; Information Structure; Information Host; Information Existence Right; Silicon-based Intelligence; embodied AI; local autonomy; physical separation; evolutionary divergence; silicon-based life; Informational Ecological Niche; allopatric speciation; information exchange; cognitive speed; differentiation and aggregation",
+    "subwindows": [
+      "Weak: 2027–2029",
+      "Moderate: 2029–2032",
+      "Strong: after 2032"
+    ]
+  },
+  "display": {
+    "window_label": [
+      "观察窗口",
+      "Window"
+    ],
+    "notice": [
+      "",
+      ""
+    ]
+  }
+}

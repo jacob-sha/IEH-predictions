@@ -1,56 +1,36 @@
----
-prediction_id: PA-08
-title: "Energy–Compute Coupling and Its Implications for the Evolution of Silicon-based Intelligence"
-language: en
-author: Jacob Sha
-status: Active
-created: "2026-07"
-last_updated: 2026-12-29
-review_date: 2026-12-29
-record_version: v0.2
-evidence_status: Unverified
-version_status: Revised
-effective_date: 2026-12-29
-first_public_date: null
-preregistration_date: null
-phase: "Before ASI"
-legacy_phase: "Pre-ASI"
-type: "Structural Prediction / Infrastructure Prediction / Energy–Compute Coupling"
-related_concepts: "Super Prosperity Phase; Compute-Energy-Infrastructure Center; AI Infrastructure; Energy Demand; Grid Planning; Physical Infrastructure Expansion; Energy–Compute Coupling; Informational Resilience; Information Continuity; Informational Ecological Niche; Silicon Cambrian"
-related_corollaries:
-  - C04-AI-IER
-  - C06-SPP
-  - C07-ASI
-  - C08-IR
-  - C09-SC
-  - C12-GOV # Placeholder
-related_to: [PA-07, PA-09]
----
+# PA-08: Energy–Compute Coupling and Its Implications for the Evolution of Silicon-based Intelligence
 
 <a id="pa-08-energy–compute-coupling-intensification-prediction"></a>
 <a id="metadata"></a>
 <a id="publication-boundary-note"></a>
 <a id="pa-08-energycompute-coupling-intensification-prediction"></a>
 
-# PA-08: Energy–Compute Coupling and Its Implications for the Evolution of Silicon-based Intelligence
+[Jacob Sha](https://orcid.org/0009-0002-0142-2048) · [Information Existence Hypothesis (IEH)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md)
 
-*能源与算力的耦合及其对硅基智慧演化的影响*
+Prediction record v0.2 · Active · Unverified
 
-| Record Information | Details |
-|---|---|
-| Prediction ID | PA-08 |
-| Version | v0.2 |
-| Revision effective date | 2026-12-29 |
-| Version status | Revised |
-| Author | Jacob Sha |
-| First Recorded | July 2026 |
-| Original Observation Window | Before the Autonomy of Silicon-based Intelligence (before ASI) |
-| Tracking Status | Active |
-| Evidence Status | Unverified |
-| Prediction Type | Structural Prediction / Infrastructure Prediction |
-| Related Corollaries | C04-AI-IER, C06-SPP, C07-ASI, C08-IR, C09-SC, C12-GOV (Placeholder) |
+**Window**　Before the Autonomy of Silicon-based Intelligence (ASI)
 
-[中文](./PA-08-Energy-Compute-Coupling-and-Evolution-CN.md) · [Index / 索引](./Prediction%20Archive%20Index.md#pa-08) · [IEH](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_EN.md)
+[中文](./PA-08-Energy-Compute-Coupling-and-Evolution-CN.md) · [Predictions](#a3-core) · [Evidence](#a3-evidence) · [History](#a3-history)
+
+<details>
+<summary>Record details and citation</summary>
+
+Created 2026-07 · Revised 2026-12-29
+
+Research area · Energy and compute
+
+Related · [C04-AI-IER](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c04-ai-ier), [C06-SPP](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c06-spp), [C07-ASI](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c07-asi), [C08-IR](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c08-ir), [C09-SC](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c09-sc), C12-GOV (placeholder)
+
+This prediction follows from the Information Existence Hypothesis (IEH), proposed by Jacob Sha.
+
+**Suggested citation**
+
+Jacob Sha. PA-08: Energy–Compute Coupling and Its Implications for the Evolution of Silicon-based Intelligence. *IEH Predictions Archive*, v0.2, 2026-12-29. [Permanent source · ccbb1bd](https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-08-Energy-Compute-Coupling-and-Evolution-EN.md).
+
+[Index](./README.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_EN.md) · [ORCID](https://orcid.org/0009-0002-0142-2048) · [JSON](./metadata/PA-08.json)
+
+</details>
 
 ## I. The Question
 
@@ -65,6 +45,8 @@ According to Corollary VI, the continued evolution of Silicon-based Intelligence
 When existing energy supplies can no longer meet the additional demand for compute, energy conditions will increasingly influence the scale and geographic distribution of investment in compute facilities. At the same time, decisions about how much generating capacity to build and how to develop power grids and energy storage systems will increasingly depend on the growth of future demand for compute.
 
 <a id="1-prediction-statement"></a>
+
+<a id="a3-core"></a>
 
 ## III. Core Predictions
 
@@ -140,6 +122,8 @@ This prediction does not claim that all AI infrastructure will expand indefinite
 <a id="8-evidence-log"></a>
 <a id="2026-07"></a>
 
+<a id="a3-evidence"></a>
+
 ## VII. Evidence and Research Progress
 
 ### 1. China: Computing Activities Begin to Adapt to the Spatial and Temporal Distribution of Energy Supply
@@ -196,6 +180,8 @@ The continuation of a computational task, the preservation of backup data, and t
 The original prediction and the new conjectures are to be tracked separately. Announcements, approvals, construction, and commissioning associated with the same project should be recorded as different stages of a single event sequence. The dates of occurrence, public disclosure, and verification should be distinguished.
 
 <a id="9-revision-history"></a>
+
+<a id="a3-history"></a>
 
 ## X. Revision History
 

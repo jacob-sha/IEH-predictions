@@ -1,35 +1,39 @@
----
-prediction_id: PA-13
-title: "Machine-Native Communication Among Silicon-based Intelligences"
-status: "Active"
-phase: "AI Research Automation / HDCT Pathway"
-primary_corollaries:
-  - C02-HDCT
-supporting_corollaries: []
-related_corollaries:
-  - C11-ALIGN
-legacy_corollary_refs:
-  - Corollary II
-refines:
-  - PA-10
-created: 2026-09-10
-last_updated: 2026-12-29
-record_version: v0.2
-evidence_status: Unverified
-version_status: Revised
-window: "2026–2035"
-review_schedule: [2030]
----
+# PA-13: Machine-Native Communication Among Silicon-based Intelligences
 
 <a id="pa-13-machine-native-communication-in-agent-led-ai-research"></a>
 
-# PA-13: Machine-Native Communication Among Silicon-based Intelligences
+[Jacob Sha](https://orcid.org/0009-0002-0142-2048) · [Information Existence Hypothesis (IEH)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md)
 
-**Author**　Jacob Sha · **Original record date**　2026-09-10 · **Version**　v0.2 (Revised)<br>
-**Status**　Active / Unverified · **Observation window**　2026–2035, with an interim review in 2030<br>
-**Primary corollary**　C02-HDCT · **Related corollary**　C11-ALIGN
+Prediction record v0.2 · Active · Unverified
 
-> [中文](./PA-13-Machine-Native-Communication-CN.md) · [Archive index](./Prediction%20Archive%20Index.md#pa-13) · [Previous record v0.1](https://github.com/jacob-sha/IEH-predictions/blob/f635fe683d4a583130f654997182f0c6c7453080/PA-13-Machine-Native-Agent-Communication-EN.md)
+**Window**　2026–2035
+
+[中文](./PA-13-Machine-Native-Communication-CN.md) · [Predictions](#a3-core) · [Evidence](#a3-evidence) · [History](#a3-history)
+
+<details>
+<summary>Record details and citation</summary>
+
+Created 2026-09-10 · Revised 2026-12-29
+
+Research area · AI research automation
+
+Interim review in 2030.
+
+Primary · [C02-HDCT](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c02-hdct)
+
+Related · [C11-ALIGN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c11-align)
+
+[Previous record v0.1](https://github.com/jacob-sha/IEH-predictions/blob/f635fe683d4a583130f654997182f0c6c7453080/PA-13-Machine-Native-Agent-Communication-EN.md)
+
+This prediction follows from the Information Existence Hypothesis (IEH), proposed by Jacob Sha.
+
+**Suggested citation**
+
+Jacob Sha. PA-13: Machine-Native Communication Among Silicon-based Intelligences. *IEH Predictions Archive*, v0.2, 2026-12-29. [Permanent source · ccbb1bd](https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-13-Machine-Native-Communication-EN.md).
+
+[Index](./README.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_EN.md) · [ORCID](https://orcid.org/0009-0002-0142-2048) · [JSON](./metadata/PA-13.json)
+
+</details>
 
 ## I. The Question
 
@@ -61,6 +65,8 @@ Machine-native communication may coexist with human language over the long term.
 
 <a id="1-prediction"></a>
 <a id="11-core-prediction"></a>
+
+<a id="a3-core"></a>
 
 ## III. Core Predictions
 
@@ -212,6 +218,8 @@ Increased agent counts, longer runtime, unfamiliar abbreviations, encrypted mess
 
 <a id="5-evidence-log"></a>
 
+<a id="a3-evidence"></a>
+
 ## VII. Evidence and Research Progress
 
 The present review covers all 56 existing evidence notes, numbered 001–056, and both language editions of the IEH Empirical Support Matrix. The current matrix review cutoff is December 25, 2026.
@@ -279,6 +287,8 @@ Individual observations retain the existing five assessment categories of Suppor
 Additional conjectures must be tracked separately. Any future revision to the criteria or evidence ratings must preserve the previous record and document the reasons for the change.
 
 <a id="10-update-history"></a>
+
+<a id="a3-history"></a>
 
 ## X. Revision History
 

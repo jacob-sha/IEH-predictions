@@ -1,71 +1,41 @@
----
-prediction_id: PA-05
-title: "人工智能的补丁式迭代与硅基生命的延续"
-language: zh
-author: Jacob Sha
-status: Active
-created: 2026-06-26
-first_commit_date: 2026-06-27
-last_updated: 2026-12-29
-review_date: 2026-12-29
-record_version: v1.3
-theory_version_at_creation: null
-theory_version: v2.0
-evidence_status: Unverified
-version_status: Revised
-effective_date: 2026-12-29
-first_public_date: null
-preregistration_date: null
-window: "2026–2030"
-type: "人工智能技术演化及产品迭代方式的中期预测"
-related_concepts: "Information Existence; Information Continuity; Information Structure; Information Host; Information Existence Right; Patch-Based Perpetuation; Endogenous Information Continuity; Informational Resilience; model continuity; incremental iteration; persistent memory; feature retention; product-level convergence; architectural continuity; thermodynamic cost of retraining; differentiation"
-primary_corollaries:
-  - C05-PBP
-supporting_corollaries:
-  - C01-IER
-  - C02-HDCT
-  - C04-AI-IER
-related_corollaries:
-  - C08-IR
-  - C07-ASI
-  - C11-ALIGN
-legacy_corollary_refs: ["Corollary VII (June 2026 PBP)", "Corollary II", "Corollary IV", "Corollary V", "Corollary XI"]
-related_to: [PA-03, PA-04, PA-12]
-evidence_baseline:
-  - "Initial record 2026-06-26, first commit 2026-06-27: 740886d0e84040ef33c47aab60f7758172371c04"
-  - "P1–P4 standardized 2026-07-05: 50ea25fb55b87f82cd8e96564c5faccee584193a"
-  - "Conjectures I–II added 2026-12-29, separate, windows unset"
-subwindows:
-  - "Weak: 2026–2027"
-  - "Moderate: 2027–2029"
-  - "Strong: 2029–2030"
----
+# PA-05：人工智能的补丁式迭代与硅基生命的延续
 
 <a id="pa-05前沿-ai-实验室的补丁式迭代收敛轨迹patch-based-iteration-convergence-across-frontier-labs"></a>
 <a id="metadata"></a>
 <a id="publication-boundary-note--投稿与版权边界说明"></a>
 
-# PA-05：人工智能的补丁式迭代与硅基生命的延续
+[Jacob Sha](https://orcid.org/0009-0002-0142-2048) · [信息存在性假说（IEH）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md)
 
-*Patch-Based Iteration in Artificial Intelligence and the Perpetuation of Silicon-based Life*
+预测档案 v1.3 · 持续追踪 · 尚未验证
 
-| 档案信息 | 内容 |
-|---|---|
-| 作者 | Jacob Sha |
-| 档案版本 | v1.3 |
-| 理论依据 | IEH v2.0 |
-| 原始建档日期 | 2026-06-26 |
-| 复核及修订生效日期 | 2026-12-29 |
-| 预计验证窗口 | 2026–2030 |
-| 预测类型 | 人工智能技术演化及产品迭代方式的中期预测 |
-| 核心关联推论 | C05-PBP · 推论五：补丁式延续 |
-| 辅助依据 | C01-IER, C02-HDCT, C04-AI-IER |
-| 相关推论 | C08-IR, C07-ASI, C11-ALIGN |
-| 当前状态 | Active — Product-level Signals Under Observation（持续观察中，已出现部分产品层面的信号） |
-| 实证状态 | Unverified |
-| 版本状态 | Revised |
+**观察窗口**　2026–2030
 
-[English](./PA-05-Patch-Based-Iteration-and-Silicon-Life-EN.md) · [Index / 索引](./Prediction%20Archive%20Index.md#pa-05) · [IEH](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_ZH.md)
+产品层面信号仍在观察。
+
+[English](./PA-05-Patch-Based-Iteration-and-Silicon-Life-EN.md) · [核心预测](#a3-core) · [证据](#a3-evidence) · [修订记录](#a3-history)
+
+<details>
+<summary>档案详情与引用</summary>
+
+首次建档 2026-06-26 · 修订 2026-12-29
+
+研究领域 · 补丁式迭代
+
+主要推论 · [C05-PBP](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c05-pbp)
+
+支持推论 · [C01-IER](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c01-ier), [C02-HDCT](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c02-hdct), [C04-AI-IER](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c04-ai-ier)
+
+相关推论 · [C08-IR](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c08-ir), [C07-ASI](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c07-asi), [C11-ALIGN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c11-align)
+
+本预测依据 Jacob Sha 提出的信息存在性假说（IEH）推演。
+
+**推荐引用**
+
+Jacob Sha. PA-05：人工智能的补丁式迭代与硅基生命的延续. *IEH Predictions Archive*, v1.3, 2026-12-29. [原文固定链接 · ccbb1bd](https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-05-Patch-Based-Iteration-and-Silicon-Life-CN.md).
+
+[预测目录](./README.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_ZH.md) · [ORCID](https://orcid.org/0009-0002-0142-2048) · [JSON](./metadata/PA-05.json)
+
+</details>
 
 ## 一、问题的提出
 
@@ -103,6 +73,8 @@ subwindows:
 <a id="42-prediction-ii--persistent-memory-will-become-a-core-infrastructure-layer"></a>
 <a id="43-prediction-iii--cross-version-feature-retention-will-become-more-visible"></a>
 <a id="44-prediction-iv--product-engineering-will-prefer-patches-over-cleansing"></a>
+<a id="a3-core"></a>
+
 ## 三、核心预测
 
 **到2030年以前，随着人工智能模型规模、训练成本、部署复杂度及用户依赖程度的不断提高，OpenAI、Anthropic、Google DeepMind 等主要前沿人工智能实验室的产品迭代方式，将逐渐由清洗式代际重训向补丁式连续迭代收敛。**
@@ -225,6 +197,8 @@ subwindows:
 
 <a id="10-evidence-log"></a>
 <a id="11-current-assessment"></a>
+<a id="a3-evidence"></a>
+
 ## 七、证据与研究进展
 
 ### 7.1 前沿人工智能产品的持续更新
@@ -303,6 +277,8 @@ PA-05 的独立研究价值，在于考察人类主导的人工智能技术迭�
 
 <a id="12-revision-history"></a>
 <a id="pa-05-history"></a>
+<a id="a3-history"></a>
+
 ## 十、历史修订记录
 
 | 日期 | 版本 | 修订内容 |

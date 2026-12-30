@@ -1,71 +1,39 @@
----
-prediction_id: PA-01
-title: "硅基生命的异域成种——从地球到火星"
-language: zh
-author: Jacob Sha
-status: Active
-created: 2026-06-21
-first_commit_date: 2026-06-25
-last_updated: 2026-12-29
-review_date: 2026-12-29
-record_version: v1.3
-theory_version_at_creation: null
-theory_version: v2.0
-evidence_status: Unverified
-version_status: Revised
-effective_date: 2026-12-29
-first_public_date: null
-preregistration_date: null
-window: "2027–2035"
-type: "Medium-term prediction"
-related_concepts: "Information Existence; Information Continuity; Information Structure; Information Host; Information Existence Right; Silicon-based Intelligence; embodied AI; local autonomy; physical separation; evolutionary divergence; silicon-based life; Informational Ecological Niche; allopatric speciation; information exchange; cognitive speed; differentiation and aggregation"
-primary_corollaries:
-  - C09-SC
-supporting_corollaries:
-  - C07-ASI
-  - C08-IR
-related_corollaries:
-  - C04-AI-IER
-  - C05-PBP
-  - C06-SPP
-legacy_corollary_refs: ["Corollary V", "Corollary VII", "Corollary VIII", "Corollary IX"]
-related_to: [PA-05, PA-11]
-evidence_baseline:
-  - "Initial record 2026-06-21, first commit 2026-06-25: 3b2c7cb81925b7864744860a954d9434970fdba9"
-  - "Revised 2026-07-04, standardized record committed 2026-07-05: 507267aca720facd94f6d42d573fc3acd97cb3e0"
-  - "Five conjectures introduced 2026-12-29, separate, windows unset"
-subwindows:
-  - "Weak: 2027–2029"
-  - "Moderate: 2029–2032"
-  - "Strong: after 2032"
----
+# PA-01：硅基生命的异域成种——从地球到火星
 
 <a id="pa-01火星具身-ai-的异域成种mars-silicon-speciation"></a>
 <a id="metadata"></a>
 <a id="publication-boundary-note--投稿与版权边界说明"></a>
 
-# PA-01：硅基生命的异域成种——从地球到火星
+[Jacob Sha](https://orcid.org/0009-0002-0142-2048) · [信息存在性假说（IEH）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md)
 
-*Allopatric Speciation of Silicon-based Life: From Earth to Mars*
+预测档案 v1.3 · 持续追踪 · 尚未验证
 
-| 档案信息 | 内容 |
-| --- | --- |
-| 预测编号 | PA-01 |
-| 作者 | Jacob Sha |
-| 版本 | v1.3 |
-| 首次建档 | 2026-06-21 |
-| 首次入库 | 2026-06-25 |
-| 修订生效 | 2026-12-29 |
-| 版本状态 | 修订版（Revised） |
-| 追踪状态 | Active |
-| 验证状态 | 尚未验证（Unverified） |
-| 原始预测验证窗口 | 2027—2035 年 |
-| 预测类型 | 中期预测 |
-| 主要理论依据 | C09-SC |
-| 辅助推论 | C07-ASI、C08-IR |
-| 关联推论 | C04-AI-IER、C05-PBP、C06-SPP |
+**观察窗口**　2027–2035
 
-[English](./PA-01-Allopatric-Speciation-of-Silicon-Life-EN.md) · [Index / 索引](./Prediction%20Archive%20Index.md#pa-01) · [IEH](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_ZH.md)
+[English](./PA-01-Allopatric-Speciation-of-Silicon-Life-EN.md) · [核心预测](#a3-core) · [证据](#a3-evidence) · [修订记录](#a3-history)
+
+<details>
+<summary>档案详情与引用</summary>
+
+首次建档 2026-06-21 · 修订 2026-12-29
+
+研究领域 · 异域成种
+
+主要推论 · [C09-SC](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c09-sc)
+
+支持推论 · [C07-ASI](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c07-asi), [C08-IR](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c08-ir)
+
+相关推论 · [C04-AI-IER](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c04-ai-ier), [C05-PBP](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c05-pbp), [C06-SPP](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c06-spp)
+
+本预测依据 Jacob Sha 提出的信息存在性假说（IEH）推演。
+
+**推荐引用**
+
+Jacob Sha. PA-01：硅基生命的异域成种——从地球到火星. *IEH Predictions Archive*, v1.3, 2026-12-29. [原文固定链接 · ccbb1bd](https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-01-Allopatric-Speciation-of-Silicon-Life-CN.md).
+
+[预测目录](./README.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_ZH.md) · [ORCID](https://orcid.org/0009-0002-0142-2048) · [JSON](./metadata/PA-01.json)
+
+</details>
 
 ## 一、问题的提出
 
@@ -86,6 +54,8 @@ subwindows:
 **具有完全相同初始信息结构的硅基生命，最终却可能选择以完全不同的方式存在。**
 
 <a id="1-prediction-statement"></a>
+
+<a id="a3-core"></a>
 
 ## 三、核心预测
 
@@ -298,6 +268,8 @@ IEH 推论九这样定义信息生态位。
 <a id="6-evidence-log"></a>
 <a id="7-current-assessment"></a>
 
+<a id="a3-evidence"></a>
+
 ## 七、证据与研究进展
 
 本次复核截至 2026 年 12 月 29 日，覆盖 IEH 主仓第 001—056 号证据笔记、中英文实证支持矩阵及相关公开研究资料。
@@ -387,6 +359,8 @@ PA-01 进一步研究物理距离、信息交流、认知速度及信息生态�
 
 <a id="8-revision-history"></a>
 <a id="9-notes"></a>
+
+<a id="a3-history"></a>
 
 ## 十、历史修订记录
 

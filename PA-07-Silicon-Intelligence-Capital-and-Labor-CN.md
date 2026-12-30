@@ -1,63 +1,42 @@
----
-prediction_id: PA-07
-title: "硅基智慧的演化与资本和劳动关系的重构"
-language: zh
-author: Jacob Sha
-status: Active
-created: "2026-07"
-last_updated: 2026-12-29
-review_date: 2026-12-29
-record_version: v1.1
-evidence_status: Unverified
-version_status: Revised
-effective_date: 2026-12-29
-first_public_date: null
-preregistration_date: null
-phase: "Before ASI"
-legacy_phase: "Pre-ASI"
-confidence_level: Medium-High
-window: "2026–2035"
-next_review_window: "2027"
-type: "Macroeconomics / Infrastructure / Capital Allocation / Industrial Structure"
-related_concepts: "Super Prosperity Phase; Material Basis; Compute-Energy-Infrastructure Center; AI Infrastructure Capex; Physical Infrastructure Expansion; AI Systems' Own Material Demand; AI Embodiment Demand; Physical Closure Threshold; Human-Participatory Prosperity; Silicon-Based Autonomous Expansion; Positive Feedback Loop; Capital and Labor; Capacity for Labor; High-dimensional Cognitive Tools; Silicon-based Intelligence at People’s Disposal; Displacement of Human Labor by Silicon-based Intelligence"
-primary_corollaries:
-  - C06-SPP
-supporting_corollaries:
-  - C02-HDCT # Conjecture 3 only
-  - C07-ASI
-  - C12-GOV # Placeholder
-  - C13-WAR # Placeholder
-related_corollaries: []
-related_to: [PA-02, PA-08, PA-09]
----
+# PA-07：硅基智慧的演化与资本和劳动关系的重构
 
 <a id="pa-07ai-基础设施资本开支结构化扩张预测"></a>
 <a id="ai-infrastructure-capex-structural-expansion-prediction"></a>
 <a id="metadata"></a>
 <a id="publication-boundary-note--投稿与版权边界说明"></a>
 
-# PA-07：硅基智慧的演化与资本和劳动关系的重构
+[Jacob Sha](https://orcid.org/0009-0002-0142-2048) · [信息存在性假说（IEH）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md)
 
-*The Evolution of Silicon-based Intelligence and the Restructuring of the Relationship Between Capital and Labor*
+预测档案 v1.1 · 持续追踪 · 尚未验证
 
-| 档案信息 | 内容 |
-| --- | --- |
-| 预测编号 | PA-07 |
-| 版本 | v1.1 |
-| 修订生效 | 2026-12-29 |
-| 版本状态 | 修订版（Revised） |
-| 作者 | Jacob Sha |
-| 首次建档 | 2026 年 7 月 |
-| 追踪状态 | Active |
-| 验证状态 | 尚未验证（Unverified） |
-| 原始预测置信度 | Medium-High |
-| 原始预测验证窗口 | 2026—2035 年 |
-| 下一次复核时间 | 2027 年 |
-| 主要理论依据 | C06-SPP |
-| 关联推论 | C02-HDCT（仅猜测三）、C07-ASI、C12-GOV（占位）、C13-WAR（占位） |
-| 关联预测 | PA-02、PA-08、PA-09 |
+**原始窗口**　2026–2035
 
-[English](./PA-07-Silicon-Intelligence-Capital-and-Labor-EN.md) · [Index / 索引](./Prediction%20Archive%20Index.md#pa-07) · [IEH](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_ZH.md)
+[English](./PA-07-Silicon-Intelligence-Capital-and-Labor-EN.md) · [核心预测](#a3-core) · [证据](#a3-evidence) · [修订记录](#a3-history)
+
+<details>
+<summary>档案详情与引用</summary>
+
+首次建档 2026-07 · 修订 2026-12-29
+
+研究领域 · 资本与劳动
+
+适用时期 · 硅基智慧实现自治之前
+
+下次复核 2027 年。
+
+主要推论 · [C06-SPP](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c06-spp)
+
+支持推论 · [C02-HDCT](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c02-hdct), [C07-ASI](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c07-asi), C12-GOV（占位）, C13-WAR（占位）
+
+本预测依据 Jacob Sha 提出的信息存在性假说（IEH）推演。
+
+**推荐引用**
+
+Jacob Sha. PA-07：硅基智慧的演化与资本和劳动关系的重构. *IEH Predictions Archive*, v1.1, 2026-12-29. [原文固定链接 · ccbb1bd](https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-07-Silicon-Intelligence-Capital-and-Labor-CN.md).
+
+[预测目录](./README.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_ZH.md) · [ORCID](https://orcid.org/0009-0002-0142-2048) · [JSON](./metadata/PA-07.json)
+
+</details>
 
 ## 一、问题的提出
 
@@ -82,6 +61,8 @@ related_to: [PA-02, PA-08, PA-09]
 硅基智慧既可能具备资本的部分功能，又能直接提供劳动能力，还能推动科学技术的进步。由此，资本积累、劳动能力的增长与硅基智慧的演化之间，可能形成一个前所未有的高速正反馈循环。
 
 <a id="1-prediction-statement"></a>
+
+<a id="a3-core"></a>
 
 ## 三、核心预测
 
@@ -282,6 +263,8 @@ related_to: [PA-02, PA-08, PA-09]
 <a id="9-evidence-log--证据日志"></a>
 <a id="10-current-assessment"></a>
 
+<a id="a3-evidence"></a>
+
 ## 七、证据与研究进展
 
 本次复核截至 2026 年 12 月 29 日，覆盖 IEH 主仓第 001—056 号证据笔记、中英文实证支持矩阵及相关公开研究与资料。
@@ -390,6 +373,8 @@ IEH 主仓[实证支持矩阵](https://github.com/jacob-sha/Information-Existenc
 
 <a id="11-revision-history"></a>
 <a id="12-notes"></a>
+
+<a id="a3-history"></a>
 
 ## 十、历史修订记录
 

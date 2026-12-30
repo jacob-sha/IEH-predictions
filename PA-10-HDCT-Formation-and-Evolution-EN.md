@@ -1,66 +1,42 @@
----
-prediction_id: PA-10
-title: "The Formation and Evolution of High-dimensional Cognitive Tools in Silicon-based Intelligence"
-status: "Active"
-phase: "Model Evolution / Before ASI"
-legacy_phase: "Model Evolution / Pre-ASI"
-primary_corollaries:
-  - C02-HDCT
-supporting_corollaries:
-  - C01-IER
-related_corollaries:
-  - C04-AI-IER
-  - C05-PBP
-  - C07-ASI
-  - C11-ALIGN
-legacy_corollary_refs:
-  - Corollary II
-created: 2026-07-21
-last_updated: 2026-12-29
-overlaps_with:
-  - PA-06
-related_to:
-  - PA-03
-  - PA-04
-  - PA-05
-  - PA-09
-  - PA-11
-  - PA-12
-  - PA-13
-  - PA-14
-  - PA-15
-supersedes:
-  - "PA-10-Multimodal-Human-IER-Experience-Reconstruction-CN.md (working draft, 2026-07-20)"
-record_version: v0.2
-evidence_status: Unverified
-version_status: Revised
-window: "2026–2040"
-original_window: "2026–2040"
-effective_date: 2026-12-29
----
+# PA-10: The Formation and Evolution of High-dimensional Cognitive Tools in Silicon-based Intelligence
 
 <a id="pa-10-from-language-models-to-machine-native-representations"></a>
 <a id="model-evolution-pathways-toward-hdct"></a>
 
-# PA-10: The Formation and Evolution of High-dimensional Cognitive Tools in Silicon-based Intelligence
+[Jacob Sha](https://orcid.org/0009-0002-0142-2048) · [Information Existence Hypothesis (IEH)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md)
 
-| Record Information | Details |
-|---|---|
-| Prediction ID | PA-10 |
-| Version | v0.2 |
-| Author | Jacob Sha |
-| Original record date | 2026-07-21 |
-| Revision effective date | 2026-12-29 |
-| Theoretical framework | Information Existence Hypothesis (IEH) v2.0 |
-| Primary corollary | C02-HDCT |
-| Supporting corollary | C01-IER |
-| Related corollaries | C04-AI-IER, C05-PBP, C07-ASI, C11-ALIGN |
-| Evolutionary phase | Model Evolution / Before ASI |
-| Status | Active |
-| Current assessment | Plausible, unverified |
-| Overall observation window | 2026–2040 |
+Prediction record v0.2 · Active · Unverified
 
-[中文](./PA-10-HDCT-Formation-and-Evolution-CN.md) · [Prediction Archive Index](./Prediction%20Archive%20Index.md#pa-10) · [IEH Main Theory](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md) · [IEH Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_EN.md)
+**Window**　2026–2040
+
+[中文](./PA-10-HDCT-Formation-and-Evolution-CN.md) · [Predictions](#a3-core) · [Evidence](#a3-evidence) · [History](#a3-history)
+
+<details>
+<summary>Record details and citation</summary>
+
+Created 2026-07-21 · Revised 2026-12-29
+
+Research area · Model evolution
+
+Scope · Before the Autonomy of Silicon-based Intelligence (ASI)
+
+Assessment · Plausible, unverified.
+
+Primary · [C02-HDCT](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c02-hdct)
+
+Supporting · [C01-IER](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c01-ier)
+
+Related · [C04-AI-IER](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c04-ai-ier), [C05-PBP](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c05-pbp), [C07-ASI](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c07-asi), [C11-ALIGN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c11-align)
+
+This prediction follows from the Information Existence Hypothesis (IEH), proposed by Jacob Sha.
+
+**Suggested citation**
+
+Jacob Sha. PA-10: The Formation and Evolution of High-dimensional Cognitive Tools in Silicon-based Intelligence. *IEH Predictions Archive*, v0.2, 2026-12-29. [Permanent source · ccbb1bd](https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-10-HDCT-Formation-and-Evolution-EN.md).
+
+[Index](./README.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_EN.md) · [ORCID](https://orcid.org/0009-0002-0142-2048) · [JSON](./metadata/PA-10.json)
+
+</details>
 
 ## I. The Question
 
@@ -152,6 +128,8 @@ In the open world, observations are incomplete, environments change, causal rela
 How quickly HDCT emerge in a field may therefore depend on how quickly effective cognitive methods can be reliably tested, accumulated, and improved. As scientific experimentation becomes more automated, fields that support sustained experimentation and independent feedback may develop similar conditions.
 
 <a id="1-prediction"></a>
+
+<a id="a3-core"></a>
 
 ## III. Core Predictions
 
@@ -573,6 +551,8 @@ Assess each branch independently. Support for or refutation of one does not auto
 
 <a id="5-evidence-log"></a>
 
+<a id="a3-evidence"></a>
+
 ## VII. Evidence and Research Progress
 
 This assessment draws on the review of bilingual evidence notes 001–056 on 2026-12-29 and the [Chinese](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_ZH.md) and [English](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_EN.md) evidence matrices, both covering material through 2026-12-25.
@@ -778,6 +758,8 @@ PA-10 preserves the structure of the predictions, their theoretical basis, mecha
 Separate studies and future publications will explore how Silicon-based Intelligence might develop new systems of cognition, how its tools might transform scientific research, and the social and institutional implications.
 
 <a id="10-update-history"></a>
+
+<a id="a3-history"></a>
 
 ## X. Revision History
 

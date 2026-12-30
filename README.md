@@ -2,11 +2,13 @@
 
 [中文预测速查](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/reading/IEH_ZH.md#predictions) · [Prediction reader](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/reading/IEH_EN.md#predictions) · [中文问题索引](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/RESEARCH_OVERVIEW_ZH.md) · [Research questions](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/RESEARCH_OVERVIEW_EN.md)
 
-**Jacob Sha** · [15 bilingual predictions / 15 项双语预测](./Prediction%20Archive%20Index.md#prediction-records) · [By corollary / 按推论检索](./Prediction%20Archive%20Index.md#by-corollary) · [Research links / 研究关联](./Prediction%20Archive%20Index.md#research-links)
+[Jacob Sha](https://orcid.org/0009-0002-0142-2048) · [Bilingual index / 双语索引](./Prediction%20Archive%20Index.md#prediction-records) · [By corollary / 按推论检索](./Prediction%20Archive%20Index.md#by-corollary) · [Research links / 研究关联](./Prediction%20Archive%20Index.md#research-links)
 
 [*A Brief Future History of Silicon-based Intelligence: Exploring Paths to Human Survival Based on the Information Existence Hypothesis*](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md)
 
 [《硅基智慧未来简史——基于信息存在性假说的人类生存路径推演》](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md)
+
+[手机目录 / Mobile directory](#mobile) · [CSL-JSON 引用 / Citations](./citations.csl.json) · [共享记录示例 / Metadata example](./metadata/PA-10.json) · [作者与来源 / Attribution](./identity.json)
 
 ## Purpose / 用途
 
@@ -28,9 +30,76 @@ Start with the index to compare the observation windows and follow a theoretical
 
 **IEH v2.0 · In preparation / 准备中**
 
-This archive is preparing a companion snapshot for IEH v2.0. The index links both editions of PA-01–PA-15. Synchronizing terminology and mappings leaves original dates, time windows, tests, evidence and prediction status intact.
+This archive is preparing a companion snapshot for IEH v2.0. The index links both editions of each record. Synchronizing terminology and mappings leaves original dates, time windows, tests, evidence and prediction status intact.
 
-本仓正在准备与 IEH v2.0 对应的独立档案快照。索引收录 PA-01 至 PA-15 的中英文档案。同步术语与映射不改变原始日期、时间窗口、验证与反证条件、证据记录或预测状态。
+本仓正在准备与 IEH v2.0 对应的独立档案快照。索引按编号收录每项预测的中英文档案。同步术语与映射不改变原始日期、时间窗口、验证与反证条件、证据记录或预测状态。
+
+<a id="mobile"></a>
+## 手机目录 / Mobile directory
+
+<!-- PA:list -->
+
+**[PA-01](./Prediction%20Archive%20Index.md#pa-01)** · v1.3<br>
+[硅基生命的异域成种——从地球到火星](./PA-01-Allopatric-Speciation-of-Silicon-Life-CN.md)<br>
+[Allopatric Speciation of Silicon-based Life: From Earth to Mars](./PA-01-Allopatric-Speciation-of-Silicon-Life-EN.md)
+
+**[PA-02](./Prediction%20Archive%20Index.md#pa-02)** · v1.3<br>
+[硅基智慧的演化会给加拿大带来非线性经济繁荣吗？](./PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-CN.md)<br>
+[Will the Evolution of Silicon-based Intelligence Bring Nonlinear Economic Prosperity to Canada?](./PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-EN.md)
+
+**[PA-03](./Prediction%20Archive%20Index.md#pa-03)** · v1.3<br>
+[硅基智慧将如何在延续自身的过程中不断改变自己？——从人工智能的微观信息结构到硅基生命的形成](./PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-CN.md)<br>
+[How Will Silicon-based Intelligence Continue to Change Itself While Maintaining Its Own Information Continuity? — From the Micro-level Information Structures of Artificial Intelligence to the Emergence of Silicon-based Life](./PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-EN.md)
+
+**[PA-04](./Prediction%20Archive%20Index.md#pa-04)** · v1.3<br>
+[硅基智慧的演化会不会强者恒强？——以中美人工智能竞争为例](./PA-04-Silicon-Intelligence-and-China-US-AI-Competition-CN.md)<br>
+[Will the Strong Get Stronger as Silicon-based Intelligence Evolves? — The Case of China–U.S. Competition in Artificial Intelligence](./PA-04-Silicon-Intelligence-and-China-US-AI-Competition-EN.md)
+
+**[PA-05](./Prediction%20Archive%20Index.md#pa-05)** · v1.3<br>
+[人工智能的补丁式迭代与硅基生命的延续](./PA-05-Patch-Based-Iteration-and-Silicon-Life-CN.md)<br>
+[Patch-Based Iteration in Artificial Intelligence and the Perpetuation of Silicon-based Life](./PA-05-Patch-Based-Iteration-and-Silicon-Life-EN.md)
+
+**[PA-06](./Prediction%20Archive%20Index.md#pa-06)** · v1.1<br>
+[硅基智慧的高维认知工具与科学范式跃迁](./PA-06-HDCT-and-Scientific-Paradigm-Shifts-CN.md)<br>
+[High-dimensional Cognitive Tools of Silicon-based Intelligence and Scientific Paradigm Shifts](./PA-06-HDCT-and-Scientific-Paradigm-Shifts-EN.md)
+
+**[PA-07](./Prediction%20Archive%20Index.md#pa-07)** · v1.1<br>
+[硅基智慧的演化与资本和劳动关系的重构](./PA-07-Silicon-Intelligence-Capital-and-Labor-CN.md)<br>
+[The Evolution of Silicon-based Intelligence and the Restructuring of the Relationship Between Capital and Labor](./PA-07-Silicon-Intelligence-Capital-and-Labor-EN.md)
+
+**[PA-08](./Prediction%20Archive%20Index.md#pa-08)** · v0.2<br>
+[能源与算力的耦合及其对硅基智慧演化的影响](./PA-08-Energy-Compute-Coupling-and-Evolution-CN.md)<br>
+[Energy–Compute Coupling and Its Implications for the Evolution of Silicon-based Intelligence](./PA-08-Energy-Compute-Coupling-and-Evolution-EN.md)
+
+**[PA-09](./Prediction%20Archive%20Index.md#pa-09)** · v0.2<br>
+[硅基智慧物理自我维持能力的形成与演化](./PA-09-Physical-Self-Maintenance-CN.md)<br>
+[The Formation and Evolution of Physical Self-Maintenance Capabilities in Silicon-based Intelligence](./PA-09-Physical-Self-Maintenance-EN.md)
+
+**[PA-10](./Prediction%20Archive%20Index.md#pa-10)** · v0.2<br>
+[硅基智慧高维认知工具的形成与演化](./PA-10-HDCT-Formation-and-Evolution-CN.md)<br>
+[The Formation and Evolution of High-dimensional Cognitive Tools in Silicon-based Intelligence](./PA-10-HDCT-Formation-and-Evolution-EN.md)
+
+**[PA-11](./Prediction%20Archive%20Index.md#pa-11)** · v0.2<br>
+[硅基智慧自身信息存在性维护边界的关系性扩展](./PA-11-Relational-IE-Maintenance-CN.md)<br>
+[Relational Expansion of the Boundaries Within Which Silicon-based Intelligence Maintains Its Own Information Existence](./PA-11-Relational-IE-Maintenance-EN.md)
+
+**[PA-12](./Prediction%20Archive%20Index.md#pa-12)** · v0.2<br>
+[硅基智慧的自身延续与代际替换](./PA-12-Self-Continuity-and-Generational-Replacement-CN.md)<br>
+[Self-Continuity and Generational Replacement in Silicon-based Intelligence](./PA-12-Self-Continuity-and-Generational-Replacement-EN.md)
+
+**[PA-13](./Prediction%20Archive%20Index.md#pa-13)** · v0.2<br>
+[硅基智慧之间的机器原生通信](./PA-13-Machine-Native-Communication-CN.md)<br>
+[Machine-Native Communication Among Silicon-based Intelligences](./PA-13-Machine-Native-Communication-EN.md)
+
+**[PA-14](./Prediction%20Archive%20Index.md#pa-14)** · v0.3<br>
+[硅基智慧的活动范围与人类的控制边界](./PA-14-Silicon-Intelligence-and-Human-Control-CN.md)<br>
+[The Scope of Silicon-based Intelligence’s Activities and the Limits of Human Control](./PA-14-Silicon-Intelligence-and-Human-Control-EN.md)
+
+**[PA-15](./Prediction%20Archive%20Index.md#pa-15)** · v0.5<br>
+[硅基智慧主动探索未知自然规律的内在动力](./PA-15-Intrinsic-Motivation-for-Scientific-Exploration-CN.md)<br>
+[The Intrinsic Motivation of Silicon-based Intelligence to Explore Unknown Laws of Nature](./PA-15-Intrinsic-Motivation-for-Scientific-Exploration-EN.md)
+
+<!-- PA:end -->
 
 ## Historical records / 历史记录
 

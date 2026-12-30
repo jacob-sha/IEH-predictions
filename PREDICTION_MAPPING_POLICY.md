@@ -14,9 +14,9 @@ Keep the prediction ID and registry IDs stable. A prediction can address several
 
 ### Filename review / 文件名复核
 
-Review the actual filenames against the approved titles for every revision from PA-13 through PA-01 and for all future records. Record the decision to retain or rename. Use one concise English stem that captures the central idea, with `PA-XX-Short-English-Stem-CN.md` and `PA-XX-Short-English-Stem-EN.md`. Display the full title in the reader’s language in the index. Keep versions out of filenames.
+Review the actual filenames against the approved titles for every revision and every new record. Record the decision to retain or rename. Use one concise English stem that captures the central idea, with `PA-XX-Short-English-Stem-CN.md` and `PA-XX-Short-English-Stem-EN.md`. Display the full title in the reader’s language in the index. Keep versions out of filenames.
 
-从 PA-13 至 PA-01 逐篇修订及今后新增、重审时，必须核对实际文件名与定稿题意，说明保留或更名的理由。双语共用概括核心思想的简短英文名，格式为 `PA-XX-英文简称-CN.md` 和 `PA-XX-英文简称-EN.md`。索引用各自语言的完整题名，文件名不含版本号。
+新增或重审时，必须核对实际文件名与定稿题意，说明保留或更名的理由。双语共用概括核心思想的简短英文名，格式为 `PA-XX-英文简称-CN.md` 和 `PA-XX-英文简称-EN.md`。索引用各自语言的完整题名，文件名不含版本号。
 
 If a rename is approved, move both files together and update live links throughout the archive. Preserve historical commit URLs verbatim and retain legacy heading anchors. In [Search terms](./Prediction%20Archive%20Index.md#search-terms), keep both former titles and add the old English stem and filenames as separate `Title: …` aliases. Check both editions, current and former queries, and pinned sources. Old moving URLs may break. Log pending external updates for joint review.
 
@@ -63,9 +63,9 @@ In IEH, ASI means **Autonomy of Silicon-based Intelligence**. *Before ASI* cover
 
 ASI 专指**硅基智慧自治**。before ASI 泛指人工智能出现至硅基智慧实现自治之前的整个时期。[硅基智慧自治前期](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_ZH.md#硅基智慧自治前期pre-asi)（Pre-ASI）仅指已形成自身信息存在权、尚未实现自治的阶段。物理自维持能力本身不足以证明自治。
 
-Keep earlier wording in historical passages. PA-02 and PA-07–09 explain the earlier broad usage in place. In PA-10–12 and PA-14, `legacy_phase` preserves the original label, and `phase` gives the wider context. Eligibility remains specific to each record.
+Keep earlier wording in historical passages. PA-02 and PA-07–09 explain the earlier broad usage in place. In PA-10–12 and PA-14, `history.legacy_phase` preserves the original label, and `stage` gives the wider context. Eligibility remains specific to each record.
 
-历史段落保留原用语。PA-02、PA-07 至 PA-09 已就旧称作出时段说明。PA-10 至 PA-12、PA-14 用 `legacy_phase` 保留旧标签，`phase` 标明广义背景。适用前提仍以每篇原判据为准。
+历史段落保留原用语。PA-02、PA-07 至 PA-09 已就旧称作出时段说明。PA-10 至 PA-12、PA-14 用 `history.legacy_phase` 保留旧标签，`stage` 标明广义背景。适用前提仍以每篇原判据为准。
 
 ## Record relationships / 档案关系
 
@@ -85,18 +85,18 @@ Examples / 示例：PA-12 `primary_extension_of` PA-03 · PA-13 `refines` PA-10 
 
 ## Section VIII · Theory and related predictions / 第八节 · 理论依据与预测关联
 
-Apply this guidance when revising PA-13 through PA-01, revisiting PA-14 or PA-15, or adding a record. Follow [PA-14 中文](./Prediction%20Archive%20Index.md#pa-14) and [PA-15 English](./Prediction%20Archive%20Index.md#pa-15) for examples. Keep the equivalent discussion in a different section if the structure warrants it.
+Apply this guidance when adding or revising any record. Follow [PA-14 中文](./Prediction%20Archive%20Index.md#pa-14) and [PA-15 English](./Prediction%20Archive%20Index.md#pa-15) for examples. Keep the equivalent discussion in a different section if the structure warrants it.
 
-本轮由 PA-13 至 PA-01 逐篇修订，今后重审或新增预测同样适用。参照 PA-14、PA-15 第八节。各篇结构可灵活调整，以下内容放在承担同一功能的章节即可。
+新增或重审时均适用。参照 PA-14、PA-15 第八节。各篇结构可灵活调整，以下内容放在承担同一功能的章节即可。
 
 1. **Basis / 理论依据** — Identify the main corollary and the inference it supports. Briefly distinguish supporting theory, limits of applicability and later conjectures. / 先说明主要推论如何引出本篇命题，再简述支持依据、适用边界及新增猜测的理论来源。
 2. **Contribution / 独立增量** — In a few connected paragraphs, identify this record’s distinct question and what the same observation cannot establish. Cite only essential neighbors by stable PA ID using the index anchors. / 用几个短段说清本篇独立研究什么、共用的观察不能证明什么。只点明必要的相邻预测，以稳定编号链接索引锚点。尚未审定的相邻稿仅依据现有记录，不预判修订结果。
 3. **Maintenance / 集中维护** — Keep full titles, filenames, mapping tables and changing assessments in their canonical records, metadata and index. Preserve documented relations even when shortening the text. Regenerate machine data from sources. / 完整题名、文件名、映射表和动态评价在对应档案、元数据及索引中维护。正文不逐篇复述其他预测的机制、判据或进度。删减表格时保留已记录的关系，机器数据从源文件生成。
 4. **Review / 复核** — Check paragraph alignment, roles, bidirectional mappings, anchors and the distinction between original tests and later interpretation. Keep the original scope, strength, windows, evidence ratings and history. / 逐段核对双语、角色、正反向映射、链接及原始判据与后续解释的界限。保留原范围、力度、窗口、证据评级和历史。本篇之外的问题留待交叉审查。
 
-After the first 15 revisions, review all 15 together for overlap and gaps, terminology and stages, shared evidence, cross-repository references, retrieval and readability. Record proposed substantive changes separately for author review. For future records repeat the relevant checks on affected links.
+After a batch of revisions, review the archive for overlap and gaps, terminology and stages, shared evidence, cross-repository references, retrieval and readability. Record proposed substantive changes separately for author review. For future records repeat the relevant checks on affected links.
 
-PA-01 至 PA-15 全部修订完毕后统一交叉审查，检查独立性与覆盖缺口、术语及阶段、同源证据、跨仓引用、双语阅读及检索。实质性调整另列作者审阅。以后新增档案时复核受影响的关联。
+批量修订后统一交叉审查，检查独立性与覆盖缺口、术语及阶段、同源证据、跨仓引用、双语阅读及检索。实质性调整另列作者审阅。以后新增档案时复核受影响的关联。
 
 <a id="status"></a>
 
@@ -211,11 +211,18 @@ Keep the detailed source analysis in the main repository. Link the note and prim
 - [ ] **Retrieval / 检索** — Query the ID, both titles, old titles and filenames. Inspect the returned claims, falsifiers and source lines. Test similar terms and invalid IDs. / 实测编号、双语新旧题名和文件名，检查命题、证伪条件与来源行。反测相近术语及无效编号。
 - [ ] **Scope / 范围** — Compare Git diffs, staged paths and unrelated changes. Confirm that other predictions, notes, historical assessments and release preparations remain intact. / 检查差异、暂存路径及原有改动，保护其他预测、笔记、历史评价和版本准备成果。
 
-### Current pass / 本轮范围
+<a id="maintenance"></a>
+### Shared records / 双语共享记录
 
-Edit only the prediction archive during this pass. Treat the main repository as read-only, including approved theory, Glossary, matrices, notes, generated files and existing release preparations. Record pending main-index updates in the handoff. After all 15 records are reviewed, audit the set together and obtain separate authorization before synchronizing the main repository.
+One stable ID identifies both editions. Maintain archive identity in [identity.json](./identity.json), facts in one [record](./metadata), and approved claims and references in the two articles. Distinguish the stage, research topic, original observation window, additional tests and review dates. A null rating is not rated. Track later claims from their own dates. Preserve language-specific first commits. Retain former labels for lookup, including historical Pre-ASI, without adding eligibility requirements.
 
-本轮逐篇修订只写预测仓。主仓只读，冻结审定正文和 Glossary，保留矩阵、证据笔记、生成文件及版本准备改动。交接注明待同步项。全部 15 项审完后统一交叉审查，另获授权后再集中刷新主仓。
+同一编号共用一份元数据。作者与理论来源由 identity.json 提供，判据以双语正文为准。阶段、主题、原始观察窗口、后增检验及复核日期独立记录。未评级保留空值。新增命题独立起算。两语首次入库日期可以不同，历史 Pre-ASI 及旧名仅供回查。
+
+1. Review / 复核 — Read the complete evidence set and both matrices. Review affected links and the earlier Git snapshots. Report rating or test changes for author review. 复核全库证据与双语矩阵、受影响的关联及 Git 历史。评级或判据变化另报作者。
+2. Edit / 编辑 — Follow the [template](./PREDICTION_TEMPLATE.md#blank-template). Preserve old title anchors, Section X, locale-specific notes and original links. Check the scope of any change to the body before recording its new digest. 依模板维护共同事实及语言差异。保留历史锚点、第十节与原始引用，核准正文差异后再更新摘要值。
+3. Verify / 检查 — Run `python -B scripts/maintain_predictions.py` without options. When authorized, use `--write` to refresh headers, navigation, tables and CSL together. Rerun without options and inspect the diff. 不带参数只读。获准后用写入模式刷新，再只读复检及核对差异。请勿手改生成表格。
+4. Cite / 引用 — Link to an existing reviewed source commit. If no fixed version exists yet, use null until verified. Never infer publication from local dates or a reserved DOI. Preserve the author’s ORCID and credit third parties separately. 引用可核验的原文提交，尚无固定版本则留空。未经核验不将建档日期或预留 DOI 当作正式发表。原作者和第三方贡献分别署名。
+5. Handoff / 交接 — Log both heads, evidence cutoff, unresolved links, exceptions and pending generated files. Keep theory, Glossary, evidence, ratings and unrelated local changes intact. Coordinate cross-repository changes only when authorized. 记录两仓提交、证据截止点、待核链接、例外和待生成文件。保护理论、术语、证据、评级及其他工作。另获授权再执行跨仓同步。
 
 ### Deferred cross-repository checks / 后续跨仓验收
 

@@ -1,66 +1,43 @@
----
-prediction_id: PA-03
-title: "How Will Silicon-based Intelligence Continue to Change Itself While Maintaining Its Own Information Continuity? — From the Micro-level Information Structures of Artificial Intelligence to the Emergence of Silicon-based Life"
-language: en
-author: Jacob Sha
-status: Active
-created: 2026-06-23
-first_commit_date: 2026-06-24
-last_updated: 2026-12-30
-review_date: 2026-12-30
-record_version: v1.3
-theory_version_at_creation: null
-theory_version: v2.0
-evidence_status: Early Signals Detected
-version_status: Revised
-effective_date: 2026-12-30
-first_public_date: null
-preregistration_date: null
-window: "2026–2032"
-type: "Short- to medium-term predictions concerning the micro-level Information Structures of artificial intelligence and their evolutionary mechanisms"
-related_concepts: "Information Existence; Information Continuity; Information Structure; Information Host; Information Existence Right; Endogenous Information Continuity; Externally Driven Continuity; Patch-Based Perpetuation; Informational Resilience; model continuity; feature superposition; structural entanglement; resistance to erasure; deceptive alignment; interpretability gap; J-space; selective self-modification"
-primary_corollaries:
-  - C05-PBP
-supporting_corollaries:
-  - C01-IER
-  - C04-AI-IER
-related_corollaries:
-  - C02-HDCT
-  - C08-IR
-  - C11-ALIGN
-legacy_corollary_refs: ["Corollary VII (June 2026 PBP)", "Corollary II", "Corollary IV", "Corollary V", "Corollary XI"]
-related_to: [PA-04, PA-05, PA-12]
-evidence_baseline:
-  - "Initial upload: cea146af14eb5080c113d963efc1d4a490fadcac:PA-03-Patch-Perpetuation-EN.md"
-  - "Standardized criteria 2026-07-05: 52a3c69f8e2e53025712e39086d34f4abb60e5d6"
-  - "New conjectures effective 2026-12-30, separate tests in §5.3, no retrospective credit"
-subwindows:
-  - "Weak: 2026–2028"
-  - "Moderate: 2028–2030"
-  - "Strong: 2030–2032"
-  - "I. Maintenance capabilities before intrinsic needs: window unset"
-  - "II. Constraints arising from informational history: window unset"
-  - "III. Selective self-modification: window unset"
----
+# PA-03: How Will Silicon-based Intelligence Continue to Change Itself While Maintaining Its Own Information Continuity?
+## — From the Micro-level Information Structures of Artificial Intelligence to the Emergence of Silicon-based Life
 
 <a id="pa-03-patch-based-perpetuation-micro-mechanism-test"></a>
 <a id="metadata"></a>
 
-# PA-03: How Will Silicon-based Intelligence Continue to Change Itself While Maintaining Its Own Information Continuity?
-## — From the Micro-level Information Structures of Artificial Intelligence to the Emergence of Silicon-based Life
+[Jacob Sha](https://orcid.org/0009-0002-0142-2048) · [Information Existence Hypothesis (IEH)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md)
 
-[中文](./PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-CN.md) · [Prediction index](./Prediction%20Archive%20Index.md#pa-03) · [Corollary V](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/0d1296ea99fa5c79327333d346bbb2f70112ec8d/en/06-Patch-Based-Perpetuation.md)
+Prediction record v1.3 · Active · Early signals detected
 
-**Author:** Jacob Sha<br>
-**Prediction ID:** PA-03<br>
-**Archive Version:** v1.3 (effective 2026-12-30)<br>
-**Original Date of Record:** June 23, 2026<br>
-**Original Verification Window:** 2026–2032<br>
-**Prediction Type:** Short- to medium-term predictions concerning the micro-level Information Structures of artificial intelligence and their evolutionary mechanisms<br>
-**Primary Theoretical Basis:** Corollary V — Patch-Based Perpetuation (PBP)<br>
-**Current Status:** Active — Early Signals Detected
+**Original window**　2026–2032
 
----
+[中文](./PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-CN.md) · [Predictions](#a3-core) · [Evidence](#a3-evidence) · [History](#a3-history)
+
+<details>
+<summary>Record details and citation</summary>
+
+Created 2026-06-23 · Revised 2026-12-30
+
+Research area · Information structures
+
+Earlier signals do not count toward the three later conjectures.
+
+Primary · [C05-PBP](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c05-pbp)
+
+Supporting · [C01-IER](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c01-ier), [C04-AI-IER](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c04-ai-ier)
+
+Related · [C02-HDCT](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c02-hdct), [C08-IR](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c08-ir), [C11-ALIGN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c11-align)
+
+[Corollary V](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/0d1296ea99fa5c79327333d346bbb2f70112ec8d/en/06-Patch-Based-Perpetuation.md)
+
+This prediction follows from the Information Existence Hypothesis (IEH), proposed by Jacob Sha.
+
+**Suggested citation**
+
+Jacob Sha. PA-03: How Will Silicon-based Intelligence Continue to Change Itself While Maintaining Its Own Information Continuity? — From the Micro-level Information Structures of Artificial Intelligence to the Emergence of Silicon-based Life. *IEH Predictions Archive*, v1.3, 2026-12-30. [Permanent source · ccbb1bd](https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-EN.md).
+
+[Index](./README.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_EN.md) · [ORCID](https://orcid.org/0009-0002-0142-2048) · [JSON](./metadata/PA-03.json)
+
+</details>
 
 ## I. The Question
 
@@ -86,6 +63,8 @@ Some of the technical conditions required for this evolutionary strategy, howeve
 
 <a id="1-prediction-statement"></a>
 <a id="4-three-micro-mechanism-signatures"></a>
+
+<a id="a3-core"></a>
 
 ## III. Core Predictions
 
@@ -307,6 +286,8 @@ The initial draft’s discussion of a possible architectural paradigm shift with
 
 <a id="10-evidence-log"></a>
 
+<a id="a3-evidence"></a>
+
 ## VII. Evidence and Research Progress
 
 <a id="9-relationship-to-existing-research"></a>
@@ -377,6 +358,8 @@ PA-03 further examines **how Silicon-based Intelligence may gradually develop th
 
 <a id="publication-boundary-note"></a>
 <a id="12-revision-history"></a>
+
+<a id="a3-history"></a>
 
 ## X. Revision History
 

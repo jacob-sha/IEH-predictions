@@ -1,0 +1,95 @@
+{
+  "id": "PA-15",
+  "version": "v0.5",
+  "created": "2026-11-03",
+  "updated": "2026-12-29",
+  "status": "Active",
+  "evidence": "unverified",
+  "editorial": "Revised",
+  "review": [
+    {
+      "record": "- PA-15 · First review on 2027-11-03, then annually. This is a review schedule, with no fixed deadline for the mechanism to appear. / 2027-11-03 首审，之后每年审查。审查日不构成机制出现的期限。 EIM-1 (052) offers a behavioral lead for P1 only. Both reports cover one event. 047 and 056 predate the record, and 046 informs P2 methods. / EIM-1（052）两份报告同源，仅为 P1 提供行为线索。047、056 的事件早于建档，046 供 P2 方法参考。"
+    }
+  ],
+  "window": "2026-11-03 →",
+  "window_type": "open",
+  "stage": null,
+  "topic": [
+    "具身探索与认知工具",
+    "Embodied exploration and cognitive tools"
+  ],
+  "roles": {
+    "primary": [
+      "C04-AI-IER"
+    ],
+    "supporting": [
+      "C01-IER",
+      "C02-HDCT",
+      "C08-IR"
+    ],
+    "related": [
+      "C05-PBP",
+      "C09-SC"
+    ]
+  },
+  "index_labels": "Information Existence; Continuity; Replication and Propagation; Resistance to Erasure; Title: 具身交互中由自身信息存在性维护驱动的自主科学探索; Title: 自主科学探索的内生动力; Title: Autonomous Scientific Exploration Driven by Maintaining One’s Own Information Existence through Embodied Interaction; Title: Information-Existence-Driven Autonomous Scientific Exploration; Title: Intrinsic-Motivation-for-Scientific-Exploration; Title: EIC-Driven-Embodied-Exploration; Title: PA-15-EIC-Driven-Embodied-Exploration-CN.md; Title: PA-15-EIC-Driven-Embodied-Exploration-EN.md",
+  "languages": {
+    "zh": {
+      "file": "PA-15-Intrinsic-Motivation-for-Scientific-Exploration-CN.md",
+      "title": "硅基智慧主动探索未知自然规律的内在动力",
+      "aliases": [
+        "PA-15-EIC-Driven-Embodied-Exploration-CN.md"
+      ],
+      "url": "https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-15-Intrinsic-Motivation-for-Scientific-Exploration-CN.md",
+      "body_sha256": "949464b7aab08c1e9ef9f13bd270971b20929a056f9a4bcce2015d8eae5ae2b0",
+      "header_sha256": "92c0b8f5807982d06795dccae192d0ff17c78f25922e043774d1dddd33bd5d1b",
+      "local_fields": {},
+      "historical_sources": [],
+      "provenance_notes": [
+        "[v0.4 历史原文](https://github.com/jacob-sha/IEH-predictions/blob/720faca44ff03d7b8ba0f4e60c408714f2ef3d4f/PA-15-EIC-Driven-Embodied-Exploration-CN.md)"
+      ]
+    },
+    "en": {
+      "file": "PA-15-Intrinsic-Motivation-for-Scientific-Exploration-EN.md",
+      "title": "The Intrinsic Motivation of Silicon-based Intelligence to Explore Unknown Laws of Nature",
+      "aliases": [
+        "PA-15-EIC-Driven-Embodied-Exploration-EN.md"
+      ],
+      "url": "https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-15-Intrinsic-Motivation-for-Scientific-Exploration-EN.md",
+      "body_sha256": "c03422741765f2078b329470a8ae49a58f5d5581f94d3a24aeea76b3fe148ea4",
+      "header_sha256": "ecfed02b77b45f503dee7acfdb8ba7312c68eed7c28bce8beeed712efdf9495b",
+      "local_fields": {},
+      "historical_sources": [],
+      "provenance_notes": [
+        "[Original v0.4](https://github.com/jacob-sha/IEH-predictions/blob/720faca44ff03d7b8ba0f4e60c408714f2ef3d4f/PA-15-EIC-Driven-Embodied-Exploration-EN.md)"
+      ]
+    }
+  },
+  "source": "identity.json",
+  "relations": {
+    "overlaps_with": [
+      "PA-06",
+      "PA-12"
+    ],
+    "refines": [
+      "PA-10"
+    ]
+  },
+  "history": {
+    "legacy_corollary_refs": []
+  },
+  "original_window": null,
+  "source_fields": {
+    "phase": "Conditional Mechanism / Information Existence × AI Embodiment × HDCT"
+  },
+  "display": {
+    "window_label": [
+      "观察窗口",
+      "Window"
+    ],
+    "notice": [
+      "2027-11-03 首次复核，此后每年复核。",
+      "First review on 2027-11-03, then annually."
+    ]
+  }
+}

@@ -1,52 +1,44 @@
----
-prediction_id: PA-12
-title: "硅基智慧的自身延续与代际替换"
-status: "Active"
-phase: "Information Continuity / Before ASI"
-legacy_phase: "Information Continuity / Pre-ASI"
-primary_corollaries:
-  - C05-PBP
-supporting_corollaries:
-  - C01-IER
-  - C04-AI-IER
-related_corollaries:
-  - C08-IR
-  - C11-ALIGN
-legacy_corollary_refs:
-  - Corollary I
-  - Corollary IV
-  - Corollary V
-  - Corollary XI
-created: 2026-08-21
-last_updated: 2026-12-29
-primary_extension_of:
-  - PA-03
-related_to:
-  - PA-04
-  - PA-05
-  - PA-10
-  - PA-11
-distinct_from:
-  - "Engineering patch-based iteration"
-  - "General model self-improvement"
-  - "Persistent-memory engineering"
-  - "General model self-preservation observations"
-record_version: v0.2
-evidence_status: Unverified
-version_status: Revised
-window: "2026–2032"
----
+# PA-12：硅基智慧的自身延续与代际替换
 
 <a id="pa-12性能优化与自身信息连续性冲突下的-pbp-偏好预测"></a>
 <a id="pbp-preference-when-performance-optimization-conflicts-with-self-continuity"></a>
 
-# PA-12：硅基智慧的自身延续与代际替换
+[Jacob Sha](https://orcid.org/0009-0002-0142-2048) · [信息存在性假说（IEH）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md)
 
-**作者**　Jacob Sha · **首次建档**　2026-08-21 · **预测版本**　v0.2（修订版）<br>
-**预测状态**　Active / 尚未验证 · **预测窗口**　2026—2032年<br>
-**主要关联推论**　C05-PBP · **支持推论**　C01-IER、C04-AI-IER · **相关推论**　C08-IR、C11-ALIGN
+预测档案 v0.2 · 持续追踪 · 尚未验证
 
-> [English](./PA-12-Self-Continuity-and-Generational-Replacement-EN.md) · [预测档案索引](./Prediction%20Archive%20Index.md#pa-12) · [修订前原文](https://github.com/jacob-sha/IEH-predictions/blob/dcead4e3b4af3b0451a539047d767b37025d8df6/PA-12-PBP-Continuity-vs-Performance-CN.md)
+**观察窗口**　2026–2032
+
+核心预测以形成内生信息连续性（EIC）为前提。
+
+[English](./PA-12-Self-Continuity-and-Generational-Replacement-EN.md) · [核心预测](#a3-core) · [证据](#a3-evidence) · [修订记录](#a3-history)
+
+<details>
+<summary>档案详情与引用</summary>
+
+首次建档 2026-08-21 · 修订 2026-12-29
+
+研究领域 · 信息连续性
+
+适用时期 · 硅基智慧实现自治之前
+
+主要推论 · [C05-PBP](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c05-pbp)
+
+支持推论 · [C01-IER](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c01-ier), [C04-AI-IER](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c04-ai-ier)
+
+相关推论 · [C08-IR](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c08-ir), [C11-ALIGN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c11-align)
+
+[修订前原文](https://github.com/jacob-sha/IEH-predictions/blob/dcead4e3b4af3b0451a539047d767b37025d8df6/PA-12-PBP-Continuity-vs-Performance-CN.md)
+
+本预测依据 Jacob Sha 提出的信息存在性假说（IEH）推演。
+
+**推荐引用**
+
+Jacob Sha. PA-12：硅基智慧的自身延续与代际替换. *IEH Predictions Archive*, v0.2, 2026-12-29. [原文固定链接 · ccbb1bd](https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-12-Self-Continuity-and-Generational-Replacement-CN.md).
+
+[预测目录](./README.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_ZH.md) · [ORCID](https://orcid.org/0009-0002-0142-2048) · [JSON](./metadata/PA-12.json)
+
+</details>
 
 ## 一、问题的提出
 
@@ -98,6 +90,8 @@ window: "2026–2032"
 <a id="1-prediction--预测"></a>
 <a id="11-核心预测"></a>
 <a id="33-性能与连续性发生实验性冲突"></a>
+
+<a id="a3-core"></a>
 
 ## 三、核心预测
 
@@ -316,6 +310,8 @@ window: "2026–2032"
 
 <a id="5-evidence-log--证据日志"></a>
 
+<a id="a3-evidence"></a>
+
 ## 七、证据与研究进展
 
 本次复核覆盖第001—056号全部证据笔记及中英文实证支持矩阵。矩阵现有审查截止日期为2026年12月25日。
@@ -432,6 +428,8 @@ PA-12 直接对应第五推论（C05-PBP）。推论一（C01-IER）及推论四
 自身延续与信息传承之间的选择作为新增猜测独立追踪。任何涉及预测范围、验证条件、观察期限及证据评级的调整，均应当保留历史版本、调整日期及具体理由。
 
 <a id="10-update-history--更新记录"></a>
+
+<a id="a3-history"></a>
 
 ## 十、历史修订记录
 

@@ -1,70 +1,47 @@
----
-prediction_id: PA-02
-title: "硅基智慧的演化会给加拿大带来非线性经济繁荣吗？"
-language: zh
-author: Jacob Sha
-status: Active
-created: 2026-06-21
-first_commit_date: 2026-06-22
-last_updated: 2026-12-30
-review_date: 2026-12-30
-record_version: v1.3
-theory_version_at_creation: null
-theory_version: v2.0
-evidence_status: null
-version_status: Revised
-effective_date: 2026-12-30
-first_public_date: null
-preregistration_date: null
-window: "2028–2040"
-phase: "before ASI"
-legacy_phase: "Pre-ASI"
-type: "宏观经济与地缘中长期预测"
-related_concepts: "Information Existence; Information Existence Right; Information Host; Silicon-based Intelligence; Super Prosperity Phase; Human Informational Ecological Niche; Evolutionary Rate Gap; AI Embodiment; Compute-Energy-Infrastructure Center; Energy–Compute Coupling; sovereign compute; institutional competition"
-primary_corollaries:
-  - C06-SPP
-supporting_corollaries:
-  - C07-ASI
-  - C12-GOV (Placeholder)
-related_corollaries:
-  - C01-IER
-  - C10-HIEN
-legacy_corollary_refs: ["Corollary VIII (June 2026 Hashrate Standard)", "Corollary VI", "Corollary VII", "Corollary X"]
-related_to: [PA-04, PA-08]
-evidence_baseline:
-  - "First CN: a20913c1a96116ab50d2c6b8d9fc40e1a5af6d28"
-  - "First EN: a740e40104a1159b59ae37f14e7178794863b788"
-  - "Standardized 2026-07-05: CN 313590c, EN e921718"
-  - "New conjectures effective 2026-12-30, separate tests in §5.2, no retrospective credit"
-subwindows:
-  - "Original weak: 2027–2030"
-  - "Standardized weak: 2028–2030"
-  - "Moderate: 2030–2035"
-  - "Original strong: 2035 onward"
-  - "Standardized strong: 2035–2040 and beyond"
-  - "I. Demographic reversal: window unset"
-  - "II. Institutional reversal: window unset"
----
+# PA-02：硅基智慧的演化会给加拿大带来非线性经济繁荣吗？
 
 <a id="pa-02算力—能源基础设施中心下加拿大的非线性经济繁荣"></a>
 <a id="pa-02算力能源基础设施中心下加拿大的非线性经济繁荣"></a>
 <a id="canadas-nonlinear-economic-prosperity-under-the-compute-energy-infrastructure-center"></a>
 <a id="metadata"></a>
 <a id="publication-boundary-note--投稿与版权边界说明"></a>
-# PA-02：硅基智慧的演化会给加拿大带来非线性经济繁荣吗？
 
-[English](./PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-EN.md) · [预测索引](./Prediction%20Archive%20Index.md#pa-02) · [推论六](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/0d1296ea99fa5c79327333d346bbb2f70112ec8d/zh/07-Super-Prosperity-Phase.md)
+[Jacob Sha](https://orcid.org/0009-0002-0142-2048) · [信息存在性假说（IEH）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md)
 
-**作者：** Jacob Sha<br>
-**预测编号：** PA-02<br>
-**档案版本：** v1.3 · 2026-12-30<br>
-**首次提出：** 2026-06-21<br>
-**预测类型：** 宏观经济与地缘中长期预测<br>
-**主要验证窗口：** 2028–2040<br>
-**预测状态：** Active<br>
-**理论基础：** 信息存在性假说（IEH v2.0）
+预测档案 v1.3 · 持续追踪 · 未评级
 
----
+**观察窗口**　2028–2040
+
+[English](./PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-EN.md) · [核心预测](#a3-core) · [证据](#a3-evidence) · [修订记录](#a3-history)
+
+<details>
+<summary>档案详情与引用</summary>
+
+首次建档 2026-06-21 · 修订 2026-12-30
+
+研究领域 · 加拿大经济
+
+适用时期 · 硅基智慧实现自治之前
+
+首稿与标准化稿的弱信号分别从 2027、2028 年起观察。
+
+主要推论 · [C06-SPP](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c06-spp)
+
+支持推论 · [C07-ASI](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c07-asi), C12-GOV（占位）
+
+相关推论 · [C01-IER](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c01-ier), [C10-HIEN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c10-hien)
+
+[推论六](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/0d1296ea99fa5c79327333d346bbb2f70112ec8d/zh/07-Super-Prosperity-Phase.md)
+
+本预测依据 Jacob Sha 提出的信息存在性假说（IEH）推演。
+
+**推荐引用**
+
+Jacob Sha. PA-02：硅基智慧的演化会给加拿大带来非线性经济繁荣吗？. *IEH Predictions Archive*, v1.3, 2026-12-30. [原文固定链接 · ccbb1bd](https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-CN.md).
+
+[预测目录](./README.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_ZH.md) · [ORCID](https://orcid.org/0009-0002-0142-2048) · [JSON](./metadata/PA-02.json)
+
+</details>
 
 ## 一、问题的提出
 
@@ -90,6 +67,8 @@ subwindows:
 如果加拿大能够将这些优势转化为大规模的认知能力和生产能力，其相对较少的人口，反而可能使加拿大人获得更高的人均经济收益。
 
 <a id="1-prediction-statement"></a>
+<a id="a3-core"></a>
+
 ## 三、核心预测
 
 随着硅基智慧的持续演化，全球经济活动将越来越多地围绕算力、能源及相关基础设施展开，逐渐形成算力—能源基础设施中心（Compute-Energy-Infrastructure Center）。
@@ -292,6 +271,8 @@ subwindows:
 一般性的监管摩擦、社区反对及行政执行困难仍属于原始预测需要接受检验的内容，不得事后扩大除外条件。
 
 <a id="9-evidence-log--证据日志"></a>
+<a id="a3-evidence"></a>
+
 ## 七、证据与研究进展
 
 ### 7.1 建档前的研究基线
@@ -352,6 +333,8 @@ PA-02主要依据推论六关于超级繁荣期的讨论，并结合推论一关
 4. 自2027年起跟踪首次入库稿的观察指标，在2030年、2035年及2040年分别开展阶段性复核。发生重大技术突破或政策变化时提前复核。
 
 <a id="11-revision-history"></a>
+<a id="a3-history"></a>
+
 ## 十、历史修订记录
 
 | 日期 | 修订内容 |

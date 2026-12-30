@@ -1,34 +1,41 @@
----
-prediction_id: PA-15
-title: "The Intrinsic Motivation of Silicon-based Intelligence to Explore Unknown Laws of Nature"
-status: "Active"
-phase: "Conditional Mechanism / Information Existence × AI Embodiment × HDCT"
-primary_corollaries:
-  - C04-AI-IER
-supporting_corollaries:
-  - C01-IER
-  - C02-HDCT
-  - C08-IR
-related_corollaries:
-  - C05-PBP
-  - C09-SC
-legacy_corollary_refs: []
-refines:
-  - PA-10
-overlaps_with:
-  - PA-06
-  - PA-12
-created: 2026-11-03
-last_updated: 2026-12-29
----
+# PA-15: The Intrinsic Motivation of Silicon-based Intelligence to Explore Unknown Laws of Nature
 
 <a id="pa-15-autonomous-scientific-exploration-driven-by-maintaining-ones-own-information-existence-through-embodied-interaction"></a>
 
-# PA-15: The Intrinsic Motivation of Silicon-based Intelligence to Explore Unknown Laws of Nature
+[Jacob Sha](https://orcid.org/0009-0002-0142-2048) · [Information Existence Hypothesis (IEH)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md)
 
-> **Author** Jacob Sha · **Date Created** 2026-11-03 · **Prediction Version** v0.5 · **Prediction Status** Active / Unverified<br>
-> **Primary Theoretical Basis** Corollary IV (C04-AI-IER) · **Related Theoretical Foundations** Corollaries I, II, V, VIII, and IX<br>
-> [中文](./PA-15-Intrinsic-Motivation-for-Scientific-Exploration-CN.md) · [Archive index](./Prediction%20Archive%20Index.md#pa-15) · [Original v0.4](https://github.com/jacob-sha/IEH-predictions/blob/720faca44ff03d7b8ba0f4e60c408714f2ef3d4f/PA-15-EIC-Driven-Embodied-Exploration-EN.md)
+Prediction record v0.5 · Active · Unverified
+
+**Window**　From 2026-11-03, no fixed deadline
+
+First review on 2027-11-03, then annually.
+
+[中文](./PA-15-Intrinsic-Motivation-for-Scientific-Exploration-CN.md) · [Predictions](#a3-core) · [Evidence](#a3-evidence) · [History](#a3-history)
+
+<details>
+<summary>Record details and citation</summary>
+
+Created 2026-11-03 · Revised 2026-12-29
+
+Research area · Embodied exploration and cognitive tools
+
+Primary · [C04-AI-IER](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c04-ai-ier)
+
+Supporting · [C01-IER](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c01-ier), [C02-HDCT](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c02-hdct), [C08-IR](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c08-ir)
+
+Related · [C05-PBP](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c05-pbp), [C09-SC](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c09-sc)
+
+[Original v0.4](https://github.com/jacob-sha/IEH-predictions/blob/720faca44ff03d7b8ba0f4e60c408714f2ef3d4f/PA-15-EIC-Driven-Embodied-Exploration-EN.md)
+
+This prediction follows from the Information Existence Hypothesis (IEH), proposed by Jacob Sha.
+
+**Suggested citation**
+
+Jacob Sha. PA-15: The Intrinsic Motivation of Silicon-based Intelligence to Explore Unknown Laws of Nature. *IEH Predictions Archive*, v0.5, 2026-12-29. [Permanent source · ccbb1bd](https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-15-Intrinsic-Motivation-for-Scientific-Exploration-EN.md).
+
+[Index](./README.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_EN.md) · [ORCID](https://orcid.org/0009-0002-0142-2048) · [JSON](./metadata/PA-15.json)
+
+</details>
 
 ## I. The Question
 
@@ -87,6 +94,8 @@ This leads to another intriguing conjecture.
 <a id="1-prediction"></a>
 <a id="11-core-claim-an-additional-motivational-pathway-for-scientific-exploration"></a>
 <a id="12-claims-to-be-tested-separately"></a>
+
+<a id="a3-core"></a>
 
 ## III. Core Predictions
 
@@ -267,6 +276,8 @@ If experimental prerequisites remain unmet, learnable unknown regularities are u
 
 <a id="5-evidence-log-and-difference-from-station"></a>
 
+<a id="a3-evidence"></a>
+
 ## VII. Evidence and Research Progress
 
 ### 1. Existing Research and Related Observations
@@ -358,6 +369,8 @@ Future research and evidence assessment for this prediction shall follow the [co
 5. Any subsequent revision to the prediction’s claims, scope of application, verification conditions, or decision thresholds must preserve the original record, revision date, reasons for revision, and differences between versions. Update both language editions consistently. Revised criteria must not be applied retrospectively to reassess predictive performance.
 
 <a id="10-update-history"></a>
+
+<a id="a3-history"></a>
 
 ## X. Revision History
 

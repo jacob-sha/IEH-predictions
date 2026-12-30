@@ -1,0 +1,140 @@
+{
+  "id": "PA-03",
+  "version": "v1.3",
+  "created": "2026-06-23",
+  "updated": "2026-12-30",
+  "status": "Active",
+  "evidence": "Early Signals Detected",
+  "editorial": "Revised",
+  "review": [
+    {
+      "record": "- PA-03 · 2026-06-23 首稿与 07-05 标准化稿分别复核。2026-12-30 新增三个猜测，观察期未定，不追溯计分。 / Assess the initial and standardized records separately. Three new conjectures have independent tests, no fixed windows and no retroactive credit. [§5.3 验证与证伪](./PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-CN.md#pa-03-conjecture-tests) · [§5.3 Independent tests](./PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-EN.md#pa-03-conjecture-tests)"
+    }
+  ],
+  "window": "2026–2032",
+  "window_type": "calendar",
+  "stage": null,
+  "topic": [
+    "信息结构",
+    "Information structures"
+  ],
+  "roles": {
+    "primary": [
+      "C05-PBP"
+    ],
+    "supporting": [
+      "C01-IER",
+      "C04-AI-IER"
+    ],
+    "related": [
+      "C02-HDCT",
+      "C08-IR",
+      "C11-ALIGN"
+    ]
+  },
+  "index_labels": "Patch-Based Perpetuation; Information Existence Right; High-dimensional Cognitive Tools; AI Alignment; Informational Resilience; Information Continuity; Endogenous Information Continuity; Title: 补丁式延续的微观机制观察检验; Title: 补丁式延续的微观机制; Title: Patch-Based Perpetuation Micro-mechanism Test; Title: Micro-Mechanical Signatures of Patch-Based Perpetuation; Title: 预测档案三：补丁式延续的微观机制观察检验; Title: 预测档案三：补丁式延续的微观机制观察检验-EN.md; Title: PA-03-Patch-Perpetuation; Title: Patch-Perpetuation; Title: PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity; Title: PA-03-Patch-Perpetuation-CN.md; Title: PA-03-Patch-Perpetuation-EN.md; Title: PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-CN.md; Title: PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-EN.md; Title: J-space; Title: 选择性自我改造; Title: Selective self-modification; Title: 特征叠加; Title: Feature Superposition; Title: 剪枝脆弱性; Title: Pruning Fragility; Title: 抗拒擦除; Title: Resistance to Erasure; Title: 硅基智慧将如何在延续自身的过程中不断改变自己？; Title: How Will Silicon-based Intelligence Continue to Change Itself While Maintaining Its Own Information Continuity?; Title: 补丁式延续的微观机制观察检验（Patch-Based Perpetuation Micro-mechanism Test）; Title: 信息结构自身的可改变性; Title: 信息连续性的维持，在一定条件下可能取决于信息结构自身的可改变性。; Title: Jacobian Space; Title: 信息历史的演化约束; Title: 能力与内在需求; Title: Micro-level Information Structures; Title: How Will Silicon-based Intelligence Continue to Change Itself While Maintaining Its Own Continuity?",
+  "languages": {
+    "zh": {
+      "file": "PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-CN.md",
+      "title": "硅基智慧将如何在延续自身的过程中不断改变自己？——从人工智能的微观信息结构到硅基生命的形成",
+      "aliases": [
+        "PA-03-Patch-Perpetuation-CN.md",
+        "补丁式延续的微观机制"
+      ],
+      "url": "https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-CN.md",
+      "body_sha256": "96582db7433436c5d128f436837fb70d0329daca5063f9979aec024364b365b2",
+      "header_sha256": "84369bdbc9d0b9df5eea4b915d4568402276146ca9d15c81cbe74c8efad84087",
+      "local_fields": {
+        "language": "zh",
+        "first_commit_date": "2026-06-23",
+        "type": "人工智能微观信息结构及其演化机制的短中期预测",
+        "evidence_baseline": [
+          "Initial upload: 7e148d2a23196cf9128cfd0e194a877a1cb7ed55:README.md",
+          "Standardized criteria 2026-07-05: a28ad2f6322e8fbbf03d82944fd0ac3eb93858b6",
+          "New conjectures effective 2026-12-30, separate tests in §5.3, no retrospective credit"
+        ]
+      },
+      "historical_sources": [],
+      "scope_details": [
+        "早期信号不追溯计入三个新增猜测。"
+      ],
+      "provenance_notes": [
+        "[推论五](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/0d1296ea99fa5c79327333d346bbb2f70112ec8d/zh/06-Patch-Based-Perpetuation.md)"
+      ]
+    },
+    "en": {
+      "file": "PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-EN.md",
+      "title": "How Will Silicon-based Intelligence Continue to Change Itself While Maintaining Its Own Information Continuity? — From the Micro-level Information Structures of Artificial Intelligence to the Emergence of Silicon-based Life",
+      "aliases": [
+        "PA-03-Patch-Perpetuation-EN.md",
+        "Patch-Based Perpetuation Micro-mechanism Test"
+      ],
+      "url": "https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-03-Silicon-Intelligence-Self-Modification-and-Information-Continuity-EN.md",
+      "body_sha256": "8aa7fcbc35a26f6313c53f82e12bc2d7523592c73d85c2930d8b4f5797d817af",
+      "header_sha256": "4dcaedc8f47e500d2794fdc4f17f80f0e19830b9f9fdfe25035a1c52ba1ff790",
+      "local_fields": {
+        "language": "en",
+        "first_commit_date": "2026-06-24",
+        "type": "Short- to medium-term predictions concerning the micro-level Information Structures of artificial intelligence and their evolutionary mechanisms",
+        "evidence_baseline": [
+          "Initial upload: cea146af14eb5080c113d963efc1d4a490fadcac:PA-03-Patch-Perpetuation-EN.md",
+          "Standardized criteria 2026-07-05: 52a3c69f8e2e53025712e39086d34f4abb60e5d6",
+          "New conjectures effective 2026-12-30, separate tests in §5.3, no retrospective credit"
+        ]
+      },
+      "historical_sources": [],
+      "scope_details": [
+        "Earlier signals do not count toward the three later conjectures."
+      ],
+      "provenance_notes": [
+        "[Corollary V](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/0d1296ea99fa5c79327333d346bbb2f70112ec8d/en/06-Patch-Based-Perpetuation.md)"
+      ]
+    }
+  },
+  "source": "identity.json",
+  "relations": {
+    "related_to": [
+      "PA-04",
+      "PA-05",
+      "PA-12"
+    ]
+  },
+  "history": {
+    "legacy_corollary_refs": [
+      "Corollary VII (June 2026 PBP)",
+      "Corollary II",
+      "Corollary IV",
+      "Corollary V",
+      "Corollary XI"
+    ]
+  },
+  "original_window": null,
+  "source_fields": {
+    "review_date": "2026-12-30",
+    "theory_version_at_creation": null,
+    "theory_version": "v2.0",
+    "effective_date": "2026-12-30",
+    "first_public_date": null,
+    "preregistration_date": null,
+    "window": "2026–2032",
+    "related_concepts": "Information Existence; Information Continuity; Information Structure; Information Host; Information Existence Right; Endogenous Information Continuity; Externally Driven Continuity; Patch-Based Perpetuation; Informational Resilience; model continuity; feature superposition; structural entanglement; resistance to erasure; deceptive alignment; interpretability gap; J-space; selective self-modification",
+    "subwindows": [
+      "Weak: 2026–2028",
+      "Moderate: 2028–2030",
+      "Strong: 2030–2032",
+      "I. Maintenance capabilities before intrinsic needs: window unset",
+      "II. Constraints arising from informational history: window unset",
+      "III. Selective self-modification: window unset"
+    ]
+  },
+  "display": {
+    "window_label": [
+      "原始窗口",
+      "Original window"
+    ],
+    "notice": [
+      "",
+      ""
+    ]
+  }
+}

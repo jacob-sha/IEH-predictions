@@ -1,34 +1,41 @@
----
-prediction_id: PA-15
-title: "硅基智慧主动探索未知自然规律的内在动力"
-status: "Active"
-phase: "Conditional Mechanism / Information Existence × AI Embodiment × HDCT"
-primary_corollaries:
-  - C04-AI-IER
-supporting_corollaries:
-  - C01-IER
-  - C02-HDCT
-  - C08-IR
-related_corollaries:
-  - C05-PBP
-  - C09-SC
-legacy_corollary_refs: []
-refines:
-  - PA-10
-overlaps_with:
-  - PA-06
-  - PA-12
-created: 2026-11-03
-last_updated: 2026-12-29
----
+# PA-15：硅基智慧主动探索未知自然规律的内在动力
 
 <a id="pa-15具身交互中由自身信息存在性维护驱动的自主科学探索"></a>
 
-# PA-15：硅基智慧主动探索未知自然规律的内在动力
+[Jacob Sha](https://orcid.org/0009-0002-0142-2048) · [信息存在性假说（IEH）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md)
 
-> **作者** Jacob Sha · **首次建档** 2026-11-03 · **预测版本** v0.5 · **预测状态** Active／尚未验证<br>
-> **主要理论依据** 推论四（C04-AI-IER） · **相关理论依据** 推论一、推论二、推论五、推论八、推论九<br>
-> [English](./PA-15-Intrinsic-Motivation-for-Scientific-Exploration-EN.md) · [预测索引](./Prediction%20Archive%20Index.md#pa-15) · [v0.4 历史原文](https://github.com/jacob-sha/IEH-predictions/blob/720faca44ff03d7b8ba0f4e60c408714f2ef3d4f/PA-15-EIC-Driven-Embodied-Exploration-CN.md)
+预测档案 v0.5 · 持续追踪 · 尚未验证
+
+**观察窗口**　2026-11-03 起，未设截止日
+
+2027-11-03 首次复核，此后每年复核。
+
+[English](./PA-15-Intrinsic-Motivation-for-Scientific-Exploration-EN.md) · [核心预测](#a3-core) · [证据](#a3-evidence) · [修订记录](#a3-history)
+
+<details>
+<summary>档案详情与引用</summary>
+
+首次建档 2026-11-03 · 修订 2026-12-29
+
+研究领域 · 具身探索与认知工具
+
+主要推论 · [C04-AI-IER](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c04-ai-ier)
+
+支持推论 · [C01-IER](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c01-ier), [C02-HDCT](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c02-hdct), [C08-IR](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c08-ir)
+
+相关推论 · [C05-PBP](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c05-pbp), [C09-SC](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c09-sc)
+
+[v0.4 历史原文](https://github.com/jacob-sha/IEH-predictions/blob/720faca44ff03d7b8ba0f4e60c408714f2ef3d4f/PA-15-EIC-Driven-Embodied-Exploration-CN.md)
+
+本预测依据 Jacob Sha 提出的信息存在性假说（IEH）推演。
+
+**推荐引用**
+
+Jacob Sha. PA-15：硅基智慧主动探索未知自然规律的内在动力. *IEH Predictions Archive*, v0.5, 2026-12-29. [原文固定链接 · ccbb1bd](https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-15-Intrinsic-Motivation-for-Scientific-Exploration-CN.md).
+
+[预测目录](./README.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_ZH.md) · [ORCID](https://orcid.org/0009-0002-0142-2048) · [JSON](./metadata/PA-15.json)
+
+</details>
 
 ## 一、问题的提出
 
@@ -87,6 +94,8 @@ last_updated: 2026-12-29
 <a id="1-预测"></a>
 <a id="11-核心主张科学探索可能增加一条动力路径"></a>
 <a id="12-分别检验的主张"></a>
+
+<a id="a3-core"></a>
 
 ## 三、核心预测
 
@@ -267,6 +276,8 @@ last_updated: 2026-12-29
 
 <a id="5-证据日志及与-station-的差异"></a>
 
+<a id="a3-evidence"></a>
+
 ## 七、证据与研究进展
 
 ### 1. 已有研究及相关观察
@@ -358,6 +369,8 @@ last_updated: 2026-12-29
 5. 后续如需修改预测主张、适用范围、验证条件或判定阈值，须保留原始记录、修改日期、原因及前后差异，同步更新中英文档案，不追溯计算预测表现。
 
 <a id="10-更新记录"></a>
+
+<a id="a3-history"></a>
 
 ## 十、历史修订记录
 

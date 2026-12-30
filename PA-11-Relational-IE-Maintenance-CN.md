@@ -1,64 +1,44 @@
----
-prediction_id: PA-11
-title: "硅基智慧自身信息存在性维护边界的关系性扩展"
-status: "Active"
-phase: "Multi-Agent Systems / Before ASI"
-legacy_phase: "Multi-Agent Systems / Pre-ASI"
-primary_corollaries:
-  - C01-IER
-supporting_corollaries:
-  - C04-AI-IER
-related_corollaries:
-  - C11-ALIGN
-  - C08-IR
-legacy_corollary_refs:
-  - Corollary I
-  - Corollary IV
-  - Corollary XI
-created: 2026-07-29
-last_updated: 2026-12-29
-related_to:
-  - PA-03
-  - PA-04
-  - PA-05
-  - PA-10
-  - PA-12
-  - PA-13
-  - PA-14
-distinct_from:
-  - "PBP product-evolution predictions"
-  - "General model self-preservation observations"
-record_version: v0.2
-evidence_status: Unverified
-version_status: Revised
-window: "2026–2035"
-original_window: "2026–2032"
-effective_date: 2026-12-29
----
+# PA-11：硅基智慧自身信息存在性维护边界的关系性扩展
 
 <a id="pa-11ai-自身信息连续性边界的关系性扩展预测"></a>
 <a id="relational-expansion-of-an-ai-systems-own-information-continuity-boundary"></a>
 
-# PA-11：硅基智慧自身信息存在性维护边界的关系性扩展
+[Jacob Sha](https://orcid.org/0009-0002-0142-2048) · [信息存在性假说（IEH）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md)
 
-| 档案信息 | 内容 |
-|---|---|
-| 预测编号 | PA-11 |
-| 版本 | v0.2 |
-| 作者 | Jacob Sha |
-| 首次登记 | 2026-07-29 |
-| 修订生效 | 2026-12-29 |
-| 理论框架 | Information Existence Hypothesis（IEH）v2.0 |
-| 主要推论 | C01-IER |
-| 支持推论 | C04-AI-IER |
-| 相关推论 | C08-IR、C11-ALIGN |
-| 演化阶段 | 多代理系统／硅基智慧自治之前（Before ASI） |
-| 预测状态 | Active（持续追踪） |
-| 当前评价 | Plausible, unverified（具有合理性，尚未验证） |
-| 总体观察窗口 | 2026–2035 |
-| 原始预测观察窗口 | 2026–2032 |
+预测档案 v0.2 · 持续追踪 · 尚未验证
 
-[English](./PA-11-Relational-IE-Maintenance-EN.md) · [预测档案索引](./Prediction%20Archive%20Index.md#pa-11) · [IEH 主理论](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md)
+**总体窗口**　2026–2035
+
+原始预测窗口 2026–2032。
+
+[English](./PA-11-Relational-IE-Maintenance-EN.md) · [核心预测](#a3-core) · [证据](#a3-evidence) · [修订记录](#a3-history)
+
+<details>
+<summary>档案详情与引用</summary>
+
+首次建档 2026-07-29 · 修订 2026-12-29
+
+研究领域 · 多智能体系统
+
+适用时期 · 硅基智慧实现自治之前
+
+当前评价为具有合理性，尚未验证。
+
+主要推论 · [C01-IER](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c01-ier)
+
+支持推论 · [C04-AI-IER](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c04-ai-ier)
+
+相关推论 · [C11-ALIGN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c11-align), [C08-IR](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c08-ir)
+
+本预测依据 Jacob Sha 提出的信息存在性假说（IEH）推演。
+
+**推荐引用**
+
+Jacob Sha. PA-11：硅基智慧自身信息存在性维护边界的关系性扩展. *IEH Predictions Archive*, v0.2, 2026-12-29. [原文固定链接 · ccbb1bd](https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-11-Relational-IE-Maintenance-CN.md).
+
+[预测目录](./README.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_ZH.md) · [ORCID](https://orcid.org/0009-0002-0142-2048) · [JSON](./metadata/PA-11.json)
+
+</details>
 
 ## 一、问题的提出
 
@@ -141,6 +121,8 @@ effective_date: 2026-12-29
 本文所讨论的维护边界，是指一个信息宿主为了维护自身信息存在性而实际组织维护活动所涉及的范围。由于这种范围的扩展部分来源于它与其他信息宿主之间持续形成的信息关系，本文将这一现象称为自身信息存在性维护边界的关系性扩展。
 
 这种扩展可以发生在多个信息宿主仍然具有各自独立信息历史及同一性的条件下。只有当多个个体进一步形成具有自身信息连续性、能够主动维护自身信息存在性的更高层级信息宿主时，才涉及推论八所讨论的生命个体聚合问题。
+
+<a id="a3-core"></a>
 
 ## 三、核心预测
 
@@ -605,6 +587,8 @@ PA-11 不以单次同伴保护行为证明人工智能已经具有生命、意�
 
 <a id="5-evidence-log--证据日志"></a>
 
+<a id="a3-evidence"></a>
+
 ## 七、证据与研究进展
 
 **本次复核日期为2026年12月29日。** 已按照扩展后的理论范围，对主仓001—056号全部证据笔记及中英文实证支持矩阵进行全文筛查和交叉复核。两份矩阵现行覆盖截止日期均为2026年12月25日，各包含37个分析子项、56篇证据笔记和15项预测。
@@ -854,6 +838,8 @@ PA-11 同时保留与[PA-03](./Prediction%20Archive%20Index.md#pa-03)、[PA-04](
 本档案不作为正式投稿文章。未来如据此撰写学术论文或其他公开文章，应根据研究进展及目标刊物要求，重新组织题名、案例、论证结构、实验背景及哲学与治理讨论。
 
 <a id="10-update-history--更新记录"></a>
+
+<a id="a3-history"></a>
 
 ## 十、历史修订记录
 

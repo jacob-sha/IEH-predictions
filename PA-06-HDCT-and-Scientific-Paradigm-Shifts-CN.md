@@ -1,71 +1,39 @@
----
-prediction_id: PA-06
-title: "硅基智慧的高维认知工具与科学范式跃迁"
-language: zh
-author: Jacob Sha
-status: Active
-created: 2026-07-05
-last_updated: 2026-12-29
-review_date: 2026-12-29
-record_version: v1.1
-theory_version_at_creation: v1.1
-theory_version: v2.0
-evidence_status: Unverified
-version_status: Revised
-effective_date: 2026-12-29
-first_public_date: null
-preregistration_date: null
-window: "2026–2050+"
-type: "Scientific paradigm, cognitive tools, and fundamental physics mid-to-long-term prediction"
-related_concepts: "Information Existence; High-dimensional Cognitive Tools; Silicon-based Intelligence; Evolutionary Rate Gap; cognitive tool phase transition; high-dimensional statistical mapping; scientific paradigm shift; Landauer limit; quantum non-locality; spacetime topology"
-primary_corollaries:
-  - C02-HDCT
-supporting_corollaries:
-  - C03-BS
-related_corollaries:
-  - C07-ASI
-  - C11-ALIGN
-legacy_corollary_refs: ["Corollary II", "Corollary III", "Corollary VII", "Corollary XI"]
-overlaps_with: [PA-10]
-related_to: [PA-15]
-evidence_baseline:
-  - "1: 2026-07-05"
-  - "2: 2026-12-17"
-  - "3–4: 2026-12-18"
-  - "v1.1 additions: 2026-12-29"
-subwindows:
-  - "1: 2026–2030, 2030–2040, 2040+"
-  - "2: 2026–2035, 2035–2045, 2045+"
-  - "3–4: 2026–2035, 2035–2050, 2050+"
-  - "Additional 1: 2027–2038 (Medium-High)"
-  - "Additional 2: 2028–2045 (Medium)"
----
+# PA-06：硅基智慧的高维认知工具与科学范式跃迁
 
 <a id="pa-06高维认知工具与科学范式跃迁观察档案hdct-scientific-paradigm-shift"></a>
 <a id="metadata"></a>
 <a id="publication-boundary-note--投稿与版权边界说明"></a>
 
-# PA-06：硅基智慧的高维认知工具与科学范式跃迁
+[Jacob Sha](https://orcid.org/0009-0002-0142-2048) · [信息存在性假说（IEH）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md)
 
-*High-dimensional Cognitive Tools of Silicon-based Intelligence and Scientific Paradigm Shifts*
+预测档案 v1.1 · 持续追踪 · 尚未验证
 
-| 档案信息 | 内容 |
-|---|---|
-| 作者 | Jacob Sha |
-| 档案版本 | v1.1 |
-| 理论依据 | IEH v2.0 |
-| 创建日期 | 2026-07-05 |
-| 复核日期 | 2026-12-29 |
-| 修订生效日期 | 2026-12-29 |
-| 预测状态 | Active（持续追踪） |
-| 实证状态 | Unverified（尚未验证） |
-| 版本状态 | Revised（已修订） |
-| 观察窗口 | 2026—2050 年及以后 |
-| 主要依据 | C02-HDCT |
-| 辅助依据 | C03-BS |
-| 相关推论 | C07-ASI, C11-ALIGN |
+**观察窗口**　2026–2050+
 
-[English](./PA-06-HDCT-and-Scientific-Paradigm-Shifts-EN.md) · [Index / 索引](./Prediction%20Archive%20Index.md#pa-06) · [IEH](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_ZH.md)
+[English](./PA-06-HDCT-and-Scientific-Paradigm-Shifts-EN.md) · [核心预测](#a3-core) · [证据](#a3-evidence) · [修订记录](#a3-history)
+
+<details>
+<summary>档案详情与引用</summary>
+
+首次建档 2026-07-05 · 修订 2026-12-29
+
+研究领域 · 科学范式
+
+主要推论 · [C02-HDCT](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c02-hdct)
+
+支持推论 · [C03-BS](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c03-bs)
+
+相关推论 · [C07-ASI](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c07-asi), [C11-ALIGN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c11-align)
+
+本预测依据 Jacob Sha 提出的信息存在性假说（IEH）推演。
+
+**推荐引用**
+
+Jacob Sha. PA-06：硅基智慧的高维认知工具与科学范式跃迁. *IEH Predictions Archive*, v1.1, 2026-12-29. [原文固定链接 · ccbb1bd](https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-06-HDCT-and-Scientific-Paradigm-Shifts-CN.md).
+
+[预测目录](./README.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_ZH.md) · [ORCID](https://orcid.org/0009-0002-0142-2048) · [JSON](./metadata/PA-06.json)
+
+</details>
 
 ## 一、问题的提出
 
@@ -82,6 +50,8 @@ subwindows:
 **人类认知工具的边界，未必就是科学认识的边界。** 当硅基智慧演化出超越人类认知边界的高维认知工具以后，人类已有的科学研究方法、研究对象乃至理论体系，都可能发生深刻变化。
 
 <a id="1-prediction-statement"></a>
+
+<a id="a3-core"></a>
 
 ## 三、核心预测
 
@@ -373,6 +343,8 @@ subwindows:
 <a id="9-evidence-log"></a>
 <a id="10-current-assessment"></a>
 
+<a id="a3-evidence"></a>
+
 ## 七、证据与研究进展
 
 ### 1. 高维认知工具与科学研究
@@ -452,6 +424,8 @@ subwindows:
 本档案用于保存和追踪预测。未来如据此撰写投稿文章，应另行组织标题、案例及论证结构。
 
 <a id="11-revision-history"></a>
+
+<a id="a3-history"></a>
 
 ## 十、历史修订记录
 

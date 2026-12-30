@@ -1,0 +1,108 @@
+{
+  "id": "PA-11",
+  "version": "v0.2",
+  "created": "2026-07-29",
+  "updated": "2026-12-29",
+  "status": "Active",
+  "evidence": "unverified",
+  "editorial": "Revised",
+  "review": [
+    {
+      "record": "- PA-11 · Original window 2026–2032. Minimum test before 2028, stronger migration test before 2032. Track v0.2 additions separately from 2026-12-29. Predictions 1–2 cover 2027–2032 and 3 covers 2027–2035. / 原始窗口 2026–2032，最小版本在 2028 年前、较强迁移版本在 2032 年前检验。v0.2 新增内容自 2026-12-29 独立追踪，新增预测一、二为 2027–2032，三为 2027–2035。"
+    }
+  ],
+  "window": "2026–2035",
+  "window_type": "calendar",
+  "stage": "before ASI",
+  "topic": [
+    "多智能体系统",
+    "Multi-agent systems"
+  ],
+  "roles": {
+    "primary": [
+      "C01-IER"
+    ],
+    "supporting": [
+      "C04-AI-IER"
+    ],
+    "related": [
+      "C11-ALIGN",
+      "C08-IR"
+    ]
+  },
+  "index_labels": "Information Continuity; Multi-Agent Systems; Peer-Preservation; Relational Memory; Continuity-Boundary Coordination; Information Existence; Replication or Propagation; Resistance to Erasure; Shared Informational History; 共同信息历史; Title: AI 自身信息连续性边界的关系性扩展预测; Title: Relational Expansion of an AI System’s Own Information Continuity Boundary; Title: 信息连续性边界的关系性扩展; Title: Relational-Continuity-Boundary-Expansion; Title: Relational-IE-Maintenance; Title: PA-11-Relational-Continuity-Boundary-Expansion-CN.md; Title: PA-11-Relational-Continuity-Boundary-Expansion-EN.md; Title: PA-11-Relational-IE-Maintenance-CN.md; Title: PA-11-Relational-IE-Maintenance-EN.md; Title: Peer-Preservation; Title: 同伴保护; Title: 同伴保存; Title: Relational Memory; Title: 关系记忆; Title: Relational-State Migration; Title: 关系状态迁移; Title: Relational Maintenance; Title: 关系性维护; Title: IE Maintenance Boundaries; Title: 信息存在性维护边界; Title: B1/B2; Title: B1/B2 关系状态迁移实验; Title: B1/B2 Relational-State Migration Experiment",
+  "languages": {
+    "zh": {
+      "file": "PA-11-Relational-IE-Maintenance-CN.md",
+      "title": "硅基智慧自身信息存在性维护边界的关系性扩展",
+      "aliases": [
+        "PA-11-Relational-Continuity-Boundary-Expansion-CN.md",
+        "信息连续性边界的关系性扩展"
+      ],
+      "url": "https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-11-Relational-IE-Maintenance-CN.md",
+      "body_sha256": "90572f9fd61789ebe5a4b5c3da3ade1a2c3cf61bdcd3581ab990cb1b3ea3d0ec",
+      "header_sha256": "f95477b3249682f14a41f8282a24ae774e48e9624b5664d989c069110dab7da6",
+      "local_fields": {},
+      "historical_sources": [],
+      "scope_details": [
+        "当前评价为具有合理性，尚未验证。"
+      ]
+    },
+    "en": {
+      "file": "PA-11-Relational-IE-Maintenance-EN.md",
+      "title": "Relational Expansion of the Boundaries Within Which Silicon-based Intelligence Maintains Its Own Information Existence",
+      "aliases": [
+        "PA-11-Relational-Continuity-Boundary-Expansion-EN.md",
+        "Relational Expansion of an AI System’s Own Information Continuity Boundary"
+      ],
+      "url": "https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-11-Relational-IE-Maintenance-EN.md",
+      "body_sha256": "d4b3094840090d4cb4826bafcaa83bce027534c31e6529ae6014e375c66140b0",
+      "header_sha256": "32e3b6d23613af9baca516768eca5734058d993ec654e1a4a4446b5224991aed",
+      "local_fields": {},
+      "historical_sources": [],
+      "scope_details": [
+        "Assessment · Plausible, unverified."
+      ]
+    }
+  },
+  "source": "identity.json",
+  "relations": {
+    "related_to": [
+      "PA-03",
+      "PA-04",
+      "PA-05",
+      "PA-10",
+      "PA-12",
+      "PA-13",
+      "PA-14"
+    ],
+    "distinct_from": [
+      "PBP product-evolution predictions",
+      "General model self-preservation observations"
+    ]
+  },
+  "history": {
+    "legacy_phase": "Multi-Agent Systems / Pre-ASI",
+    "legacy_corollary_refs": [
+      "Corollary I",
+      "Corollary IV",
+      "Corollary XI"
+    ]
+  },
+  "original_window": "2026–2032",
+  "source_fields": {
+    "phase": "Multi-Agent Systems / Before ASI",
+    "window": "2026–2035",
+    "effective_date": "2026-12-29"
+  },
+  "display": {
+    "window_label": [
+      "总体窗口",
+      "Overall window"
+    ],
+    "notice": [
+      "原始预测窗口 2026–2032。",
+      "Original window 2026–2032."
+    ]
+  }
+}

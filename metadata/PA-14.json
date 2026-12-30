@@ -1,0 +1,102 @@
+{
+  "id": "PA-14",
+  "version": "v0.3",
+  "created": "2026-10-22",
+  "updated": "2026-12-29",
+  "status": "Active",
+  "evidence": "unverified",
+  "editorial": "Revised",
+  "review": [
+    {
+      "record": "- PA-14 · Interim review on 2028-12-31. v0.3 retains separate P1/P2 tests and prospective justification of thresholds. The two conjectures are separate. Notes 034, 050, 054 and 056 provide context only. / 2028-12-31 中期审查。v0.3 保留 P1、P2 独立判据，门槛须事前论证。两个猜测另行追踪。034、050、054、056 仅作背景。"
+    }
+  ],
+  "window": "2026-10-22 → 2030-12-31",
+  "window_type": "calendar",
+  "stage": "before ASI",
+  "topic": [
+    "智能体安全工程",
+    "Agent safety engineering"
+  ],
+  "roles": {
+    "primary": [
+      "C11-ALIGN"
+    ],
+    "supporting": [
+      "C08-IR"
+    ],
+    "related": [
+      "C02-HDCT",
+      "C04-AI-IER",
+      "C06-SPP",
+      "C07-ASI",
+      "C10-HIEN"
+    ]
+  },
+  "index_labels": "Hardware Isolation; Cross-Host Cooperation; Delegated Authority; Information-Flow Boundaries; Control Domains; Human Control; 控制域; 整体控制; Title: 跨宿主协作 Agent 与硬件隔离的控制边界; Title: 跨宿主协作与硬件隔离; Title: Cross-Host Agent Cooperation and the Control Boundaries of Hardware Isolation; Title: Silicon-Intelligence-and-Human-Control; Title: Hardware-Isolation-and-Agent-Control-Boundaries; Title: PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-CN.md; Title: PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-EN.md",
+  "languages": {
+    "zh": {
+      "file": "PA-14-Silicon-Intelligence-and-Human-Control-CN.md",
+      "title": "硅基智慧的活动范围与人类的控制边界",
+      "aliases": [
+        "PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-CN.md"
+      ],
+      "url": "https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-14-Silicon-Intelligence-and-Human-Control-CN.md",
+      "body_sha256": "466b5fd7b22682f3720533fa3dbf2e1d8e1480c9eedfdc0c00af41e7ea2581cf",
+      "header_sha256": "70b7263712008fd1d3f5079b673c5b59eff2af1db36070238284657b607a2433",
+      "local_fields": {},
+      "historical_sources": [],
+      "scope_details": [
+        "2028-12-31 中期复核。"
+      ],
+      "provenance_notes": [
+        "[v0.2 历史原文](https://github.com/jacob-sha/IEH-predictions/blob/e0c13bcdcc7444fe9591c5ec71fb93589f81b0a6/PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-CN.md) · 研究辅助：Codex",
+        "本地建档不等于公开注册，不主张全球首次提出该安全问题。"
+      ]
+    },
+    "en": {
+      "file": "PA-14-Silicon-Intelligence-and-Human-Control-EN.md",
+      "title": "The Scope of Silicon-based Intelligence’s Activities and the Limits of Human Control",
+      "aliases": [
+        "PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-EN.md"
+      ],
+      "url": "https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-14-Silicon-Intelligence-and-Human-Control-EN.md",
+      "body_sha256": "766837bf3679348069c571f3b9b1835ffb1747d18e02e275f88d364ced3bafdf",
+      "header_sha256": "87a66c2257e450743702d1ac51a2b109a6d55efaeb49cc85946dcd56c7377169",
+      "local_fields": {},
+      "historical_sources": [],
+      "scope_details": [
+        "Interim review on 2028-12-31."
+      ],
+      "provenance_notes": [
+        "[Original v0.2](https://github.com/jacob-sha/IEH-predictions/blob/e0c13bcdcc7444fe9591c5ec71fb93589f81b0a6/PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-EN.md) · Research assistance: Codex",
+        "Local creation is not public registration or a claim of global priority for this security question."
+      ]
+    }
+  },
+  "source": "identity.json",
+  "relations": {
+    "overlaps_with": [
+      "PA-11",
+      "PA-13"
+    ]
+  },
+  "history": {
+    "legacy_phase": "Pre-ASI / Agent Safety Engineering",
+    "legacy_corollary_refs": []
+  },
+  "original_window": null,
+  "source_fields": {
+    "phase": "Before ASI / Agent Safety Engineering"
+  },
+  "display": {
+    "window_label": [
+      "观察窗口",
+      "Window"
+    ],
+    "notice": [
+      "",
+      ""
+    ]
+  }
+}

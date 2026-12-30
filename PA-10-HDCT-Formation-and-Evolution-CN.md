@@ -1,66 +1,42 @@
----
-prediction_id: PA-10
-title: "硅基智慧高维认知工具的形成与演化"
-status: "Active"
-phase: "Model Evolution / Before ASI"
-legacy_phase: "Model Evolution / Pre-ASI"
-primary_corollaries:
-  - C02-HDCT
-supporting_corollaries:
-  - C01-IER
-related_corollaries:
-  - C04-AI-IER
-  - C05-PBP
-  - C07-ASI
-  - C11-ALIGN
-legacy_corollary_refs:
-  - Corollary II
-created: 2026-07-21
-last_updated: 2026-12-29
-overlaps_with:
-  - PA-06
-related_to:
-  - PA-03
-  - PA-04
-  - PA-05
-  - PA-09
-  - PA-11
-  - PA-12
-  - PA-13
-  - PA-14
-  - PA-15
-supersedes:
-  - "PA-10-Multimodal-Human-IER-Experience-Reconstruction-CN.md (working draft, 2026-07-20)"
-record_version: v0.2
-evidence_status: Unverified
-version_status: Revised
-window: "2026–2040"
-original_window: "2026–2040"
-effective_date: 2026-12-29
----
+# PA-10：硅基智慧高维认知工具的形成与演化
 
 <a id="pa-10从语言模型到机器原生表示"></a>
 <a id="hdct-的模型演化路径"></a>
 
-# PA-10：硅基智慧高维认知工具的形成与演化
+[Jacob Sha](https://orcid.org/0009-0002-0142-2048) · [信息存在性假说（IEH）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md)
 
-| 档案信息 | 内容 |
-|---|---|
-| 预测编号 | PA-10 |
-| 版本 | v0.2 |
-| 作者 | Jacob Sha |
-| 首次登记 | 2026-07-21 |
-| 修订生效 | 2026-12-29 |
-| 理论框架 | Information Existence Hypothesis（IEH）v2.0 |
-| 主要推论 | C02-HDCT |
-| 支持推论 | C01-IER |
-| 相关推论 | C04-AI-IER、C05-PBP、C07-ASI、C11-ALIGN |
-| 演化阶段 | 模型演化／硅基智慧自治之前（Before ASI） |
-| 预测状态 | Active（持续追踪） |
-| 当前评价 | Plausible, unverified（具有合理性，尚未验证） |
-| 总体观察窗口 | 2026–2040 |
+预测档案 v0.2 · 持续追踪 · 尚未验证
 
-[English](./PA-10-HDCT-Formation-and-Evolution-EN.md) · [预测档案索引](./Prediction%20Archive%20Index.md#pa-10) · [IEH 主理论](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md) · [IEH 术语表](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_ZH.md)
+**观察窗口**　2026–2040
+
+[English](./PA-10-HDCT-Formation-and-Evolution-EN.md) · [核心预测](#a3-core) · [证据](#a3-evidence) · [修订记录](#a3-history)
+
+<details>
+<summary>档案详情与引用</summary>
+
+首次建档 2026-07-21 · 修订 2026-12-29
+
+研究领域 · 模型演化
+
+适用时期 · 硅基智慧实现自治之前
+
+当前评价为具有合理性，尚未验证。
+
+主要推论 · [C02-HDCT](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c02-hdct)
+
+支持推论 · [C01-IER](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c01-ier)
+
+相关推论 · [C04-AI-IER](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c04-ai-ier), [C05-PBP](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c05-pbp), [C07-ASI](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c07-asi), [C11-ALIGN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c11-align)
+
+本预测依据 Jacob Sha 提出的信息存在性假说（IEH）推演。
+
+**推荐引用**
+
+Jacob Sha. PA-10：硅基智慧高维认知工具的形成与演化. *IEH Predictions Archive*, v0.2, 2026-12-29. [原文固定链接 · ccbb1bd](https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-10-HDCT-Formation-and-Evolution-CN.md).
+
+[预测目录](./README.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_ZH.md) · [ORCID](https://orcid.org/0009-0002-0142-2048) · [JSON](./metadata/PA-10.json)
+
+</details>
 
 ## 一、问题的提出
 
@@ -152,6 +128,8 @@ IEH 所说的**高维认知工具（High-dimensional Cognitive Tools，HDCT）**
 因此，不同领域中高维认知工具的形成速度，可能与有效认知方法获得可靠检验、积累和改进的速度密切相关。随着科学实验自动化程度的提高，部分能够持续开展实验并获得独立反馈的研究领域，也可能逐渐具备类似的演化条件。
 
 <a id="1-prediction--预测"></a>
+
+<a id="a3-core"></a>
 
 ## 三、核心预测
 
@@ -573,6 +551,8 @@ PA-10 允许不同能力在同一系统中交错发展，也允许多个专用�
 
 <a id="5-evidence-log--证据日志"></a>
 
+<a id="a3-evidence"></a>
+
 ## 七、证据与研究进展
 
 本节依据2026年12月29日复核的001—056号双语证据笔记，以及截至2026年12月25日的[中文实证支持矩阵](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_ZH.md)和[英文实证支持矩阵](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/IEH_EVIDENCE_MATRIX_EN.md)进行评价。
@@ -778,6 +758,8 @@ PA-10 用于保留预测结构、理论依据、机制边界、可观测指标�
 关于硅基智慧如何形成新的认知体系、这些认知工具将怎样改变科学研究，以及由此产生的社会与制度影响，留待独立研究及后续发表展开。
 
 <a id="10-update-history--更新记录"></a>
+
+<a id="a3-history"></a>
 
 ## 十、历史修订记录
 

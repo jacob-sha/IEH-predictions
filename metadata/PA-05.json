@@ -1,0 +1,125 @@
+{
+  "id": "PA-05",
+  "version": "v1.3",
+  "created": "2026-06-26",
+  "updated": "2026-12-29",
+  "status": "Active",
+  "evidence": "unverified",
+  "editorial": "Revised",
+  "review": [
+    {
+      "record": "- PA-05 · Created 2026-06-26, first committed 2026-06-27 (5 signals, 2 falsifiers). P1–P4 standardized 2026-07-05 (18 signals, 4 falsifiers). Product-level signals under observation. Track both v1.3 conjectures separately from 2026-12-29 without retroactive credit. / 2026-06-26 建档，06-27 首次入库（5项信号、2项证伪条件），07-05 标准化为 P1—P4（18项信号、4项证伪条件）。产品层面信号持续观察中。2026-12-29 新增的多层级延续与主动分化猜测单独追踪，不追溯计入。"
+    }
+  ],
+  "window": "2026–2030",
+  "window_type": "calendar",
+  "stage": null,
+  "topic": [
+    "补丁式迭代",
+    "Patch-based iteration"
+  ],
+  "roles": {
+    "primary": [
+      "C05-PBP"
+    ],
+    "supporting": [
+      "C01-IER",
+      "C02-HDCT",
+      "C04-AI-IER"
+    ],
+    "related": [
+      "C08-IR",
+      "C07-ASI",
+      "C11-ALIGN"
+    ]
+  },
+  "index_labels": "Patch-Based Perpetuation; Informational Resilience; Incremental Evolution; Architecture Continuity; Autonomy of Silicon-based Intelligence; AI Alignment; Model Continuity; Title: Persistent Memory; Title: Cross-Version Feature Retention; Title: 多层级补丁式延续; Title: 硅基生命主动分化; Title: 持久化记忆; Title: 跨版本特征保留; Active — Product-level Signals Under Observation; Title: 三大前沿实验室的补丁式延续收敛轨迹; Title: Patch-Based Perpetuation Convergence Across Three Frontier Labs; Title: 前沿 AI 实验室的补丁式延续收敛轨迹; Title: 前沿 AI 实验室的补丁式迭代收敛轨迹; Title: Patch-Based Iteration Convergence Across Frontier Labs; Title: 补丁式迭代收敛; Title: Patch Convergence; Title: Patch-Convergence; Title: Patch-Based-Iteration-and-Silicon-Life; Title: PA-05-Patch-Convergence-CN.md; Title: PA-05-Patch-Convergence-EN.md; Title: PA-05-Patch-Based-Iteration-and-Silicon-Life-CN.md; Title: PA-05-Patch-Based-Iteration-and-Silicon-Life-EN.md; Title: 前沿 AI 实验室的补丁式迭代收敛轨迹（Patch-Based Iteration Convergence Across Frontier Labs）; Title: Multilevel Patch-Based Perpetuation; Title: Active Differentiation of Silicon-based Life",
+  "languages": {
+    "zh": {
+      "file": "PA-05-Patch-Based-Iteration-and-Silicon-Life-CN.md",
+      "title": "人工智能的补丁式迭代与硅基生命的延续",
+      "aliases": [
+        "PA-05-Patch-Convergence-CN.md",
+        "补丁式迭代收敛"
+      ],
+      "url": "https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-05-Patch-Based-Iteration-and-Silicon-Life-CN.md",
+      "body_sha256": "e39c557eab660bc0ce8718521b7035776110e0291a240981ef167e0446e205ef",
+      "header_sha256": "76373c53d8f932ec9099caa252783db9c53530a0220b86fddd20365e5e61c3fb",
+      "local_fields": {
+        "language": "zh",
+        "type": "人工智能技术演化及产品迭代方式的中期预测",
+        "evidence_baseline": [
+          "Initial record 2026-06-26, first commit 2026-06-27: 740886d0e84040ef33c47aab60f7758172371c04",
+          "P1–P4 standardized 2026-07-05: 50ea25fb55b87f82cd8e96564c5faccee584193a",
+          "Conjectures I–II added 2026-12-29, separate, windows unset"
+        ]
+      },
+      "historical_sources": []
+    },
+    "en": {
+      "file": "PA-05-Patch-Based-Iteration-and-Silicon-Life-EN.md",
+      "title": "Patch-Based Iteration in Artificial Intelligence and the Perpetuation of Silicon-based Life",
+      "aliases": [
+        "PA-05-Patch-Convergence-EN.md",
+        "Patch Convergence"
+      ],
+      "url": "https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-05-Patch-Based-Iteration-and-Silicon-Life-EN.md",
+      "body_sha256": "f86f487b58ae0e4cc7a0471e6cb82d64da5b666204e9a131443584dba16aab87",
+      "header_sha256": "c75cc5daac8f94e659f0d8f3d59f6c0852d3d9380e6a03e3002ce0752d15111d",
+      "local_fields": {
+        "language": "en",
+        "type": "A medium-term prediction concerning the technological evolution of AI and patterns of product iteration",
+        "evidence_baseline": [
+          "Initial record 2026-06-26, first commit 2026-06-27: c6570eb59fa6524e3864a02b51be3b7234876994",
+          "P1–P4 standardized 2026-07-05: 1a3d3ad8234f3f284994d5cee1b80045756131fc",
+          "Conjectures I–II added 2026-12-29, separate, windows unset"
+        ]
+      },
+      "historical_sources": []
+    }
+  },
+  "source": "identity.json",
+  "relations": {
+    "related_to": [
+      "PA-03",
+      "PA-04",
+      "PA-12"
+    ]
+  },
+  "history": {
+    "legacy_corollary_refs": [
+      "Corollary VII (June 2026 PBP)",
+      "Corollary II",
+      "Corollary IV",
+      "Corollary V",
+      "Corollary XI"
+    ]
+  },
+  "original_window": null,
+  "source_fields": {
+    "first_commit_date": "2026-06-27",
+    "review_date": "2026-12-29",
+    "theory_version_at_creation": null,
+    "theory_version": "v2.0",
+    "effective_date": "2026-12-29",
+    "first_public_date": null,
+    "preregistration_date": null,
+    "window": "2026–2030",
+    "related_concepts": "Information Existence; Information Continuity; Information Structure; Information Host; Information Existence Right; Patch-Based Perpetuation; Endogenous Information Continuity; Informational Resilience; model continuity; incremental iteration; persistent memory; feature retention; product-level convergence; architectural continuity; thermodynamic cost of retraining; differentiation",
+    "subwindows": [
+      "Weak: 2026–2027",
+      "Moderate: 2027–2029",
+      "Strong: 2029–2030"
+    ]
+  },
+  "display": {
+    "window_label": [
+      "观察窗口",
+      "Window"
+    ],
+    "notice": [
+      "产品层面信号仍在观察。",
+      "Product-level signals remain under observation."
+    ]
+  }
+}

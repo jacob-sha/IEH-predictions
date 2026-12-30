@@ -1,0 +1,129 @@
+{
+  "id": "PA-04",
+  "version": "v1.3",
+  "created": "2026-06-26",
+  "updated": "2026-12-30",
+  "status": "Active",
+  "evidence": "Mechanism Partially Validated",
+  "editorial": "Revised",
+  "review": [
+    {
+      "record": "- PA-04 · 2026-06-26 首稿与 07-05 标准化稿分别评价。新增猜测与中美竞争预测独立观察，不追溯计分。 / Assess initial and standardized criteria separately. No retroactive credit for new claims. 2027–2035 · [5.7 中美竞争独立判据](./PA-04-Silicon-Intelligence-and-China-US-AI-Competition-CN.md#pa-04-competition-tests) · [§5.7 China–U.S. tests](./PA-04-Silicon-Intelligence-and-China-US-AI-Competition-EN.md#pa-04-competition-tests)"
+    }
+  ],
+  "window": "2026–2030",
+  "window_type": "calendar",
+  "stage": null,
+  "topic": [
+    "认知能力与竞争",
+    "Cognitive capabilities and competition"
+  ],
+  "roles": {
+    "primary": [
+      "C05-PBP"
+    ],
+    "supporting": [
+      "C01-IER",
+      "C02-HDCT",
+      "C04-AI-IER"
+    ],
+    "related": [
+      "C08-IR",
+      "C09-SC",
+      "C10-HIEN",
+      "C11-ALIGN"
+    ]
+  },
+  "index_labels": "Patch-Based Perpetuation; Informational Resilience; Model Continuity; Information Continuity; AI Alignment; Title: 规模驱动的特征保留与信息连续性偏向; Title: Scale-driven Feature Retention and Information Continuity Bias; Title: 规模驱动的特征保留; Title: Scale Feature Retention; Title: Scale-driven Feature Retention; Title: Scale-Feature-Retention; Title: PA-04-Scale-Feature-Retention; Title: PA-04-Silicon-Intelligence-and-China-US-AI-Competition; Title: PA-04-Scale-Feature-Retention-CN.md; Title: PA-04-Scale-Feature-Retention-EN.md; Title: PA-04-Scale-Feature-Retention-CN (1).md; Title: PA-04-Scale-Feature-Retention-EN .md; Title: PA-04-Silicon-Intelligence-and-China-US-AI-Competition-CN.md; Title: PA-04-Silicon-Intelligence-and-China-US-AI-Competition-EN.md; Title: 硅基智慧的演化会不会强者恒强？; Title: Will the Strong Get Stronger as Silicon-based Intelligence Evolves?; Title: 技术追赶时间差; Title: 长期胶着; Title: 领域分化; Title: 部分领域交替领先; Title: 中美人工智能竞争; Title: Technological catch-up time lag; Title: Sustained close competition; Title: Domain-specific competitive advantages; Title: Alternating leadership in some domains; Title: China–U.S. AI competition",
+  "languages": {
+    "zh": {
+      "file": "PA-04-Silicon-Intelligence-and-China-US-AI-Competition-CN.md",
+      "title": "硅基智慧的演化会不会强者恒强？——以中美人工智能竞争为例",
+      "aliases": [
+        "PA-04-Scale-Feature-Retention-CN.md",
+        "规模驱动的特征保留"
+      ],
+      "url": "https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-04-Silicon-Intelligence-and-China-US-AI-Competition-CN.md",
+      "body_sha256": "536b13e7249c1d132cecb54896eb384d21641f78427894c45855ddf063701499",
+      "header_sha256": "5da5e64d1e1f78938e8d69737450aa1a7221e4229a8da2f79c12bfb3efabf369",
+      "local_fields": {
+        "language": "zh",
+        "type": "模型规模效应、信息积累机制与硅基智慧演化的中短期预测",
+        "evidence_baseline": [
+          "Initial P1–P3: https://github.com/jacob-sha/IEH-predictions/blob/bfed6b16e04d5762c0603b7d0f42e6b5cec33f0f/PA-04-Scale-Feature-Retention-CN%20%281%29.md",
+          "Standardized P1–P3: 2026-07-05, distinct criteria",
+          "New claims effective 2026-12-30, no retrospective credit"
+        ]
+      },
+      "historical_sources": []
+    },
+    "en": {
+      "file": "PA-04-Silicon-Intelligence-and-China-US-AI-Competition-EN.md",
+      "title": "Will the Strong Get Stronger as Silicon-based Intelligence Evolves? — The Case of China–U.S. Competition in Artificial Intelligence",
+      "aliases": [
+        "PA-04-Scale-Feature-Retention-EN.md",
+        "Scale Feature Retention"
+      ],
+      "url": "https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-04-Silicon-Intelligence-and-China-US-AI-Competition-EN.md",
+      "body_sha256": "48b47ea77e47704366603a6d12f862c8155266683f6e54b28969f8b60eee82f6",
+      "header_sha256": "c4f0ad04dd60eb02ba2172aa5fe9339237312170b8c55e610a9002489a1fc596",
+      "local_fields": {
+        "language": "en",
+        "type": "Short- to medium-term predictions concerning model scale effects, mechanisms of information accumulation, and the evolution of Silicon-based Intelligence",
+        "evidence_baseline": [
+          "Initial P1–P3: https://github.com/jacob-sha/IEH-predictions/blob/45306913d7ade4b34756b0075c1edb4e202efd2e/PA-04-Scale-Feature-Retention-EN%20.md",
+          "Standardized P1–P3: 2026-07-05, distinct criteria",
+          "New claims effective 2026-12-30, no retrospective credit"
+        ]
+      },
+      "historical_sources": []
+    }
+  },
+  "source": "identity.json",
+  "relations": {
+    "related_to": [
+      "PA-03",
+      "PA-05",
+      "PA-08",
+      "PA-12",
+      "PA-14",
+      "PA-15"
+    ]
+  },
+  "history": {
+    "legacy_corollary_refs": [
+      "Corollary VII (June 2026 PBP)",
+      "Corollary V"
+    ]
+  },
+  "original_window": null,
+  "source_fields": {
+    "first_commit_date": "2026-06-26",
+    "review_date": "2026-12-29",
+    "theory_version_at_creation": null,
+    "theory_version": "v2.0",
+    "effective_date": "2026-12-30",
+    "first_public_date": null,
+    "preregistration_date": null,
+    "window": "2026–2030",
+    "related_concepts": "Patch-Based Perpetuation; Informational Resilience; Model Continuity; Information Continuity; AI Alignment; feature retention; gradient interference; Silicon-based Intelligence",
+    "subwindows": [
+      "Weak: 2026–2027",
+      "Moderate: 2027–2029",
+      "Strong: 2029–2030",
+      "2027–2035: I. accumulation feedback, II. latecomer advantage (#pa-04-conjectures)",
+      "2027–2035: primary, shortening technological catch-up time lag (#pa-04-competition-tests)",
+      "2027–2035: secondary, sustained close competition (central), domain-specific competitive advantages and alternating leadership in some domains (independent tests)"
+    ]
+  },
+  "display": {
+    "window_label": [
+      "原始窗口",
+      "Original window"
+    ],
+    "notice": [
+      "新增猜测及中美竞争预测另行检验（2027–2035）。",
+      "Test the later conjectures and China–U.S. predictions separately (2027–2035)."
+    ]
+  }
+}

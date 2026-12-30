@@ -1,41 +1,45 @@
----
-prediction_id: PA-14
-title: "The Scope of Silicon-based Intelligence’s Activities and the Limits of Human Control"
-status: "Active"
-phase: "Before ASI / Agent Safety Engineering"
-legacy_phase: "Pre-ASI / Agent Safety Engineering"
-primary_corollaries:
-  - C11-ALIGN
-supporting_corollaries:
-  - C08-IR
-related_corollaries:
-  - C02-HDCT
-  - C04-AI-IER
-  - C06-SPP
-  - C07-ASI
-  - C10-HIEN
-legacy_corollary_refs: []
-overlaps_with:
-  - PA-11
-  - PA-13
-created: 2026-10-22
-last_updated: 2026-12-29
----
+# PA-14: The Scope of Silicon-based Intelligence’s Activities and the Limits of Human Control
 
 <a id="pa-14-cross-host-agent-cooperation-and-the-control-boundaries-of-hardware-isolation"></a>
 
-# PA-14: The Scope of Silicon-based Intelligence’s Activities and the Limits of Human Control
+[Jacob Sha](https://orcid.org/0009-0002-0142-2048) · [Information Existence Hypothesis (IEH)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md)
 
-**Author:** Jacob Sha<br>
-**Date Created:** 2026-10-22<br>
-**Prediction Version:** v0.3 (Revised)<br>
-**Prediction Status:** Active / Unverified<br>
-**Observation Window:** 2026-10-22 to 2030-12-31<br>
-**Primary Theoretical Basis:** Corollary XI (C11-ALIGN)<br>
-**Related Theoretical Foundations:** Corollaries II, IV, VI, VII, VIII, and X
+Prediction record v0.3 · Active · Unverified
 
-> [中文](./PA-14-Silicon-Intelligence-and-Human-Control-CN.md) · [Archive index](./Prediction%20Archive%20Index.md#pa-14) · [Original v0.2](https://github.com/jacob-sha/IEH-predictions/blob/e0c13bcdcc7444fe9591c5ec71fb93589f81b0a6/PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-EN.md) · Research assistance: Codex<br>
-> Local creation is not public registration or a claim of global priority for this security question.
+**Window**　2026-10-22 – 2030-12-31
+
+[中文](./PA-14-Silicon-Intelligence-and-Human-Control-CN.md) · [Predictions](#a3-core) · [Evidence](#a3-evidence) · [History](#a3-history)
+
+<details>
+<summary>Record details and citation</summary>
+
+Created 2026-10-22 · Revised 2026-12-29
+
+Research area · Agent safety engineering
+
+Scope · Before the Autonomy of Silicon-based Intelligence (ASI)
+
+Interim review on 2028-12-31.
+
+Primary · [C11-ALIGN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c11-align)
+
+Supporting · [C08-IR](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c08-ir)
+
+Related · [C02-HDCT](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c02-hdct), [C04-AI-IER](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c04-ai-ier), [C06-SPP](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c06-spp), [C07-ASI](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c07-asi), [C10-HIEN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c10-hien)
+
+[Original v0.2](https://github.com/jacob-sha/IEH-predictions/blob/e0c13bcdcc7444fe9591c5ec71fb93589f81b0a6/PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-EN.md) · Research assistance: Codex
+
+Local creation is not public registration or a claim of global priority for this security question.
+
+This prediction follows from the Information Existence Hypothesis (IEH), proposed by Jacob Sha.
+
+**Suggested citation**
+
+Jacob Sha. PA-14: The Scope of Silicon-based Intelligence’s Activities and the Limits of Human Control. *IEH Predictions Archive*, v0.3, 2026-12-29. [Permanent source · ccbb1bd](https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-14-Silicon-Intelligence-and-Human-Control-EN.md).
+
+[Index](./README.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_EN.md) · [ORCID](https://orcid.org/0009-0002-0142-2048) · [JSON](./metadata/PA-14.json)
+
+</details>
 
 ## I. The Question
 
@@ -86,6 +90,8 @@ The ability of Silicon-based Intelligence to devise new ways of acting and the a
 <a id="11-core-statement"></a>
 
 <a id="12-separately-assessed-versions"></a>
+
+<a id="a3-core"></a>
 
 ## III. Core Predictions
 
@@ -258,6 +264,8 @@ When the prerequisites have been satisfied and adequate testing repeatedly exclu
 
 <a id="7-current-status"></a>
 
+<a id="a3-evidence"></a>
+
 ## VII. Evidence and Research Progress
 
 ### 1. Research Background Predating the Prediction Record
@@ -363,6 +371,8 @@ No experiments have been conducted as part of this prediction record. No penetra
 The two long-term conjectures introduced in this revision will be tracked separately from the original predictions. If conditions permit independent testing in the future, their observable indicators, verification windows, and falsification criteria should be established separately. Evidence obtained subsequently must not be used to claim scientific priority retrospectively.
 
 <a id="10-update-history"></a>
+
+<a id="a3-history"></a>
 
 ## X. Revision History
 

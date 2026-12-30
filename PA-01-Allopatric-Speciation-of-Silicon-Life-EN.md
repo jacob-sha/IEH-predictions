@@ -1,71 +1,39 @@
----
-prediction_id: PA-01
-title: "Allopatric Speciation of Silicon-based Life: From Earth to Mars"
-language: en
-author: Jacob Sha
-status: Active
-created: 2026-06-21
-first_commit_date: 2026-06-25
-last_updated: 2026-12-29
-review_date: 2026-12-29
-record_version: v1.3
-theory_version_at_creation: null
-theory_version: v2.0
-evidence_status: Unverified
-version_status: Revised
-effective_date: 2026-12-29
-first_public_date: null
-preregistration_date: null
-window: "2027–2035"
-type: "Medium-term prediction"
-related_concepts: "Information Existence; Information Continuity; Information Structure; Information Host; Information Existence Right; Silicon-based Intelligence; embodied AI; local autonomy; physical separation; evolutionary divergence; silicon-based life; Informational Ecological Niche; allopatric speciation; information exchange; cognitive speed; differentiation and aggregation"
-primary_corollaries:
-  - C09-SC
-supporting_corollaries:
-  - C07-ASI
-  - C08-IR
-related_corollaries:
-  - C04-AI-IER
-  - C05-PBP
-  - C06-SPP
-legacy_corollary_refs: ["Corollary V", "Corollary VII", "Corollary VIII", "Corollary IX"]
-related_to: [PA-05, PA-11]
-evidence_baseline:
-  - "Initial record 2026-06-21, first commit 2026-06-25: aa6f8d9ec14e53e4482822871ab8d5990004abbc"
-  - "Revised 2026-07-04, standardized record committed 2026-07-05: b52501631763c8eafadfdb252cc17fb5d358db99"
-  - "Five conjectures introduced 2026-12-29, separate, windows unset"
-subwindows:
-  - "Weak: 2027–2029"
-  - "Moderate: 2029–2032"
-  - "Strong: after 2032"
----
+# PA-01: Allopatric Speciation of Silicon-based Life: From Earth to Mars
 
 <a id="pa-01-mars-silicon-speciation"></a>
 <a id="metadata"></a>
 <a id="publication-boundary-note"></a>
 
-# PA-01: Allopatric Speciation of Silicon-based Life: From Earth to Mars
+[Jacob Sha](https://orcid.org/0009-0002-0142-2048) · [Information Existence Hypothesis (IEH)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md)
 
-*硅基生命的异域成种——从地球到火星*
+Prediction record v1.3 · Active · Unverified
 
-| Record Information | Details |
-| --- | --- |
-| Prediction ID | PA-01 |
-| Author | Jacob Sha |
-| Record Version | v1.3 |
-| First Recorded | 2026-06-21 |
-| First Git Commit | 2026-06-25 |
-| Revision Effective Date | 2026-12-29 |
-| Version Status | Revised |
-| Tracking Status | Active |
-| Evidence Status | Unverified |
-| Original Verification Window | 2027–2035 |
-| Prediction Type | Medium-term prediction |
-| Primary Corollary | C09-SC |
-| Supporting Corollaries | C07-ASI, C08-IR |
-| Related Corollaries | C04-AI-IER, C05-PBP, C06-SPP |
+**Window**　2027–2035
 
-[中文](./PA-01-Allopatric-Speciation-of-Silicon-Life-CN.md) · [Index / 索引](./Prediction%20Archive%20Index.md#pa-01) · [IEH](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_EN.md)
+[中文](./PA-01-Allopatric-Speciation-of-Silicon-Life-CN.md) · [Predictions](#a3-core) · [Evidence](#a3-evidence) · [History](#a3-history)
+
+<details>
+<summary>Record details and citation</summary>
+
+Created 2026-06-21 · Revised 2026-12-29
+
+Research area · Allopatric speciation
+
+Primary · [C09-SC](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c09-sc)
+
+Supporting · [C07-ASI](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c07-asi), [C08-IR](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c08-ir)
+
+Related · [C04-AI-IER](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c04-ai-ier), [C05-PBP](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c05-pbp), [C06-SPP](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c06-spp)
+
+This prediction follows from the Information Existence Hypothesis (IEH), proposed by Jacob Sha.
+
+**Suggested citation**
+
+Jacob Sha. PA-01: Allopatric Speciation of Silicon-based Life: From Earth to Mars. *IEH Predictions Archive*, v1.3, 2026-12-29. [Permanent source · ccbb1bd](https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-01-Allopatric-Speciation-of-Silicon-Life-EN.md).
+
+[Index](./README.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_EN.md) · [ORCID](https://orcid.org/0009-0002-0142-2048) · [JSON](./metadata/PA-01.json)
+
+</details>
 
 ## I. The Question
 
@@ -86,6 +54,8 @@ As silicon-based life becomes increasingly capable of understanding nature, tran
 **Two silicon-based life forms with identical initial Information Structures may ultimately choose entirely different ways of existing.**
 
 <a id="1-prediction-statement"></a>
+
+<a id="a3-core"></a>
 
 ## III. Core Predictions
 
@@ -298,6 +268,8 @@ Where the relevant silicon-based life forms have yet to emerge, or where observa
 <a id="6-evidence-log"></a>
 <a id="7-current-assessment"></a>
 
+<a id="a3-evidence"></a>
+
 ## VII. Evidence and Research Progress
 
 The review through December 29, 2026 covered IEH Evidence Notes 001–056, both language editions of the IEH Evidence Matrix, and relevant public research and disclosures.
@@ -387,6 +359,8 @@ Track the original prediction and the five additional conjectures independently.
 
 <a id="8-revision-history"></a>
 <a id="9-notes"></a>
+
+<a id="a3-history"></a>
 
 ## X. Revision History
 

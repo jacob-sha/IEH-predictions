@@ -1,0 +1,100 @@
+{
+  "id": "PA-13",
+  "version": "v0.2",
+  "created": "2026-09-10",
+  "updated": "2026-12-29",
+  "status": "Active",
+  "evidence": "unverified",
+  "editorial": "Revised",
+  "review": [
+    {
+      "record": "- PA-13 · Interim review in 2030. / 2030 年中期审查。"
+    }
+  ],
+  "window": "2026–2035",
+  "window_type": "calendar",
+  "stage": null,
+  "topic": [
+    "人工智能研究自动化",
+    "AI research automation"
+  ],
+  "roles": {
+    "primary": [
+      "C02-HDCT"
+    ],
+    "supporting": [],
+    "related": [
+      "C11-ALIGN"
+    ]
+  },
+  "index_labels": "Machine-native Communication; Agent-led AI Research; Human-readable Translation Layer; HDCT Pathway; Title: Agent 主导 AI 研发中的机器原生通信; Title: Machine-Native Communication in Agent-Led AI Research; Title: 机器原生通信; Title: Machine-Native-Agent-Communication; Title: Machine-Native-Communication; Title: PA-13-Machine-Native-Agent-Communication-CN.md; Title: PA-13-Machine-Native-Agent-Communication-EN.md; Title: PA-13-Machine-Native-Communication-CN.md; Title: PA-13-Machine-Native-Communication-EN.md",
+  "languages": {
+    "zh": {
+      "file": "PA-13-Machine-Native-Communication-CN.md",
+      "title": "硅基智慧之间的机器原生通信",
+      "aliases": [
+        "PA-13-Machine-Native-Agent-Communication-CN.md",
+        "机器原生通信"
+      ],
+      "url": "https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-13-Machine-Native-Communication-CN.md",
+      "body_sha256": "54c5492e968863b550dd2c3fcdd2208181ce3ef956569c2ea9fe840269f5f361",
+      "header_sha256": "da31ce3a2e51785eb0a71b2eaa9c67f2e5c312dc348aac941004f6f7b4d09d14",
+      "local_fields": {},
+      "historical_sources": [],
+      "scope_details": [
+        "2030 年中期复核。"
+      ],
+      "provenance_notes": [
+        "[修订前原文 v0.1](https://github.com/jacob-sha/IEH-predictions/blob/f635fe683d4a583130f654997182f0c6c7453080/PA-13-Machine-Native-Agent-Communication-CN.md)"
+      ]
+    },
+    "en": {
+      "file": "PA-13-Machine-Native-Communication-EN.md",
+      "title": "Machine-Native Communication Among Silicon-based Intelligences",
+      "aliases": [
+        "Machine-Native Communication in Agent-Led AI Research",
+        "PA-13-Machine-Native-Agent-Communication-EN.md"
+      ],
+      "url": "https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-13-Machine-Native-Communication-EN.md",
+      "body_sha256": "bf6f73edd72edbf807326a4bdacece39c703ffb09003e2293e121e7d207f2a64",
+      "header_sha256": "e7cc9924aeaf35263236bd859841947993e86eca1d8b91ff99d05537f372f8a7",
+      "local_fields": {},
+      "historical_sources": [],
+      "scope_details": [
+        "Interim review in 2030."
+      ],
+      "provenance_notes": [
+        "[Previous record v0.1](https://github.com/jacob-sha/IEH-predictions/blob/f635fe683d4a583130f654997182f0c6c7453080/PA-13-Machine-Native-Agent-Communication-EN.md)"
+      ]
+    }
+  },
+  "source": "identity.json",
+  "relations": {
+    "refines": [
+      "PA-10"
+    ]
+  },
+  "history": {
+    "legacy_corollary_refs": [
+      "Corollary II"
+    ]
+  },
+  "original_window": null,
+  "source_fields": {
+    "phase": "AI Research Automation / HDCT Pathway",
+    "window": "2026–2035",
+    "review_schedule": [
+      "2030"
+    ]
+  },
+  "display": {
+    "window_label": [
+      "观察窗口",
+      "Window"
+    ],
+    "notice": [
+      "",
+      ""
+    ]
+  }
+}

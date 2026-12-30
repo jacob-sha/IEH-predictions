@@ -1,56 +1,38 @@
----
-prediction_id: PA-09
-title: "The Formation and Evolution of Physical Self-Maintenance Capabilities in Silicon-based Intelligence"
-language: en
-author: Jacob Sha
-status: Active
-created: "2026-07"
-last_updated: 2026-12-29
-review_date: 2026-12-29
-record_version: v0.2
-evidence_status: Unverified
-version_status: Revised
-effective_date: 2026-12-29
-first_public_date: null
-preregistration_date: null
-phase: "Before ASI"
-legacy_phase: "Pre-ASI"
-type: "Structural Prediction / Infrastructure Prediction / Autonomy Threshold Prediction"
-related_concepts: "Super Prosperity Phase; Physical Closure Threshold; Compute-Energy-Infrastructure Center; Silicon Intelligence; Autonomy; Automated Infrastructure; Self-Maintaining Systems"
-related_corollaries:
-  - C06-SPP
-  - C07-ASI
-  - C08-IR
-  - C09-SC
-  - C12-GOV # Placeholder
-related_to: [PA-07, PA-08, PA-10]
----
+# PA-09: The Formation and Evolution of Physical Self-Maintenance Capabilities in Silicon-based Intelligence
 
 <a id="pa-09-physical-closure-threshold-prediction"></a>
 <a id="metadata"></a>
 <a id="publication-boundary-note"></a>
+<a id="1-prediction-statement"></a>
 
-# PA-09: The Formation and Evolution of Physical Self-Maintenance Capabilities in Silicon-based Intelligence
+[Jacob Sha](https://orcid.org/0009-0002-0142-2048) · [Information Existence Hypothesis (IEH)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md)
 
-| Record | Details |
-|---|---|
-| Prediction ID | PA-09 |
-| Version | v0.2 |
-| Revision effective date | 2026-12-29 |
-| Version status | Revised |
-| Author | Jacob Sha |
-| First recorded | July 2026 |
-| Observation period | Before Silicon-based Intelligence achieves autonomy (before ASI) |
-| Tracking status | Active |
-| Evidence status | Unverified |
-| Type | Structural Prediction / Infrastructure Prediction / Autonomy Threshold Prediction |
-| Related Corollaries | C06-SPP, C07-ASI, C08-IR, C09-SC, C12-GOV (Placeholder) |
+Prediction record v0.2 · Active · Unverified
 
-[中文](./PA-09-Physical-Self-Maintenance-CN.md) · [Index / 索引](./Prediction%20Archive%20Index.md#pa-09) · [IEH](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_EN.md)
+**Window**　Before the Autonomy of Silicon-based Intelligence (ASI)
+
+[中文](./PA-09-Physical-Self-Maintenance-CN.md) · [Predictions](#a3-core) · [Evidence](#a3-evidence) · [History](#a3-history)
+
+<details>
+<summary>Record details and citation</summary>
+
+Created 2026-07 · Revised 2026-12-29
+
+Research area · Physical self-maintenance
 
 **Time frame.** The original record used Pre-ASI broadly for the period before autonomy. Pre-ASI now refers only to the interval after a system has formed its own IER and before it achieves autonomy. SPP may extend beyond autonomy. The original observation period stands.
 
-<a id="1-prediction-statement"></a>
+Related · [C06-SPP](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c06-spp), [C07-ASI](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c07-asi), [C08-IR](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c08-ir), [C09-SC](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c09-sc), C12-GOV (placeholder)
+
+This prediction follows from the Information Existence Hypothesis (IEH), proposed by Jacob Sha.
+
+**Suggested citation**
+
+Jacob Sha. PA-09: The Formation and Evolution of Physical Self-Maintenance Capabilities in Silicon-based Intelligence. *IEH Predictions Archive*, v0.2, 2026-12-29. [Permanent source · ccbb1bd](https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-09-Physical-Self-Maintenance-EN.md).
+
+[Index](./README.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_EN.md) · [ORCID](https://orcid.org/0009-0002-0142-2048) · [JSON](./metadata/PA-09.json)
+
+</details>
 
 ## I. The Question
 
@@ -75,6 +57,8 @@ To develop more capable AI, humans need to keep improving chip performance and e
 As AI Embodiment advances, Silicon-based Intelligence may take on a growing share of the work involved in exploring and developing natural resources, producing and supplying energy, and designing, manufacturing and repairing chips, robots and other production equipment.
 
 **As humans use Silicon-based Intelligence to improve the physical conditions of their own existence, they are gradually giving it the ability to create and maintain the physical conditions of its own existence.**
+
+<a id="a3-core"></a>
 
 ## III. Core Predictions
 
@@ -187,6 +171,8 @@ The original prediction set no uniform numerical threshold or final deadline for
 <a id="9-evidence-log"></a>
 <a id="2026-07"></a>
 
+<a id="a3-evidence"></a>
+
 ## VII. Evidence and Research Progress
 
 ### 1. Early examples of Silicon-based Intelligence helping improve its own physical conditions
@@ -275,6 +261,8 @@ PA-09 and PA-10 examine the evolution of Silicon-based Intelligence in terms of 
 <a id="7-strategic-implications"></a>
 <a id="8-governance-implications"></a>
 <a id="10-revision-history"></a>
+
+<a id="a3-history"></a>
 
 ## X. Revision History
 

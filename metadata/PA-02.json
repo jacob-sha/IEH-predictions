@@ -1,0 +1,136 @@
+{
+  "id": "PA-02",
+  "version": "v1.3",
+  "created": "2026-06-21",
+  "updated": "2026-12-30",
+  "status": "Active",
+  "evidence": null,
+  "editorial": "Revised",
+  "review": [
+    {
+      "record": "- PA-02 · 首稿与标准化稿分别复核，弱信号分别始于2027年和2028年。2026-12-30新增两个猜测，观察期未定，不追溯计分。 / Assess the original and standardized criteria separately. Weak signals start in 2027 and 2028 respectively. Two new conjectures have no fixed windows or retroactive credit. [§5.2 验证与证伪](./PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-CN.md#pa-02-conjecture-tests) · [§5.2 Independent tests](./PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-EN.md#pa-02-conjecture-tests)"
+    }
+  ],
+  "window": "2028–2040",
+  "window_type": "calendar",
+  "stage": "before ASI",
+  "topic": [
+    "加拿大经济",
+    "Canadian economy"
+  ],
+  "roles": {
+    "primary": [
+      "C06-SPP"
+    ],
+    "supporting": [
+      "C07-ASI",
+      "C12-GOV"
+    ],
+    "related": [
+      "C01-IER",
+      "C10-HIEN"
+    ]
+  },
+  "index_labels": "Super Prosperity Phase; Compute-Energy-Infrastructure Center; Energy–Compute Coupling; Human Informational Ecological Niche; Information Existence Right; Evolutionary Rate Gap; Sovereign Compute; Institutional Competition; 制度竞争; 主权算力; 人类信息存在性; Human Information Existence; 演化速率代差; 算力资本流动; Compute Capital Flows; 人工智能发展成果分配; Distribution of the Benefits of AI Development; Title: 加拿大非线性经济繁荣; Title: 算力本位下加拿大的非线性经济繁荣; Title: 预测档案二：算力本位下加拿大的非线性经济繁荣; Title: 算力—能源基础设施中心下加拿大的非线性经济繁荣; Title: Canada's Non-Linear Economic Prosperity under the Hashrate Standard; Title: Canada Compute-centered Prosperity; Title: Canada’s Nonlinear Economic Prosperity under the Compute-Energy-Infrastructure Center; Title: PA-02-Canada-Hashrate-Prosperity; Title: Canada-Hashrate-Prosperity; Title: PA-02-Canada-Hashrate-Prosperity-CN.md; Title: PA-02-Canada-Hashrate-Prosperity-EN.md; Title: PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada; Title: Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada; Title: PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-CN.md; Title: PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-EN.md; Title: PA-02-Patch-Perpetuation-CN; Title: PA-02-Patch-Perpetuation-CN.md; Title: PA-02-Canada-Hashrate-Prosperity-CN.md); Title: 加拿大非线性经济繁荣预测; Title: Nonlinear Economic Prosperity in Canada; Title: 人口劣势的价值翻转; Title: Reversal of Demographic Disadvantages; Title: 制度价值翻转; Title: Reversal in Institutional Value",
+  "languages": {
+    "zh": {
+      "file": "PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-CN.md",
+      "title": "硅基智慧的演化会给加拿大带来非线性经济繁荣吗？",
+      "aliases": [
+        "PA-02-Canada-Hashrate-Prosperity-CN.md",
+        "加拿大非线性经济繁荣"
+      ],
+      "url": "https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-CN.md",
+      "body_sha256": "2c19d355646aa3eef39608f281eefd907d7b7fd1fc9c27a20174ffe21f683428",
+      "header_sha256": "27b65c5b1bba22a755abe85be0b37380deac1a1ce89d420f2018d6dcf9211c70",
+      "local_fields": {
+        "language": "zh",
+        "first_commit_date": "2026-06-22",
+        "type": "宏观经济与地缘中长期预测"
+      },
+      "historical_sources": [],
+      "scope_details": [
+        "首稿与标准化稿的弱信号分别从 2027、2028 年起观察。"
+      ],
+      "provenance_notes": [
+        "[推论六](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/0d1296ea99fa5c79327333d346bbb2f70112ec8d/zh/07-Super-Prosperity-Phase.md)"
+      ]
+    },
+    "en": {
+      "file": "PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-EN.md",
+      "title": "Will the Evolution of Silicon-based Intelligence Bring Nonlinear Economic Prosperity to Canada?",
+      "aliases": [
+        "Canada’s Nonlinear Economic Prosperity under the Compute-Energy-Infrastructure Center",
+        "PA-02-Canada-Hashrate-Prosperity-EN.md"
+      ],
+      "url": "https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-02-Silicon-Intelligence-and-Nonlinear-Economic-Prosperity-in-Canada-EN.md",
+      "body_sha256": "48a5cefedb53b8040d415cfadae3a1ebdd1d9f15acea63c66f0300694c5ae1df",
+      "header_sha256": "4d74ffb86eacd5c12dcb8511d219449e7d93b87129a38423837ee1c42e057a06",
+      "local_fields": {
+        "language": "en",
+        "first_commit_date": "2026-06-25",
+        "type": "Medium- to long-term macroeconomic and geopolitical prediction"
+      },
+      "historical_sources": [],
+      "scope_details": [
+        "Weak signals start in 2027 for the initial record and 2028 for the standardized record."
+      ],
+      "provenance_notes": [
+        "[Corollary VI](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/0d1296ea99fa5c79327333d346bbb2f70112ec8d/en/07-Super-Prosperity-Phase.md)"
+      ]
+    }
+  },
+  "source": "identity.json",
+  "relations": {
+    "related_to": [
+      "PA-04",
+      "PA-08"
+    ]
+  },
+  "history": {
+    "legacy_phase": "Pre-ASI",
+    "legacy_corollary_refs": [
+      "Corollary VIII (June 2026 Hashrate Standard)",
+      "Corollary VI",
+      "Corollary VII",
+      "Corollary X"
+    ]
+  },
+  "original_window": null,
+  "source_fields": {
+    "review_date": "2026-12-30",
+    "theory_version_at_creation": null,
+    "theory_version": "v2.0",
+    "effective_date": "2026-12-30",
+    "first_public_date": null,
+    "preregistration_date": null,
+    "window": "2028–2040",
+    "phase": "before ASI",
+    "related_concepts": "Information Existence; Information Existence Right; Information Host; Silicon-based Intelligence; Super Prosperity Phase; Human Informational Ecological Niche; Evolutionary Rate Gap; AI Embodiment; Compute-Energy-Infrastructure Center; Energy–Compute Coupling; sovereign compute; institutional competition",
+    "evidence_baseline": [
+      "First CN: a20913c1a96116ab50d2c6b8d9fc40e1a5af6d28",
+      "First EN: a740e40104a1159b59ae37f14e7178794863b788",
+      "Standardized 2026-07-05: CN 313590c, EN e921718",
+      "New conjectures effective 2026-12-30, separate tests in §5.2, no retrospective credit"
+    ],
+    "subwindows": [
+      "Original weak: 2027–2030",
+      "Standardized weak: 2028–2030",
+      "Moderate: 2030–2035",
+      "Original strong: 2035 onward",
+      "Standardized strong: 2035–2040 and beyond",
+      "I. Demographic reversal: window unset",
+      "II. Institutional reversal: window unset"
+    ]
+  },
+  "display": {
+    "window_label": [
+      "观察窗口",
+      "Window"
+    ],
+    "notice": [
+      "",
+      ""
+    ]
+  }
+}

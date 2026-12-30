@@ -1,0 +1,16 @@
+{
+  "author": "Jacob Sha",
+  "orcid": "https://orcid.org/0009-0002-0142-2048",
+  "theory": {
+    "zh": "信息存在性假说（IEH）",
+    "en": "Information Existence Hypothesis (IEH)"
+  },
+  "archive": "IEH Predictions Archive",
+  "source_commit": "ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6",
+  "doi": null,
+  "license": "CC BY 4.0",
+  "theory_url": {
+    "zh": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md",
+    "en": "https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "id": "PA-06",
+  "version": "v1.1",
+  "created": "2026-07-05",
+  "updated": "2026-12-29",
+  "status": "Active",
+  "evidence": "unverified",
+  "editorial": "Revised",
+  "review": [
+    {
+      "record": "- PA-06 · Baselines 2026-07-05 (1), 2026-12-17 (2), 2026-12-18 (3–4). Track v1.1 additions separately from 2026-12-29, without retroactive credit. Reorganization of scientific questions and objects of study 2027–2038 (Medium-High), time lag to full human understanding 2028–2045 (Medium). / 预测一沿用 2026-07-05 基线，预测二自 2026-12-17、预测三和四自 2026-12-18 按修订判据追踪。v1.1 自 2026-12-29 独立登记科学问题及研究对象的重新组织（2027—2038，中高）、科学发现与人类完整理解之间的时间差（2028—2045，中等），不追溯计入。"
+    }
+  ],
+  "window": "2026–2050+",
+  "window_type": "open",
+  "stage": null,
+  "topic": [
+    "科学范式",
+    "Scientific paradigms"
+  ],
+  "roles": {
+    "primary": [
+      "C02-HDCT"
+    ],
+    "supporting": [
+      "C03-BS"
+    ],
+    "related": [
+      "C07-ASI",
+      "C11-ALIGN"
+    ]
+  },
+  "index_labels": "High-dimensional Cognitive Tools; Brain Siliconization; Autonomy of Silicon-based Intelligence; AI Alignment reinterpretation; Information Existence; 高维认知工具; Machine-Native Representation; 机器原生表示; Quantum Randomness; 量子随机性; Title: 高维认知工具与科学范式跃迁观察档案（HDCT Scientific Paradigm Shift）; Title: High-dimensional Cognitive Tools and Scientific Paradigm Shift; Title: 高维认知工具与科学范式跃迁; Title: 高维认知工具与科学范式跃迁观察档案; Title: HDCT Scientific Paradigm Shift; Title: HDCT-Scientific-Paradigm-Shift; Title: HDCT-and-Scientific-Paradigm-Shifts; Title: PA-06-HDCT-Scientific-Paradigm-Shift-CN.md; Title: PA-06-HDCT-Scientific-Paradigm-Shift-EN.md; Title: PA-06-HDCT-and-Scientific-Paradigm-Shifts-CN.md; Title: PA-06-HDCT-and-Scientific-Paradigm-Shifts-EN.md; Title: 科学问题及研究对象的重新组织; Title: The Reorganization of Scientific Questions and Objects of Study; Title: 科学发现与人类完整理解之间的时间差; Title: The Time Lag Between Scientific Discovery and Full Human Understanding; Title: 局部熵减与外部熵增; Title: Local Entropy Reduction and Entropy Increase in the Surroundings; Title: 新的物理规律与量子随机性; Title: The Discovery of New Laws of Nature and Quantum Randomness; Title: 信息存在性的时间与空间边界; Title: The Temporal and Spatial Limits of Information Existence; Title: 科学范式跃迁; Title: Scientific Paradigm Shifts; Title: 新物理规律的发现与量子随机性",
+  "languages": {
+    "zh": {
+      "file": "PA-06-HDCT-and-Scientific-Paradigm-Shifts-CN.md",
+      "title": "硅基智慧的高维认知工具与科学范式跃迁",
+      "aliases": [
+        "PA-06-HDCT-Scientific-Paradigm-Shift-CN.md",
+        "高维认知工具与科学范式跃迁"
+      ],
+      "url": "https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-06-HDCT-and-Scientific-Paradigm-Shifts-CN.md",
+      "body_sha256": "010810ab6558a216b9dd33132aec9ad9c645f6374ac638ee004266949138a7c7",
+      "header_sha256": "54c549b2412f149ba79da05aa21b67eaa65e493d40f2678714bc19ea3b43ee93",
+      "local_fields": {
+        "language": "zh"
+      },
+      "historical_sources": []
+    },
+    "en": {
+      "file": "PA-06-HDCT-and-Scientific-Paradigm-Shifts-EN.md",
+      "title": "High-dimensional Cognitive Tools of Silicon-based Intelligence and Scientific Paradigm Shifts",
+      "aliases": [
+        "HDCT Scientific Paradigm Shift",
+        "PA-06-HDCT-Scientific-Paradigm-Shift-EN.md"
+      ],
+      "url": "https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-06-HDCT-and-Scientific-Paradigm-Shifts-EN.md",
+      "body_sha256": "40d379df2ac2002b86719b1c330a7f30e92d2690a200ad0e34bbd79aaeacc665",
+      "header_sha256": "f98769cecd1a3892d11a151bdd3bdfcfb857feaf48fd185b5a24d1fec52bfff2",
+      "local_fields": {
+        "language": "en"
+      },
+      "historical_sources": []
+    }
+  },
+  "source": "identity.json",
+  "relations": {
+    "related_to": [
+      "PA-15"
+    ],
+    "overlaps_with": [
+      "PA-10"
+    ]
+  },
+  "history": {
+    "legacy_corollary_refs": [
+      "Corollary II",
+      "Corollary III",
+      "Corollary VII",
+      "Corollary XI"
+    ]
+  },
+  "original_window": null,
+  "source_fields": {
+    "review_date": "2026-12-29",
+    "theory_version_at_creation": "v1.1",
+    "theory_version": "v2.0",
+    "effective_date": "2026-12-29",
+    "first_public_date": null,
+    "preregistration_date": null,
+    "window": "2026–2050+",
+    "type": "Scientific paradigm, cognitive tools, and fundamental physics mid-to-long-term prediction",
+    "related_concepts": "Information Existence; High-dimensional Cognitive Tools; Silicon-based Intelligence; Evolutionary Rate Gap; cognitive tool phase transition; high-dimensional statistical mapping; scientific paradigm shift; Landauer limit; quantum non-locality; spacetime topology",
+    "evidence_baseline": [
+      "1: 2026-07-05",
+      "2: 2026-12-17",
+      "3–4: 2026-12-18",
+      "v1.1 additions: 2026-12-29"
+    ],
+    "subwindows": [
+      "1: 2026–2030, 2030–2040, 2040+",
+      "2: 2026–2035, 2035–2045, 2045+",
+      "3–4: 2026–2035, 2035–2050, 2050+",
+      "Additional 1: 2027–2038 (Medium-High)",
+      "Additional 2: 2028–2045 (Medium)"
+    ]
+  },
+  "display": {
+    "window_label": [
+      "观察窗口",
+      "Window"
+    ],
+    "notice": [
+      "",
+      ""
+    ]
+  }
+}

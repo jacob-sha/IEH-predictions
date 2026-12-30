@@ -1,72 +1,43 @@
----
-prediction_id: PA-04
-title: "硅基智慧的演化会不会强者恒强？——以中美人工智能竞争为例"
-language: zh
-author: Jacob Sha
-status: Active
-created: 2026-06-26
-first_commit_date: 2026-06-26
-last_updated: 2026-12-30
-review_date: 2026-12-29
-record_version: v1.3
-theory_version_at_creation: null
-theory_version: v2.0
-evidence_status: Mechanism Partially Validated
-version_status: Revised
-effective_date: 2026-12-30
-first_public_date: null
-preregistration_date: null
-window: "2026–2030"
-type: "模型规模效应、信息积累机制与硅基智慧演化的中短期预测"
-related_concepts: "Patch-Based Perpetuation; Informational Resilience; Model Continuity; Information Continuity; AI Alignment; feature retention; gradient interference; Silicon-based Intelligence"
-primary_corollaries:
-  - C05-PBP
-supporting_corollaries:
-  - C01-IER
-  - C02-HDCT
-  - C04-AI-IER
-related_corollaries:
-  - C08-IR
-  - C09-SC
-  - C10-HIEN
-  - C11-ALIGN
-legacy_corollary_refs: ["Corollary VII (June 2026 PBP)", "Corollary V"]
-related_to: [PA-03, PA-05, PA-08, PA-12, PA-14, PA-15]
-evidence_baseline:
-  - "Initial P1–P3: https://github.com/jacob-sha/IEH-predictions/blob/bfed6b16e04d5762c0603b7d0f42e6b5cec33f0f/PA-04-Scale-Feature-Retention-CN%20%281%29.md"
-  - "Standardized P1–P3: 2026-07-05, distinct criteria"
-  - "New claims effective 2026-12-30, no retrospective credit"
-subwindows:
-  - "Weak: 2026–2027"
-  - "Moderate: 2027–2029"
-  - "Strong: 2029–2030"
-  - "2027–2035: I. accumulation feedback, II. latecomer advantage (#pa-04-conjectures)"
-  - "2027–2035: primary, shortening technological catch-up time lag (#pa-04-competition-tests)"
-  - "2027–2035: secondary, sustained close competition (central), domain-specific competitive advantages and alternating leadership in some domains (independent tests)"
----
+# PA-04：硅基智慧的演化会不会强者恒强？
+## ——以中美人工智能竞争为例
 
 <a id="pa-04规模驱动的特征保留与信息连续性偏向scale-driven-feature-retention"></a>
 <a id="metadata"></a>
 <a id="publication-boundary-note--投稿与版权边界说明"></a>
-
-# PA-04：硅基智慧的演化会不会强者恒强？
-## ——以中美人工智能竞争为例
-
-[English](./PA-04-Silicon-Intelligence-and-China-US-AI-Competition-EN.md) · [预测索引](./Prediction%20Archive%20Index.md#pa-04)
-
-**作者：** Jacob Sha<br>
-**预测编号：** PA-04<br>
-**档案版本：** v1.3（2026-12-30 生效）<br>
-**原始建档日期：** 2026年6月26日<br>
-**原始预测验证窗口：** 2026—2030年<br>
-**新增猜测观察窗口：** 2027—2035年<br>
-**预测类型：** 模型规模效应、信息积累机制与硅基智慧演化的中短期预测<br>
-**主要理论依据：** 推论五——补丁式延续（PBP）<br>
-**当前状态：** Active — Mechanism Partially Validated（持续观察，部分机制已获验证）
-
----
-
 <a id="3-triggering-research-and-mechanism"></a>
+
+[Jacob Sha](https://orcid.org/0009-0002-0142-2048) · [信息存在性假说（IEH）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md)
+
+预测档案 v1.3 · 持续追踪 · 部分机制已获验证
+
+**原始窗口**　2026–2030
+
+新增猜测及中美竞争预测另行检验（2027–2035）。
+
+[English](./PA-04-Silicon-Intelligence-and-China-US-AI-Competition-EN.md) · [核心预测](#a3-core) · [证据](#a3-evidence) · [修订记录](#a3-history)
+
+<details>
+<summary>档案详情与引用</summary>
+
+首次建档 2026-06-26 · 修订 2026-12-30
+
+研究领域 · 认知能力与竞争
+
+主要推论 · [C05-PBP](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c05-pbp)
+
+支持推论 · [C01-IER](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c01-ier), [C02-HDCT](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c02-hdct), [C04-AI-IER](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c04-ai-ier)
+
+相关推论 · [C08-IR](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c08-ir), [C09-SC](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c09-sc), [C10-HIEN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c10-hien), [C11-ALIGN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c11-align)
+
+本预测依据 Jacob Sha 提出的信息存在性假说（IEH）推演。
+
+**推荐引用**
+
+Jacob Sha. PA-04：硅基智慧的演化会不会强者恒强？——以中美人工智能竞争为例. *IEH Predictions Archive*, v1.3, 2026-12-30. [原文固定链接 · ccbb1bd](https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-04-Silicon-Intelligence-and-China-US-AI-Competition-CN.md).
+
+[预测目录](./README.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_ZH.md) · [ORCID](https://orcid.org/0009-0002-0142-2048) · [JSON](./metadata/PA-04.json)
+
+</details>
 
 ## 一、问题的提出
 
@@ -120,6 +91,8 @@ Huang等人的研究发现，较大的模型能够为常见任务分配更加充
 
 <a id="1-prediction-statement"></a>
 <a id="5-core-predictions"></a>
+
+<a id="a3-core"></a>
 
 ## 三、核心预测
 
@@ -534,6 +507,8 @@ Huang等人的研究发现，较大的模型能够为常见任务分配更加充
 
 第五节中美人工智能竞争的具体预测即使受到证伪，也不直接构成对上述两个一般性演化机制或P1—P3的证伪。
 
+<a id="a3-evidence"></a>
+
 ## 七、证据与研究进展
 
 <a id="10-relationship-to-existing-research"></a>
@@ -627,6 +602,8 @@ Huang等人的研究发现，较大的模型能够为常见任务分配更加充
 6. 修改预测范围、判据、统计门槛及实验条件时，记录版本、理由及生效日期，新旧规定分别评价，不追溯修改历史预测。
 
 <a id="13-revision-history"></a>
+
+<a id="a3-history"></a>
 
 ## 十、历史修订记录
 

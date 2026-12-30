@@ -1,41 +1,45 @@
----
-prediction_id: PA-14
-title: "硅基智慧的活动范围与人类的控制边界"
-status: "Active"
-phase: "Before ASI / Agent Safety Engineering"
-legacy_phase: "Pre-ASI / Agent Safety Engineering"
-primary_corollaries:
-  - C11-ALIGN
-supporting_corollaries:
-  - C08-IR
-related_corollaries:
-  - C02-HDCT
-  - C04-AI-IER
-  - C06-SPP
-  - C07-ASI
-  - C10-HIEN
-legacy_corollary_refs: []
-overlaps_with:
-  - PA-11
-  - PA-13
-created: 2026-10-22
-last_updated: 2026-12-29
----
+# PA-14：硅基智慧的活动范围与人类的控制边界
 
 <a id="pa-14跨宿主协作-agent-与硬件隔离的控制边界"></a>
 
-# PA-14：硅基智慧的活动范围与人类的控制边界
+[Jacob Sha](https://orcid.org/0009-0002-0142-2048) · [信息存在性假说（IEH）](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md)
 
-**作者：** Jacob Sha<br>
-**首次建档：** 2026-10-22<br>
-**预测版本：** v0.3（修订版）<br>
-**预测状态：** Active／尚未验证<br>
-**观察窗口：** 2026-10-22 至 2030-12-31<br>
-**主要理论依据：** 推论十一（C11-ALIGN）<br>
-**相关理论依据：** 推论二、推论四、推论六、推论七、推论八、推论十
+预测档案 v0.3 · 持续追踪 · 尚未验证
 
-> [English](./PA-14-Silicon-Intelligence-and-Human-Control-EN.md) · [预测索引](./Prediction%20Archive%20Index.md#pa-14) · [v0.2 历史原文](https://github.com/jacob-sha/IEH-predictions/blob/e0c13bcdcc7444fe9591c5ec71fb93589f81b0a6/PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-CN.md) · 研究辅助：Codex<br>
-> 本地建档不等于公开注册，不主张全球首次提出该安全问题。
+**观察窗口**　2026-10-22 – 2030-12-31
+
+[English](./PA-14-Silicon-Intelligence-and-Human-Control-EN.md) · [核心预测](#a3-core) · [证据](#a3-evidence) · [修订记录](#a3-history)
+
+<details>
+<summary>档案详情与引用</summary>
+
+首次建档 2026-10-22 · 修订 2026-12-29
+
+研究领域 · 智能体安全工程
+
+适用时期 · 硅基智慧实现自治之前
+
+2028-12-31 中期复核。
+
+主要推论 · [C11-ALIGN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c11-align)
+
+支持推论 · [C08-IR](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c08-ir)
+
+相关推论 · [C02-HDCT](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c02-hdct), [C04-AI-IER](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c04-ai-ier), [C06-SPP](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c06-spp), [C07-ASI](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c07-asi), [C10-HIEN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README.md#c10-hien)
+
+[v0.2 历史原文](https://github.com/jacob-sha/IEH-predictions/blob/e0c13bcdcc7444fe9591c5ec71fb93589f81b0a6/PA-14-Hardware-Isolation-and-Agent-Control-Boundaries-CN.md) · 研究辅助：Codex
+
+本地建档不等于公开注册，不主张全球首次提出该安全问题。
+
+本预测依据 Jacob Sha 提出的信息存在性假说（IEH）推演。
+
+**推荐引用**
+
+Jacob Sha. PA-14：硅基智慧的活动范围与人类的控制边界. *IEH Predictions Archive*, v0.3, 2026-12-29. [原文固定链接 · ccbb1bd](https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-14-Silicon-Intelligence-and-Human-Control-CN.md).
+
+[预测目录](./README.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_ZH.md) · [ORCID](https://orcid.org/0009-0002-0142-2048) · [JSON](./metadata/PA-14.json)
+
+</details>
 
 ## 一、问题的提出
 
@@ -86,6 +90,8 @@ last_updated: 2026-12-29
 <a id="11-核心陈述"></a>
 
 <a id="12-分别检验的判定版本"></a>
+
+<a id="a3-core"></a>
 
 ## 三、核心预测
 
@@ -258,6 +264,8 @@ NVIDIA Sentry 是本预测最初的启发来源，其技术方案同时涉及流
 
 <a id="7-当前状态"></a>
 
+<a id="a3-evidence"></a>
+
 ## 七、证据与研究进展
 
 ### 1. 建档前的研究背景
@@ -363,6 +371,8 @@ NVIDIA Sentry 是本预测最初的启发来源，其技术方案同时涉及流
 本次增加的两个长期猜测与原始预测分别追踪。今后如具备独立检验条件，应当另行确定观察指标、验证窗口及证伪条件，不以事后获得的材料追认其科学优先权。
 
 <a id="10-更新记录"></a>
+
+<a id="a3-history"></a>
 
 ## 十、历史修订记录
 

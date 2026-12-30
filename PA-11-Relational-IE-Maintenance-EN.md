@@ -1,63 +1,43 @@
----
-prediction_id: PA-11
-title: "Relational Expansion of the Boundaries Within Which Silicon-based Intelligence Maintains Its Own Information Existence"
-status: "Active"
-phase: "Multi-Agent Systems / Before ASI"
-legacy_phase: "Multi-Agent Systems / Pre-ASI"
-primary_corollaries:
-  - C01-IER
-supporting_corollaries:
-  - C04-AI-IER
-related_corollaries:
-  - C11-ALIGN
-  - C08-IR
-legacy_corollary_refs:
-  - Corollary I
-  - Corollary IV
-  - Corollary XI
-created: 2026-07-29
-last_updated: 2026-12-29
-related_to:
-  - PA-03
-  - PA-04
-  - PA-05
-  - PA-10
-  - PA-12
-  - PA-13
-  - PA-14
-distinct_from:
-  - "PBP product-evolution predictions"
-  - "General model self-preservation observations"
-record_version: v0.2
-evidence_status: Unverified
-version_status: Revised
-window: "2026–2035"
-original_window: "2026–2032"
-effective_date: 2026-12-29
----
+# PA-11: Relational Expansion of the Boundaries Within Which Silicon-based Intelligence Maintains Its Own Information Existence
 
 <a id="pa-11-relational-expansion-of-an-ai-systems-own-information-continuity-boundary"></a>
 
-# PA-11: Relational Expansion of the Boundaries Within Which Silicon-based Intelligence Maintains Its Own Information Existence
+[Jacob Sha](https://orcid.org/0009-0002-0142-2048) · [Information Existence Hypothesis (IEH)](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md)
 
-| Record Information | Details |
-|---|---|
-| Prediction ID | PA-11 |
-| Version | v0.2 |
-| Author | Jacob Sha |
-| Original record date | 2026-07-29 |
-| Revision effective date | 2026-12-29 |
-| Theoretical framework | Information Existence Hypothesis (IEH) v2.0 |
-| Primary corollary | C01-IER |
-| Supporting corollary | C04-AI-IER |
-| Related corollaries | C08-IR, C11-ALIGN |
-| Evolutionary phase | Multi-Agent Systems / Before ASI |
-| Status | Active |
-| Current assessment | Plausible, unverified |
-| Overall observation window | 2026–2035 |
-| Original observation window | 2026–2032 |
+Prediction record v0.2 · Active · Unverified
 
-[中文](./PA-11-Relational-IE-Maintenance-CN.md) · [Prediction Archive Index](./Prediction%20Archive%20Index.md#pa-11) · [IEH Main Theory](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md)
+**Overall window**　2026–2035
+
+Original window 2026–2032.
+
+[中文](./PA-11-Relational-IE-Maintenance-CN.md) · [Predictions](#a3-core) · [Evidence](#a3-evidence) · [History](#a3-history)
+
+<details>
+<summary>Record details and citation</summary>
+
+Created 2026-07-29 · Revised 2026-12-29
+
+Research area · Multi-agent systems
+
+Scope · Before the Autonomy of Silicon-based Intelligence (ASI)
+
+Assessment · Plausible, unverified.
+
+Primary · [C01-IER](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c01-ier)
+
+Supporting · [C04-AI-IER](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c04-ai-ier)
+
+Related · [C11-ALIGN](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c11-align), [C08-IR](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/README_EN.md#c08-ir)
+
+This prediction follows from the Information Existence Hypothesis (IEH), proposed by Jacob Sha.
+
+**Suggested citation**
+
+Jacob Sha. PA-11: Relational Expansion of the Boundaries Within Which Silicon-based Intelligence Maintains Its Own Information Existence. *IEH Predictions Archive*, v0.2, 2026-12-29. [Permanent source · ccbb1bd](https://github.com/jacob-sha/IEH-predictions/blob/ccbb1bd6f6781cec3e68d2c0dc9aacd73973e9a6/PA-11-Relational-IE-Maintenance-EN.md).
+
+[Index](./README.md) · [Glossary](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/glossary/GLOSSARY_EN.md) · [ORCID](https://orcid.org/0009-0002-0142-2048) · [JSON](./metadata/PA-11.json)
+
+</details>
 
 ## I. The Question
 
@@ -140,6 +120,8 @@ Once a system begins to identify and actively maintain these conditions, the sco
 In this record, a maintenance boundary describes the scope of the activities an Information Host organizes to maintain its own Information Existence. When this scope expands partly through the informational relationships the host develops with others, we refer to the process as a relational expansion of that boundary.
 
 Such an expansion can occur while multiple Information Hosts retain their distinct informational histories and identities. The aggregation of individual life forms discussed in Corollary VIII becomes relevant when multiple individuals form a higher-level Information Host with its own Information Continuity and the capacity to maintain its own Information Existence actively.
+
+<a id="a3-core"></a>
 
 ## III. Core Predictions
 
@@ -604,6 +586,8 @@ Research must identify what information was maintained, who or what organized th
 
 <a id="5-evidence-log"></a>
 
+<a id="a3-evidence"></a>
+
 ## VII. Evidence and Research Progress
 
 **Review date: December 29, 2026.** The expanded review covered the full texts of Evidence Notes 001–056 in the main IEH repository and cross-checked both the Chinese and English evidence matrices. Each matrix covers 37 analytical items, 56 evidence notes, and 15 predictions through December 25, 2026.
@@ -853,6 +837,8 @@ Whether silicon-based intelligences may develop genuine friendship, group identi
 This record is not a manuscript for publication. Future academic papers or other public articles based on it should develop their titles, examples, arguments, experimental background, and philosophical and governance discussions in accordance with research progress and the requirements of the intended publication.
 
 <a id="10-update-history"></a>
+
+<a id="a3-history"></a>
 
 ## X. Revision History
 
