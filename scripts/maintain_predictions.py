@@ -118,6 +118,9 @@ def edition(r, lang, cfg, text):
     citation = dict(id=i + "-" + lang, type="article", author=[dict(family="Sha", given="Jacob")],
                     title=record_title, language=lang, URL=source, version=version,
                     **{"container-title":archive, "note":f"Revision {stamp}. ORCID {cfg['orcid']}"})
+    if cfg.get("status") == "published":
+        # The DOI identifies the archive, not an individual prediction.
+        citation["note"] += f". Archive DOI: {cfg['doi']} (v{cfg['archive_version']})"
     if source is None:
         citation.pop('URL')
     article = body(text)
