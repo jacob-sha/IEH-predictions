@@ -4,6 +4,10 @@
 
 The v2.0 archive contains 15 predictions. Original predictions and later conjectures are tracked separately. [Jacob Sha’s IEH v2.0 and earlier editions](https://github.com/jacob-sha/Information-Existence-Hypothesis/blob/main/ANNOUNCEMENT.md)
 
+[学术主页](https://jacob-sha.github.io/home-zh.html) · [预测与验证进展](https://jacob-sha.github.io/predictions-zh.html)
+
+[Academic homepage](https://jacob-sha.github.io/) · [Predictions and progress](https://jacob-sha.github.io/predictions-en.html)
+
 **硅基智慧将如何演化？它会主动维护自身的信息存在性吗？人类又将如何在硅基智慧时代延续自己的文明？**
 
 本仓收录 [Jacob Sha](https://orcid.org/0009-0002-0142-2048) 基于信息存在性假说（IEH）提出的可检验预测，持续跟踪其验证、证伪及相关实证研究进展。
